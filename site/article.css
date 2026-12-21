@@ -1,0 +1,54 @@
+/* Article pages: journal editorial identity, same tokens as blog.css.
+   Narrow reading column, ruled dateline, arched hero photo. */
+.article-head{background:var(--offwhite);border-bottom:3px solid var(--purple);
+  padding:clamp(9.5rem,15vw,12rem) 0 clamp(2rem,4vw,3rem)}
+.article-head h1{font-size:clamp(2.4rem,6vw,4.6rem);color:var(--purple);
+  max-width:18ch;line-height:1.02}
+.article-pair{margin-top:1.2rem;font-weight:700}
+.article-pair a{color:var(--violet)}
+.article-hero{margin:0 auto;max-width:72rem;padding:2.5rem clamp(1rem,4vw,3rem) 0}
+.article-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;
+  border-radius:999px 999px 24px 24px;border:5px solid var(--lilac);
+  box-shadow:10px 10px 0 var(--lilac)}
+.article-body{max-width:46rem;padding-top:2.5rem;padding-bottom:1rem;
+  font-size:1.08rem;line-height:1.75;color:var(--ink)}
+.article-body h2{font-size:clamp(1.7rem,3.4vw,2.3rem);color:var(--purple);
+  margin:2.4rem 0 .8rem;line-height:1.12}
+.article-body h3{font-size:1.35rem;color:var(--violet);margin:1.8rem 0 .6rem}
+.article-body h4{font-size:1.1rem;color:var(--purple);margin:1.4rem 0 .5rem}
+.article-body p{margin:0 0 1.15rem}
+.article-body a{color:var(--violet);font-weight:600;
+  text-decoration:underline;text-underline-offset:3px}
+.article-body ul,.article-body ol{margin:0 0 1.15rem;padding-left:1.4rem}
+.article-body li{margin-bottom:.45rem}
+.article-body figure{margin:2rem 0}
+.article-body figure img,.article-body p img{width:100%;border-radius:20px;
+  border:4px solid var(--lilac)}
+.article-body blockquote{border-left:4px solid var(--lilac);
+  padding:.4rem 0 .4rem 1.2rem;margin:1.6rem 0;font-style:italic;
+  color:var(--purple)}
+.article-body hr{border:none;border-top:2px solid var(--lilac);margin:2.2rem 0}
+.article-cta{max-width:46rem;margin-top:2rem;margin-bottom:1rem;
+  background:var(--purple);color:var(--offwhite);border-radius:24px;
+  padding:2rem;box-shadow:10px 10px 0 var(--lilac)}
+.article-cta h2{color:var(--white);font-size:clamp(1.8rem,3.6vw,2.6rem)}
+.article-cta-links{display:flex;flex-wrap:wrap;gap:.4rem 2rem;margin-top:1rem}
+.article-cta .blog-card-link{color:var(--lilac)}
+.article-related{padding-top:2.5rem;padding-bottom:4rem}
+/* menu.css loads after article.css, reclaim 7.5rem; body-scoped
+   rule wins. Header ~110px at 360/390, 8.25rem=132px clears ~22px. */
+@media (max-width:860px){
+  body.page-article .article-head{padding-top:8.25rem}
+}
+@media (max-width:640px){
+  body.page-article .article-head{padding:8.25rem 0 1.75rem}
+  .article-head h1{font-size:2.2rem}
+  .article-hero{padding-top:1.5rem}
+  .article-hero img{aspect-ratio:4/3;box-shadow:6px 6px 0 var(--lilac)}
+  .article-body{font-size:1.02rem;padding-top:1.75rem}
+  .article-cta{padding:1.4rem;box-shadow:6px 6px 0 var(--lilac);
+    margin-inline:clamp(1rem,4vw,3rem)}
+  .article-cta-links a{display:inline-flex;align-items:center;min-height:44px}
+  .page-article .site-footer{
+    padding-bottom:calc(7rem + env(safe-area-inset-bottom,0px))}
+}

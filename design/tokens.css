@@ -1,0 +1,13 @@
+/* Helardy design tokens — from Kai's Figma import of helardymaisonbrunch.com
+   Full notes: ~/workspace/your_files/helardy-overview/design-system.md */
+:root {
+  --helardy-purple-deep: #2D0A3F;   /* announcement bar, dark bands */
+  --helardy-offwhite: #FDFAF6;      /* light section background */
+  --helardy-violet: #4A1A6B;        /* buttons/accents on light ground */
+  --helardy-lilac: #D4B3E8;         /* soft accent */
+  --helardy-white: #FFFFFF;         /* buttons/text on purple or photo */
+  --helardy-ink: #1A1A1A;           /* text on off-white (approx) */
+
+  --helardy-font: "Inter", system-ui, sans-serif;
+  --helardy-radius: 0;              /* buttons, cards, chips: square */
+}
