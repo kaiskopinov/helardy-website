@@ -327,7 +327,7 @@ function renderLeads(){var q=(document.getElementById('leadSearch').value||'').t
   var web=l[4]?'<a href="'+esc(l[4])+'" target="_blank" rel="noopener">'+esc(l[4].replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a>':'—';
   return '<div class="lead"><div><b>'+esc(l[0])+'</b><small>'+esc(l[5])+'</small></div><div>'+mail+'</div><div>'+tel+'</div><div>'+web+'</div><div class="rate">'+esc(l[6])+'★<small>'+esc(l[7])+' '+T[LANG].reviews+'</small></div></div>';}).join('');}
 var CATS=[
- {id:'b2b',n:12,es:'Gelato para negocios 2026',en:'Gelato for businesses 2026',des:'Tarrinas y copas para restaurantes, cafés y hoteles. 12 páginas.',den:'Tubs and cups for restaurants, cafés and hotels. 12 pages.',pdf:'assets/gelato-b2b-2026.pdf',file:function(i){return 'assets/catalogues/b2b-'+String(i+1).padStart(2,'0')+'.jpg';}},
+ {id:'b2b',n:12,es:'Gelato para negocios 2026',en:'Gelato for businesses 2026',des:'Tarrinas y copas para restaurantes, cafés y hoteles. 12 páginas.',den:'Tubs and cups for restaurants, cafés and hotels. 12 pages.',file:function(i){return 'assets/catalogues/b2b-'+String(i+1).padStart(2,'0')+'.jpg';}},
  {id:'ice',n:8,es:'Gelato completo 2026',en:'Full gelato 2026',des:'Cerca de 100 sabores. 8 páginas.',den:'Near 100 flavours. 8 pages.',file:function(i){return 'assets/catalogues/ice-'+(i+1)+'.jpg';}},
  {id:'pastry',n:8,es:'Bollería 2026',en:'Pastry 2026',des:'Croissants, tartas, tartas mini, cookies y financier. 8 páginas.',den:'Croissants, cakes, mini cakes, cookies and financier. 8 pages.',file:function(i){return 'assets/catalogues/pastry-'+(i+1)+'.jpg';}}];
 function renderCats(){document.getElementById('cats').innerHTML=CATS.map(function(c,i){
