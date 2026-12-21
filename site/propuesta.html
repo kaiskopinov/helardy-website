@@ -33,17 +33,21 @@ h1{font-size:clamp(2rem,4.6vw,3.2rem);max-width:18ch}h2{font-size:clamp(1.55rem,
 .ticks li{padding-left:1.5rem;position:relative}
 .ticks li::before{content:"✓";position:absolute;left:0;color:var(--violet);font-weight:700}
 .dark .ticks li::before{color:var(--lilac)}
-.web-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:1.6rem;align-items:start}
-.site-frame{display:block;text-decoration:none;border:2px solid var(--purple);border-radius:16px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 rgba(74,26,107,.22);transition:transform .15s ease}
-.site-frame:hover,.site-frame:focus-visible{transform:translateY(-2px)}
+.wrap-wide{max-width:1180px}
+.web-grid{display:block}
+.web-grid h2{font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:30ch}
+.web-grid .ticks{grid-template-columns:repeat(3,1fr);gap:1.1rem;max-width:none;margin-top:1.3rem}
+.site-frame{display:block;max-width:1100px;margin:2rem auto 0;text-decoration:none;border:3px solid var(--purple);border-radius:20px;overflow:hidden;background:#fff;box-shadow:14px 14px 0 var(--lilac),30px 34px 60px rgba(45,10,63,.28);transition:transform .18s ease,box-shadow .18s ease}
+.site-frame:hover,.site-frame:focus-visible{transform:translateY(-4px);box-shadow:18px 18px 0 var(--lilac),34px 42px 70px rgba(45,10,63,.32)}
 @media(prefers-reduced-motion:reduce){.site-frame{transition:none}.site-frame:hover{transform:none}}
-.sf-bar{display:flex;align-items:center;gap:.4rem;background:var(--purple);padding:.5rem .8rem}
-.sf-bar i{width:9px;height:9px;border-radius:50%;background:var(--lilac);flex:none}
+.sf-bar{display:flex;align-items:center;gap:.5rem;background:var(--purple);padding:.85rem 1.15rem}
+.sf-bar i{width:12px;height:12px;border-radius:50%;background:var(--lilac);flex:none}
 .sf-bar i:nth-child(2){opacity:.65}.sf-bar i:nth-child(3){opacity:.4}
-.sf-url{margin-left:.4rem;color:#fff;font-family:"DM Mono",monospace;font-size:.72rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sf-img{display:block;position:relative}
+.sf-url{margin-left:.55rem;color:#fff;font-family:"DM Mono",monospace;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sf-img{display:block}
 .sf-img img{width:100%;aspect-ratio:1280/820;object-fit:cover;object-position:top}
-.sf-btn{position:absolute;left:50%;bottom:.8rem;transform:translateX(-50%);background:var(--lilac);color:var(--purple);font-weight:700;border-radius:999px;padding:.6rem 1.3rem;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.sf-btn{display:flex;align-items:center;justify-content:center;gap:.5rem;background:var(--lilac);color:var(--purple);font-weight:700;font-size:1.12rem;padding:1.05rem 1.4rem;white-space:nowrap;border-top:3px solid var(--purple)}
+.site-frame:hover .sf-btn{background:#e2c8f2}
 .blocks{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
 .block{background:#fff;border-radius:16px;padding:1rem 1.1rem;box-shadow:4px 4px 0 rgba(74,26,107,.14)}
 .block h3{margin-bottom:.4rem}.block p{font-size:.95rem;opacity:.92}
@@ -90,8 +94,13 @@ details.appx summary{cursor:pointer;font-weight:700;min-height:36px;display:flex
 .close{position:absolute;top:1rem;right:1rem;padding:0}
 footer{background:var(--purple);color:#fff;padding:1.2rem 0 calc(1.2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:.92rem;opacity:.98}
 @media(max-width:820px){
-.web-grid,.split,.blocks{grid-template-columns:1fr}
-.site-frame{max-width:340px}
+.split,.blocks{grid-template-columns:1fr}
+.web-grid .ticks{grid-template-columns:1fr;gap:.6rem}
+.site-frame{max-width:none;margin-top:1.5rem;border-radius:16px;box-shadow:8px 8px 0 var(--lilac),18px 22px 40px rgba(45,10,63,.28)}
+.sf-bar{padding:.7rem .9rem}.sf-bar i{width:10px;height:10px}
+.sf-url{font-size:.78rem}
+.sf-img img{aspect-ratio:4/5;object-position:9% 50%}
+.sf-btn{font-size:1.05rem;padding:1rem 1.2rem}
 .stats{grid-template-columns:1fr 1fr}
 .lead{grid-template-columns:1fr;gap:.15rem}.lead .rate{text-align:left}
 .lead-head{grid-template-columns:1fr}.lead-head span:not(:first-child){display:none}
@@ -111,7 +120,7 @@ footer{background:var(--purple);color:#fff;padding:1.2rem 0 calc(1.2rem + max(en
 <div class="stat"><b>149</b><span data-es="negocios compradores en la lista" data-en="buyer businesses on the list">negocios compradores en la lista</span></div>
 </div></div></header>
 
-<section class="band"><div class="wrap"><div class="web-grid">
+<section class="band"><div class="wrap wrap-wide"><div class="web-grid">
 <div>
 <p class="kick">01 · <span data-es="La web nueva, ya hecha" data-en="The new website, already built">La web nueva, ya hecha</span></p>
 <h2 data-es="Lo que más se vende, arriba. Reserva dentro de la web." data-en="Best sellers on top. Booking inside the site.">Lo que más se vende, arriba. Reserva dentro de la web.</h2>
@@ -122,8 +131,8 @@ footer{background:var(--purple);color:#fff;padding:1.2rem 0 calc(1.2rem + max(en
 </ul></div>
 <a class="site-frame" href="https://kaiskopinov.github.io/helardy-website/" target="_blank" rel="noopener" aria-label="Ver la web nueva de Helardy">
 <span class="sf-bar"><i></i><i></i><i></i><span class="sf-url">kaiskopinov.github.io/helardy-website</span></span>
-<span class="sf-img"><img src="assets/preview-home-top.jpg" alt="Inicio de la web nueva de Helardy Maison Brunch">
-<span class="sf-btn" data-es="Ver la web ↗" data-en="See the website ↗">Ver la web ↗</span></span>
+<span class="sf-img"><img src="assets/preview-home-top.jpg" alt="Inicio de la web nueva de Helardy Maison Brunch"></span>
+<span class="sf-btn" data-es="Ver la web ↗" data-en="See the website ↗">Ver la web ↗</span>
 </a>
 </div></div></section>
 
