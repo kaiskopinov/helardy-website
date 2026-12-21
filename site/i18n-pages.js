@@ -106,81 +106,269 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Escríbenos por WhatsApp al +34 650 62 97 71 con la fecha y el tipo de celebración. Te confirmamos disponibilidad y detalles.":
     "Message us on WhatsApp at +34 650 62 97 71 with the date and the type of celebration. We will confirm availability and details.",
 
-  /* ---- hosteleria ---- */
-  "Pastelería y helado para hostelería (HORECA) en Madrid | Helardy":
-    "Pastry and gelato for hospitality (HORECA) in Madrid | Helardy",
-  "Factura proforma": "Pro forma invoice",
-  "Pedido mínimo 100 € + IVA": "Minimum order €100 + VAT",
-  "Hostelería · HORECA · Madrid": "Trade · HORECA · Madrid",
-  "Gelato y pastelería": "Gelato and pastry",
-  "para tu carta": "for your menu",
-  "Somos proveedores artesanales para cafeterías, restaurantes y hoteles que saben que el detalle marca la diferencia. Helados y pastelería de autor elaborados a diario en nuestro obrador, con ingredientes seleccionados y sin aditivos artificiales.":
-    "We are artisan suppliers for cafés, restaurants and hotels that know detail makes the difference. Signature gelato and pastry made daily in our bakery, with selected ingredients and no artificial additives.",
-  "Pedir catálogo por WhatsApp": "Request the catalogue on WhatsApp",
-  "Ver catálogos": "See catalogues",
+  /* ---- hosteleria (B2B page, plain deck 21 Dec 2026) ---- */
+  "Carta de postres completa sin contratar pastelero | Helardy Hostelería Madrid":
+    "Full dessert menu without hiring a pastry chef | Helardy Trade Madrid",
+  "Bollería y gelato hechos en Salamanca y entregados listos para servir en Madrid. Precio de cada pieza por escrito y pedido de prueba pequeño en tu local.":
+    "Pastry and gelato made in Salamanca and delivered ready to serve in Madrid. Price for each piece in writing and a small test order in your place.",
+  "Carta de postres completa sin contratar pastelero":
+    "Full dessert menu without hiring a pastry chef",
+  "Hacemos bollería y gelato en Salamanca. Entregamos ambos listos para servir. Ves el precio de cada pieza antes de pedir. Empiezas con un pedido de prueba pequeño. Miras qué se vende y qué se tira. Después decides.":
+    "We make pastry and gelato in Salamanca. We deliver both ready to serve. You see the price of each piece before you order. You start with a small test order. You check what sells and what gets thrown away. Then you decide.",
+  "Hostelería Madrid":
+    "Hospitality · Madrid",
+  "Bollería + gelato":
+    "Pastry + gelato",
+  "Entrega 24–48 h":
+    "Delivery 24–48 h",
+  "Lunes a viernes":
+    "Monday to Friday",
+  "Ver catálogos":
+    "See catalogues",
+  "Pedir catálogos":
+    "Ask for the catalogues",
   "Gelato artesanal Helardy para hostelería":
     "Helardy artisan gelato for hospitality",
-  "Condiciones en números": "Terms in numbers",
-  "Sabores en catálogo, cerca de": "Flavours in the catalogue, close to",
-  "Antelación máxima · 24–48 h": "Maximum lead time · 24–48 h",
-  "Pedido mínimo + IVA": "Minimum order + VAT",
-  "Nuestra propuesta": "Our offer",
-  "Hecho a mano,": "Handmade,",
-  "pensado para profesionales": "made for professionals",
-  "Productos que combinan sabor, estética y fiabilidad. Pedidos a medida y asesoramiento personalizado para cada negocio.":
-    "Products that combine flavour, looks and reliability. Made-to-measure orders and personal advice for every business.",
-  "Gelato en cubetas": "Gelato in tubs",
-  "Cubetas de 2,3 y 4,75 litros para tu vitrina o tu carta de postres. Cerca de 100 sabores de gelato artesano, elaborados en el obrador.":
-    "2.3 and 4.75 litre tubs for your display or dessert menu. Close to 100 artisan gelato flavours, made in our bakery.",
-  "Vasitos de 150 ml": "150 ml cups",
-  "Formato individual listo para servir. El gelato de la maison, en porción cerrada para cafés, hoteles y eventos.":
-    "Single-serve format, ready to serve. The maison gelato in a sealed portion for cafés, hotels and events.",
-  "Pastelería y bollería": "Pastry and viennoiserie",
-  "Croissants y pastelería de autor para aportar valor a tu oferta dulce. Productos exclusivos con los que marcarás la diferencia.":
-    "Croissants and signature pastry to lift your sweet offer. Exclusive products that set you apart.",
-  "Condiciones claras": "Clear terms",
-  "Así": "How we",
-  "trabajamos": "work",
-  "Helardy · Hostelería": "Helardy · Trade",
-  "Pedido mínimo": "Minimum order",
-  "100 € + IVA": "€100 + VAT",
-  "Entrega": "Delivery",
-  "Lunes a viernes": "Monday to Friday",
-  "Antelación": "Lead time",
-  "Zona": "Area",
-  "Comunidad de Madrid": "Madrid region",
-  "Precios": "Prices",
-  "En catálogo": "In the catalogue",
-  "Realizamos entregas en toda la Comunidad de Madrid, garantizando frescura y continuidad. Si buscas un proveedor artesanal a largo plazo, contáctanos y hablamos de tu proyecto.":
-    "We deliver across the Madrid region, guaranteeing freshness and continuity. If you are looking for a long-term artisan supplier, contact us and let's talk about your project.",
-  "Hablar de tu proyecto": "Talk about your project",
-  "Catálogos 2026": "2026 catalogues",
-  "Descarga y": "Download and",
-  "elige": "choose",
-  "Catálogo de helados B2B": "B2B gelato catalogue",
-  "Cubetas y vasitos para hostelería, con sabores y formatos.":
-    "Tubs and cups for hospitality, with flavours and formats.",
-  "Catálogo de helados": "Gelato catalogue",
+  "Condiciones en números":
+    "Terms in numbers",
+  "Cerca de 100 sabores":
+    "Near 100 flavours",
+  "Sabores en catálogo":
+    "Flavours in the catalogue",
+  "24 a 48 horas":
+    "24 to 48 hours",
+  "Entrega · lunes a viernes":
+    "Delivery · Monday to Friday",
+  "1 entrega y 1 factura":
+    "1 delivery and 1 bill",
+  "Entrega · factura":
+    "Delivery · bill",
+  "Resultado":
+    "Result",
+  "Tu carta de postres, completa":
+    "Your dessert menu, complete",
+  "Sin esto":
+    "Without this",
+  "Tus clientes tienen carta de postres completa.":
+    "Your guests get a full dessert menu.",
+  "Tu cocina no contrata pastelero.":
+    "Your kitchen hires no pastry chef.",
+  "La bollería y el gelato llegan listos para servir.":
+    "Pastry and gelato arrive ready to serve.",
+  "Los precios llegan por escrito primero.":
+    "Prices come in writing first.",
+  "Un pedido de prueba pequeño muestra la venta real en tu local.":
+    "A small test order shows real sales in your place.",
+  "Contratar pastelero para postre y desayuno.":
+    "Hiring a pastry chef for dessert and breakfast.",
+  "Adivinar cuánto te cuesta cada pieza.":
+    "Guessing what each piece costs you.",
+  "Llamar a vendedores para pedir precios.":
+    "Calling sellers to ask for prices.",
+  "Dos entregas y dos facturas cada semana.":
+    "Two deliveries and two bills each week.",
+  "Tartas congeladas de fábrica en tu vitrina.":
+    "Frozen factory cakes in your display case.",
+  "Dejar sin postre al cliente vegano o sin gluten.":
+    "Turning away vegan or gluten-free guests.",
+  "Un primer pedido grande con todo el riesgo para ti.":
+    "A big first order with all the risk on you.",
+  "Tu mañana dependiendo de una sola persona.":
+    "Your morning depending on one person.",
+  "Catálogos":
+    "Catalogues",
+  "Mira los catálogos":
+    "Look at the catalogues",
+  "Pide hoy los catálogos completos. Elige lo que encaja con tu carta.":
+    "Ask for the full catalogues today. Pick what fits your menu.",
+  "12 páginas":
+    "12 pages",
+  "8 páginas":
+    "8 pages",
+  "Ver en el visor":
+    "View in the viewer",
+  "Página del catálogo":
+    "Catalogue page",
+  "Página anterior":
+    "Previous page",
+  "Página siguiente":
+    "Next page",
+  "Páginas del catálogo":
+    "Catalogue pages",
+  "Elige un catálogo y pasa las páginas.":
+    "Pick a catalogue and turn the pages.",
+  "Catálogo de gelato B2B, página 1":
+    "B2B gelato catalogue, page 1",
+  "Gelato B2B":
+    "B2B gelato",
+  "Catálogo de gelato para restaurantes y cafeterías. Casi 100 sabores para elegir.":
+    "Gelato catalogue for restaurants and cafés. Near 100 flavours to pick from.",
+  "Gelato completo":
+    "Full gelato range",
   "La colección completa de gelato artesano de la maison.":
     "The maison's complete artisan gelato collection.",
-  "Catálogo de pastelería": "Pastry catalogue",
-  "Bollería y pastelería de autor de nuestro obrador.":
-    "Viennoiserie and signature pastry from our bakery.",
-  "Para": "For",
-  "profesionales": "professionals",
+  "Pastelería":
+    "Pastry",
+  "Catálogo completo de bollería. Piezas para desayuno y café de tarde.":
+    "Full pastry catalogue. Pieces for breakfast and afternoon coffee.",
+  "Qué recibes":
+    "What you get",
+  "Todo esto, en un pedido":
+    "All this, in one order",
+  "Tarrinas de gelato de 2,3 litros. Tamaño para servir en mesa.":
+    "Gelato tubs of 2.3 litres. Size for serving at tables.",
+  "Tarrinas de gelato de 4,75 litros. Tamaño para locales que venden mucho.":
+    "Gelato tubs of 4.75 litres. Size for places that sell a lot.",
+  "Vasitos de gelato de 150 mililitros. Listos para servir tal cual.":
+    "Gelato cups of 150 millilitres. Ready to serve as they are.",
+  "Ocho croissants de la casa. Base para tu vitrina de la mañana.":
+    "Eight house croissants. Base for your morning display case.",
+  "Croissant del mes. Algo nuevo para clientes de siempre.":
+    "Croissant of the month. Something new for regular guests.",
+  "Seis tartas de la casa. Postre para la carta y para encargos.":
+    "Six house cakes. Dessert for the menu and for orders.",
+  "Seis piezas de pastelería pequeña. Bocado dulce con café o en eventos.":
+    "Six small pastry pieces. Sweet bite with coffee or at events.",
+  "Cookies de nuestra cocina. Pieza simple para barra y caja.":
+    "Kitchen cookies. Simple piece for the bar and the till.",
+  "Financier de nuestra cocina. Pastelito de almendra para el café.":
+    "Kitchen financier. Small almond cake for coffee time.",
+  "Pasteles pequeños para eventos. Tamaño para mesas y fiestas.":
+    "Small cakes for events. Size for tables and parties.",
+  "Sabores de gelato hechos para tu carta. Tu propio sabor con tu nombre.":
+    "Gelato flavours made for your menu. Your own flavour with your name on it.",
+  "Gelato vegano para clientes sin lácteos ni huevo.":
+    "Vegan gelato for guests who skip dairy and eggs.",
+  "Gelato sin azúcar para clientes que cuidan el azúcar.":
+    "Sugar-free gelato for guests who watch sugar.",
+  "Gelato sin gluten para clientes que evitan el gluten.":
+    "Gluten-free gelato for guests who skip gluten.",
+  "Lista de precios con precio por pieza. Por escrito antes de pedir.":
+    "Price list with price for each piece. In writing before you order.",
+  "Hoja simple de beneficio con tu precio de venta. Ves lo que ganas por pieza.":
+    "Simple profit sheet with your selling price. You see what you keep per piece.",
+  "Pedido de prueba pequeño en tu local. Venta y desperdicio contados con tus números.":
+    "Small test order in your place. Sales and waste counted with your numbers.",
+  "Bollería y gelato en una entrega. Una factura para ambos.":
+    "Pastry and gelato in one delivery. One bill for both.",
+  "Entrega en 24 a 48 horas. De lunes a viernes cada semana.":
+    "Delivery in 24 to 48 hours. Monday to Friday each week.",
+  "Cómo funciona":
+    "How it works",
+  "Pedido de prueba, paso a paso":
+    "Test order, step by step",
+  "Pides los catálogos completos.":
+    "You ask for the full catalogues.",
+  "Eliges piezas para tu carta.":
+    "You pick pieces for your menu.",
+  "Enviamos el precio de cada pieza por escrito.":
+    "We send the price of each piece in writing.",
+  "Hacemos una hoja simple de beneficio con tu precio de venta.":
+    "We make a simple profit sheet with your selling price.",
+  "Armas un pedido de prueba pequeño con tu elección.":
+    "You build a small test order from your picks.",
+  "Entregamos en 24 a 48 horas, de lunes a viernes.":
+    "We deliver in 24 to 48 hours, Monday to Friday.",
+  "Tu equipo sirve y anota la venta y lo que se tira.":
+    "Your team serves and notes sales and what gets thrown away.",
+  "Tú decides si pides otra vez, con tus números.":
+    "You decide about ordering again, with your numbers.",
+  "Hoja de beneficio":
+    "Profit sheet",
+  "Ves lo que ganas en cada pieza":
+    "You see what you keep on each piece",
+  "El pedido de prueba da la prueba. Tu equipo sirve las piezas durante días reales. Al cierre cuentas lo vendido. Cuentas lo que se tiró. Comparas el coste con tu precio de venta. Tus números deciden el siguiente paso.":
+    "The test order gives the proof. Your team serves the pieces for a few real days. At close you count what sold. You count what got thrown away. You compare cost with your selling price. Your numbers decide the next step.",
+  "Helardy · Hostelería":
+    "Helardy · Trade",
+  "Prueba":
+    "Test",
+  "Precio por pieza":
+    "Price per piece",
+  "Por escrito":
+    "In writing",
+  "Tu precio de venta":
+    "Your selling price",
+  "El tuyo":
+    "Yours",
+  "Por pieza vendida":
+    "Per piece sold",
+  "Pedido de prueba":
+    "Test order",
+  "Pequeño":
+    "Small",
+  "Deciden":
+    "Decide",
+  "Tus números":
+    "Your numbers",
+  "Pide los catálogos":
+    "Ask for the catalogues",
+  "Cuéntanos de tu local":
+    "Tell us about your place",
+  "Pide hoy los catálogos completos. Mira cada precio por escrito. Prueba en pequeño en tu propio local.":
+    "Ask for the full catalogues today. See each price in writing. Test small in your own place.",
+  "Negocio":
+    "Business",
+  "Nombre de tu negocio":
+    "Name of your business",
+  "Tipo de local":
+    "Type of place",
+  "Elige tu tipo de local":
+    "Pick your type of place",
+  "Cafetería":
+    "Café",
+  "Restaurante":
+    "Restaurant",
+  "Hotel":
+    "Hotel",
+  "Bar":
+    "Bar",
+  "Otro":
+    "Other",
+  "Mensaje":
+    "Message",
+  "Qué piezas te encajan, sabores, dudas…":
+    "Which pieces fit you, flavours, questions…",
+  "Pedir catálogos por WhatsApp":
+    "Ask for the catalogues on WhatsApp",
+  "Sin registro. El mensaje se abre en WhatsApp y lo envías tú.":
+    "No sign-up. The message opens in WhatsApp and you send it.",
+  "Se ha abierto WhatsApp con tu mensaje escrito. Pulsa enviar en el chat y te enviamos los catálogos allí. Si no se ha abierto,":
+    "WhatsApp has opened with your message written out. Press send in the chat and we will send you the catalogues there. If it did not open,",
+  "¿Tengo que contratar a alguien?":
+    "Do I need to hire anyone?",
+  "¿Cómo sé mi beneficio?":
+    "How do I know my profit?",
+  "¿Y si las piezas no se venden?":
+    "What if pieces do not sell?",
+  "¿El cliente con límites de comida tiene postre?":
+    "Can guests with food limits eat dessert?",
+  "¿Puedo tener un sabor solo para mi carta?":
+    "Can I get a flavour made just for my menu?",
+  "¿Cuánto tarda la entrega?":
+    "How fast does delivery come?",
+  "¿Cuánto aguanta la bollería fresca?":
+    "How long does fresh pastry keep?",
+  "No. Nuestra cocina hace la bollería y el gelato. Tu equipo sirve y vende.":
+    "No. Our kitchen makes the pastry and gelato. Your team serves and sells.",
+  "Los precios llegan por escrito antes de pedir. La hoja de beneficio usa tu precio de venta. Ves lo que ganas en cada pieza.":
+    "Prices come in writing before you order. The profit sheet uses your selling price. You see what you keep on each piece.",
+  "El pedido de prueba es pequeño a propósito. Cuentas venta y desperdicio cada día. Tu siguiente pedido sigue esos números.":
+    "The test order stays small on purpose. You count sales and waste each day. Your next order follows those numbers.",
+  "Sí. Gelato vegano, sin azúcar y sin gluten están en el catálogo. Esos clientes también tienen postre.":
+    "Yes. Vegan, sugar-free and gluten-free gelato sit in the catalogue. Those guests get dessert too.",
+  "Sí. Hacemos sabores de gelato para cartas concretas. Dinos el sabor que quieres.":
+    "Yes. We make gelato flavours for single menus. Tell us the taste you want.",
+  "La entrega llega en 24 a 48 horas. La entrega corre de lunes a viernes.":
+    "Delivery comes in 24 to 48 hours. Delivery runs Monday to Friday.",
+  "La bollería fresca aguanta bien de 3 a 4 días. El tamaño del pedido sigue tu venta real.":
+    "Fresh pastry keeps well for 3 to 4 days. Order size follows your real sales.",
+  "Antes del primer pedido":
+    "Before the first order",
   "Lo esencial antes del primer pedido.":
     "The essentials before your first order.",
-  "¿Cuál es el pedido mínimo?": "What is the minimum order?",
-  "100 € antes de impuestos por pedido.": "€100 before tax per order.",
-  "¿Cuándo entregáis?": "When do you deliver?",
-  "De lunes a viernes, con 24–48 horas de antelación, en toda la Comunidad de Madrid.":
-    "Monday to Friday, with 24–48 hours' notice, across the Madrid region.",
-  "¿Qué formatos de gelato hay?": "What gelato formats are there?",
-  "Cubetas de 2,3 y 4,75 litros y vasitos individuales de 150 ml, con cerca de 100 sabores en catálogo.":
-    "2.3 and 4.75 litre tubs and individual 150 ml cups, with close to 100 flavours in the catalogue.",
-  "¿Cómo pido precios?": "How do I get prices?",
-  "Descarga los catálogos de esta página o escríbenos por WhatsApp al +34 650 62 97 71 y hablamos de tu negocio.":
-    "Download the catalogues on this page or message us on WhatsApp at +34 650 62 97 71 and let's talk about your business.",
+  "Pide los catálogos. Mira precios por escrito. Prueba en pequeño. Decide con tus propios números.":
+    "Ask for the catalogues. See prices in writing. Test small. Decide with your own numbers.",
 
   /* ---- visitanos ---- */
   "Visítanos en Salamanca, Madrid | Helardy Maison Brunch":

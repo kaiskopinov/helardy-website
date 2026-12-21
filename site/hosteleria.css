@@ -107,3 +107,211 @@
   .page-hosteleria .inv-terms .terms-card .r-total .t-val{
     font-size:2rem}
 }
+
+/* ===== B2B page rebuild (plain deck, 21 Dec 2026) =====
+   Result list, catalogue cards + page viewer, what-you-get grid,
+   test-order steps, profit receipt, WhatsApp form, closing CTA.
+   Existing invoice identity above kept. */
+
+/* resultado + sin esto */
+.page-hosteleria .result-grid{display:grid;grid-template-columns:1.1fr .9fr;
+  gap:clamp(2rem,5vw,4rem);margin-top:2.5rem;align-items:start}
+.page-hosteleria .result-list{list-style:none;padding:0;display:grid;gap:0}
+.page-hosteleria .result-list li{font-family:var(--font-head);font-weight:600;
+  font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.25;color:var(--purple);
+  padding:1rem 0 1rem 2.2rem;position:relative;
+  border-bottom:2px dashed var(--lilac)}
+.page-hosteleria .result-list li::before{content:"✓";position:absolute;left:0;
+  color:var(--violet);font-family:var(--font-mono)}
+.page-hosteleria .without-box{background:var(--white);
+  border:2px solid var(--purple);border-radius:20px;padding:1.8rem;
+  box-shadow:8px 8px 0 var(--lilac);transform:rotate(.8deg)}
+.page-hosteleria .without-box h3{font-size:1.5rem;color:var(--purple);
+  margin-bottom:1rem}
+.page-hosteleria .without-list{list-style:none;padding:0;display:grid;gap:.65rem}
+.page-hosteleria .without-list li{padding-left:1.8rem;position:relative}
+.page-hosteleria .without-list li::before{content:"×";position:absolute;left:0;
+  color:var(--violet);font-family:var(--font-mono);font-weight:500}
+
+/* catalogue cards */
+.page-hosteleria .cat-band{background:#f3e8fb}
+.page-hosteleria .cat-cards{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.6rem;margin-top:2.5rem}
+.page-hosteleria .cat-card{display:flex;flex-direction:column;align-items:flex-start;
+  gap:.7rem;text-align:left;cursor:pointer;background:var(--offwhite);
+  border:2px dashed var(--violet);border-radius:20px;padding:1.6rem;
+  box-shadow:8px 8px 0 var(--lilac);font-family:var(--font-body);
+  color:var(--ink);min-height:44px}
+.page-hosteleria .cat-card:nth-child(1){transform:rotate(1deg)}
+.page-hosteleria .cat-card:nth-child(2){transform:rotate(-1.1deg)}
+.page-hosteleria .cat-card:nth-child(3){transform:rotate(.7deg)}
+.page-hosteleria .cat-card:hover,.page-hosteleria .cat-card:focus-visible{
+  border-style:solid;outline:3px solid var(--lilac);outline-offset:2px}
+.page-hosteleria .cat-card-num{font-family:var(--font-mono);font-size:.78rem;
+  letter-spacing:.18em;color:var(--violet);border-bottom:2px dashed var(--lilac);
+  padding-bottom:.5rem;width:100%}
+.page-hosteleria .cat-card-title{font-family:var(--font-head);font-weight:600;
+  font-size:1.8rem;line-height:1.1;color:var(--purple)}
+.page-hosteleria .cat-card-desc{font-size:1rem;line-height:1.55}
+.page-hosteleria .cat-card-meta{font-family:var(--font-mono);font-size:.75rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--violet)}
+.page-hosteleria .cat-card-action{margin-top:auto;font-weight:700;font-size:.8rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--purple);
+  text-decoration:underline;text-underline-offset:4px}
+
+/* catalogue viewer: tabs + stage + controls + thumbs */
+.page-hosteleria .cat-viewer{margin-top:3rem;background:var(--offwhite);
+  border:2px solid var(--purple);border-radius:24px;
+  box-shadow:10px 10px 0 rgba(45,10,63,.9);padding:clamp(1.2rem,3vw,2.2rem);
+  scroll-margin-top:7.5rem}
+.page-hosteleria .cat-tabs{display:flex;flex-wrap:wrap;gap:.7rem;
+  margin-bottom:1.6rem}
+.page-hosteleria .cat-tab{appearance:none;cursor:pointer;min-height:48px;
+  padding:.7rem 1.3rem;border-radius:999px;border:2px solid var(--purple);
+  background:var(--white);color:var(--purple);font-family:var(--font-body);
+  font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.page-hosteleria .cat-tab[aria-selected="true"]{background:var(--purple);
+  color:var(--offwhite)}
+.page-hosteleria .cat-tab:focus-visible{outline:3px solid var(--lilac);
+  outline-offset:2px}
+.page-hosteleria .cat-stage{position:relative;margin:0 auto;max-width:560px;
+  aspect-ratio:1076/1521;background:var(--lilac);border-radius:16px;
+  overflow:hidden;border:2px dashed var(--violet)}
+.page-hosteleria .cat-placeholder{position:absolute;inset:0;display:flex;
+  align-items:center;justify-content:center;text-align:center;padding:1rem;
+  font-family:var(--font-mono);font-size:.8rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--violet)}
+.page-hosteleria .cat-stage img{position:relative;z-index:2;width:100%;
+  height:100%;object-fit:contain;background:var(--white)}
+.page-hosteleria .cat-stage img.is-missing{opacity:0}
+.page-hosteleria .cat-controls{display:flex;align-items:center;
+  justify-content:center;gap:1.2rem;margin-top:1.2rem}
+.page-hosteleria .cat-nav{appearance:none;cursor:pointer;width:52px;height:52px;
+  border-radius:50%;border:2px solid var(--purple);background:var(--white);
+  color:var(--purple);font-size:1.25rem;line-height:1}
+.page-hosteleria .cat-nav:hover:not(:disabled){background:var(--lilac)}
+.page-hosteleria .cat-nav:disabled{opacity:.35;cursor:default}
+.page-hosteleria .cat-nav:focus-visible{outline:3px solid var(--lilac);
+  outline-offset:2px}
+.page-hosteleria .cat-counter{font-family:var(--font-mono);font-size:.95rem;
+  color:var(--violet);min-width:4.5rem;text-align:center}
+.page-hosteleria .cat-thumbs{display:flex;gap:.7rem;margin-top:1.2rem;
+  overflow-x:auto;padding:.4rem .2rem .8rem;scroll-snap-type:x proximity;
+  -webkit-overflow-scrolling:touch}
+.page-hosteleria .cat-thumb{appearance:none;cursor:pointer;flex:0 0 auto;
+  width:64px;aspect-ratio:1076/1521;padding:0;position:relative;overflow:hidden;
+  border-radius:10px;border:2px solid var(--lilac);background:var(--lilac);
+  scroll-snap-align:start}
+.page-hosteleria .cat-thumb img{width:100%;height:100%;object-fit:cover;
+  display:block}
+.page-hosteleria .cat-thumb.is-missing img{opacity:0}
+.page-hosteleria .cat-thumb.is-active{border-color:var(--purple);
+  box-shadow:4px 4px 0 var(--lilac)}
+.page-hosteleria .cat-thumb:focus-visible{outline:3px solid var(--violet);
+  outline-offset:2px}
+.page-hosteleria .cat-thumb-num{position:absolute;left:0;right:0;bottom:0;
+  font-family:var(--font-mono);font-size:.7rem;text-align:center;
+  background:rgba(45,10,63,.82);color:var(--offwhite);padding:.15rem 0}
+.page-hosteleria .cat-note{margin-top:.6rem;font-size:.95rem;color:var(--violet)}
+
+/* qué recibes: 21-item grid */
+.page-hosteleria .get-grid{list-style:none;padding:0;margin-top:2.5rem;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.page-hosteleria .get-grid li{background:var(--white);
+  border:2px solid var(--purple);border-radius:16px;padding:1.3rem;
+  box-shadow:6px 6px 0 var(--lilac)}
+.page-hosteleria .get-num{font-family:var(--font-mono);font-size:.75rem;
+  letter-spacing:.18em;color:var(--violet);display:block;margin-bottom:.6rem}
+.page-hosteleria .get-grid p{font-size:1rem;line-height:1.55}
+
+/* cómo funciona: 8 steps */
+.page-hosteleria .steps-band{background:var(--purple);color:var(--offwhite)}
+.page-hosteleria .steps-band h2{color:var(--white)}
+.page-hosteleria .steps-band .eyebrow{color:var(--lilac)}
+.page-hosteleria .steps-grid{list-style:none;padding:0;margin-top:2.5rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.page-hosteleria .steps-grid li{border:2px dashed rgba(212,179,232,.6);
+  border-radius:16px;padding:1.3rem}
+.page-hosteleria .step-num{display:inline-flex;align-items:center;
+  justify-content:center;width:44px;height:44px;border-radius:50%;
+  background:var(--lilac);color:var(--purple);font-family:var(--font-head);
+  font-weight:600;font-size:1.3rem;margin-bottom:.9rem}
+.page-hosteleria .steps-grid p{font-size:1rem;line-height:1.55}
+
+/* profit receipt: word total, smaller than a price total */
+.page-hosteleria .profit-receipt .r-total .t-val{font-size:2rem}
+
+/* enquiry form */
+.page-hosteleria .form-grid{display:grid;grid-template-columns:1fr 1fr;
+  gap:clamp(2rem,5vw,4rem);align-items:start}
+.page-hosteleria .b2b-form{display:grid;gap:1.2rem}
+.page-hosteleria .b2b-form .field{display:grid;gap:.45rem}
+.page-hosteleria .b2b-form label{font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--violet)}
+.page-hosteleria .b2b-form label .optional{text-transform:none;letter-spacing:0}
+.page-hosteleria .b2b-form input,.page-hosteleria .b2b-form select,
+.page-hosteleria .b2b-form textarea{width:100%;min-height:52px;
+  font-family:var(--font-body);font-size:16px;color:var(--ink);
+  background:var(--white);border:2px solid var(--purple);border-radius:12px;
+  padding:.8rem 1rem}
+.page-hosteleria .b2b-form textarea{resize:vertical;min-height:112px}
+.page-hosteleria .b2b-form :is(input,select,textarea):focus-visible{
+  outline:3px solid var(--lilac);outline-offset:1px}
+.page-hosteleria .b2b-form [aria-invalid="true"]{border-color:#a11c4d}
+.page-hosteleria .b2b-form .field-error{font-size:.95rem;color:#a11c4d}
+.page-hosteleria .b2b-submit{appearance:none;cursor:pointer;min-height:56px;
+  border:2px solid var(--purple);border-radius:14px;background:var(--purple);
+  color:var(--offwhite);font-family:var(--font-body);font-weight:700;
+  font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:1rem 1.6rem;box-shadow:6px 6px 0 var(--lilac)}
+.page-hosteleria .b2b-submit:hover{background:var(--violet)}
+.page-hosteleria .b2b-submit:focus-visible{outline:3px solid var(--lilac);
+  outline-offset:2px}
+.page-hosteleria .form-note{font-size:.95rem;color:var(--violet)}
+.page-hosteleria .b2b-thanks{background:var(--white);
+  border:2px solid var(--purple);border-radius:20px;padding:1.8rem;
+  box-shadow:8px 8px 0 var(--lilac)}
+.page-hosteleria .b2b-thanks h3{font-size:1.6rem;color:var(--purple);
+  margin-bottom:.8rem}
+.page-hosteleria .b2b-thanks a{font-weight:700;color:var(--violet);
+  display:inline-flex;align-items:center;min-height:44px}
+
+/* closing */
+.page-hosteleria .closing-band .lede{color:var(--offwhite)}
+
+@media (max-width:1020px){
+  .page-hosteleria .result-grid,.page-hosteleria .form-grid{
+    grid-template-columns:1fr}
+  .page-hosteleria .cat-cards{grid-template-columns:1fr}
+  .page-hosteleria .cat-card{transform:none}
+  .page-hosteleria .get-grid{grid-template-columns:repeat(2,1fr)}
+  .page-hosteleria .steps-grid{grid-template-columns:repeat(2,1fr)}
+  .page-hosteleria .without-box{transform:none}
+}
+
+/* Mobile 360/390: stack clean, 44px+ taps, 16px inputs. */
+@media (max-width:640px){
+  .page-hosteleria .result-grid{gap:2rem;margin-top:2rem}
+  .page-hosteleria .result-list li{font-size:1.3rem;padding:.85rem 0 .85rem 2rem}
+  .page-hosteleria .without-box{padding:1.25rem;box-shadow:6px 6px 0 var(--lilac)}
+  .page-hosteleria .cat-cards{gap:1rem;margin-top:2rem}
+  .page-hosteleria .cat-card{padding:1.25rem;box-shadow:6px 6px 0 var(--lilac)}
+  .page-hosteleria .cat-card-title{font-size:1.6rem}
+  .page-hosteleria .cat-viewer{margin-top:2rem;padding:1rem;
+    box-shadow:6px 6px 0 rgba(45,10,63,.9);border-radius:20px}
+  .page-hosteleria .cat-tabs{gap:.5rem;margin-bottom:1.1rem}
+  .page-hosteleria .cat-tab{flex:1 1 auto;min-height:48px;padding:.65rem .8rem;
+    font-size:.78rem}
+  .page-hosteleria .cat-stage{max-width:100%}
+  .page-hosteleria .cat-nav{width:52px;height:52px}
+  .page-hosteleria .cat-thumb{width:60px}
+  .page-hosteleria .get-grid{grid-template-columns:1fr;gap:1rem;margin-top:2rem}
+  .page-hosteleria .get-grid li{padding:1.1rem;box-shadow:5px 5px 0 var(--lilac)}
+  .page-hosteleria .steps-grid{grid-template-columns:1fr;gap:1rem;margin-top:2rem}
+  .page-hosteleria .steps-grid li{padding:1.1rem}
+  .page-hosteleria .profit-receipt .r-total .t-val{font-size:1.6rem}
+  .page-hosteleria .b2b-form input,.page-hosteleria .b2b-form select,
+  .page-hosteleria .b2b-form textarea{font-size:16px;min-height:52px}
+  .page-hosteleria .b2b-submit{width:100%}
+  .page-hosteleria .b2b-thanks{padding:1.25rem;box-shadow:6px 6px 0 var(--lilac)}
+}
