@@ -1,0 +1,162 @@
+/* Helardy mobile fullscreen menu.
+   Ported from Kai's GSAP React component (21 Dec 2026), vanilla:
+   React state -> .is-open/.is-closing classes, GSAP timelines ->
+   CSS transitions with per-item transition-delay stagger.
+   Source constants kept: CustomEase "main" = cubic-bezier(.65,.01,.05,.99),
+   default duration .7s; backdrop layers xPercent 101 -> 0, stagger
+   .12, duration .575; nav links yPercent 140 + rotate 10 -> 0,
+   stagger .05, delay .35; fade targets stagger .04, delay .55;
+   button text yPercent slide, plus icon rotate 315deg; ambient
+   shapes pop scale .5/rotate -10 -> 1/0, .6s back.out(1.7) feel
+   via cubic-bezier(.34,1.56,.64,1), element stagger .08.
+   Helardy adaptation: deep purple panel, lilac/off-white layer
+   edges, Ganache awning stripes + scallop (components.css ports),
+   Fraunces links. Mobile only (<=860px); desktop untouched. */
+
+.menu-btn,.menu-overlay{display:none}
+
+@media (max-width:860px){
+  /* one-row header: logo + ES|EN + Menu. Swipeable nav row and
+     header Reservar retire; Reservar lives in menu + sticky bar. */
+  .site-header{flex-wrap:nowrap;padding:.55rem 1rem}
+  .site-header .nav-left{display:none}
+  .site-header .header-book{display:none}
+  .logo-slot{order:1}
+  .nav-right{order:2;margin-left:auto}
+
+  /* header rides above the overlay so button/toggle stay tappable */
+  body.menu-open .topbar{z-index:80}
+  body.menu-open .site-header{background:transparent;color:var(--white);
+    box-shadow:none}
+  body.menu-open .site-header .logo-img{filter:brightness(0) invert(1)}
+  body.menu-open{overflow:hidden}
+  body.menu-open .sticky-book{display:none}
+
+  /* --- menu button: Menu/Close text swap + plus icon (source) --- */
+  .menu-btn{display:inline-flex;align-items:center;gap:.55rem;min-height:44px;
+    appearance:none;background:transparent;border:2px solid currentColor;
+    border-radius:999px;color:inherit;cursor:pointer;padding:.5rem .9rem;
+    font-family:var(--font-mono);font-size:.72rem;font-weight:500;
+    letter-spacing:.12em;text-transform:uppercase}
+  .menu-btn:focus-visible{outline:2px solid var(--lilac);outline-offset:2px}
+  .menu-btn-text{display:block;height:1em;overflow:hidden;line-height:1}
+  .menu-btn-text span{display:block;height:1em;line-height:1;
+    transition:transform .7s cubic-bezier(.65,.01,.05,.99)}
+  .menu-btn[aria-expanded="true"] .menu-btn-text span{transform:translateY(-100%)}
+  .menu-btn-icon{width:14px;height:14px;flex:0 0 auto;
+    transition:transform .7s cubic-bezier(.65,.01,.05,.99)}
+  .menu-btn[aria-expanded="true"] .menu-btn-icon{transform:rotate(315deg)}
+
+  /* --- overlay + backdrop layers (source: .overlay, .backdrop-layer) --- */
+  .menu-overlay{display:block;position:fixed;inset:0;z-index:70;
+    visibility:hidden;pointer-events:none}
+  .menu-overlay.is-open,.menu-overlay.is-closing{visibility:visible}
+  .menu-overlay.is-open{pointer-events:auto}
+  .menu-dim{position:absolute;inset:0;background:rgba(45,10,63,.55);
+    opacity:0;transition:opacity .7s cubic-bezier(.65,.01,.05,.99)}
+  .menu-overlay.is-open .menu-dim{opacity:1}
+  .menu-layer{position:absolute;inset:0;transform:translateX(101%);
+    transition:transform .575s cubic-bezier(.65,.01,.05,.99)}
+  .menu-layer--1{background:var(--lilac);transition-delay:0s}
+  .menu-layer--2{background:var(--offwhite);transition-delay:.12s}
+  .menu-layer--3{background:var(--purple);color:var(--offwhite);
+    transition-delay:.24s;overflow-y:auto;overscroll-behavior:contain}
+  .menu-overlay.is-open .menu-layer{transform:translateX(0)}
+  /* close: source slides whole menu xPercent 120, overlay fades */
+  .menu-overlay.is-closing .menu-layer{transform:translateX(120%);
+    transition-duration:.7s;transition-delay:0s}
+  .menu-overlay.is-closing .menu-dim{opacity:0}
+
+  /* awning stripes + scallop accents (Ganache ports, components.css) */
+  .menu-stripes{height:26px;flex:0 0 auto;
+    background:repeating-linear-gradient(90deg,var(--violet) 0 26px,var(--purple) 26px 52px);
+    border-bottom:2px solid rgba(212,179,232,.4)}
+  .menu-scallop{height:18px;flex:0 0 auto;margin-top:auto;
+    background-image:radial-gradient(circle at 50% 100%,var(--lilac) 17.5px,transparent 18px);
+    background-size:36px 18px;background-repeat:repeat-x;background-position:center bottom;
+    opacity:.55}
+
+  .menu-sheet{position:relative;display:flex;flex-direction:column;
+    min-height:100%;padding:7.5rem 1.4rem 1.6rem}
+
+  /* --- ambient shapes (source: .ambient-background-shapes) --- */
+  .menu-shapes{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+  .menu-shape{position:absolute;right:-18%;top:16%;width:78vw;max-width:380px;
+    opacity:0;transition:opacity .3s ease}
+  .menu-shape.active{opacity:1}
+  .menu-shape .shape-element{transform-box:fill-box;transform-origin:center}
+  .menu-shape.active .shape-element{animation:menu-shape-pop .6s cubic-bezier(.34,1.56,.64,1) both}
+  .menu-shape.active .shape-element:nth-child(2){animation-delay:.08s}
+  .menu-shape.active .shape-element:nth-child(3){animation-delay:.16s}
+  .menu-shape.active .shape-element:nth-child(4){animation-delay:.24s}
+  .menu-shape.active .shape-element:nth-child(5){animation-delay:.32s}
+  @keyframes menu-shape-pop{
+    from{transform:scale(.5) rotate(-10deg);opacity:0}
+    to{transform:scale(1) rotate(0deg);opacity:1}}
+
+  /* --- big links (source: .nav-link yPercent 140 rotate 10) --- */
+  .menu-list{list-style:none;position:relative;z-index:2}
+  .menu-item{overflow:hidden}
+  .menu-link{display:flex;align-items:baseline;gap:.8rem;text-decoration:none;
+    font-family:var(--font-head);font-weight:600;line-height:1.12;
+    font-size:clamp(2.1rem,10vw,3rem);color:var(--offwhite);
+    padding:.32rem 0;min-height:52px;
+    transform:translateY(140%) rotate(10deg);transform-origin:0 100%;
+    transition:transform .7s cubic-bezier(.65,.01,.05,.99)}
+  .menu-link .menu-num{font-family:var(--font-mono);font-size:.72rem;
+    letter-spacing:.14em;color:var(--lilac)}
+  .menu-link[aria-current="page"]{color:var(--lilac);font-style:italic}
+  .menu-link:focus-visible{outline:2px solid var(--lilac);outline-offset:2px}
+  .menu-overlay.is-open .menu-link{transform:translateY(0) rotate(0)}
+  .menu-overlay.is-open .menu-item:nth-child(1) .menu-link{transition-delay:.35s}
+  .menu-overlay.is-open .menu-item:nth-child(2) .menu-link{transition-delay:.40s}
+  .menu-overlay.is-open .menu-item:nth-child(3) .menu-link{transition-delay:.45s}
+  .menu-overlay.is-open .menu-item:nth-child(4) .menu-link{transition-delay:.50s}
+  .menu-overlay.is-open .menu-item:nth-child(5) .menu-link{transition-delay:.55s}
+  .menu-overlay.is-open .menu-item:nth-child(6) .menu-link{transition-delay:.60s}
+  .menu-overlay.is-open .menu-item:nth-child(7) .menu-link{transition-delay:.65s}
+
+  /* Reservar ticket CTA (Brewora ticket-stub pattern, components.css kin) */
+  .menu-book{position:relative;z-index:2;display:flex;align-items:center;
+    margin-top:1.4rem;background:var(--lilac);color:var(--purple);
+    border-radius:16px;text-decoration:none;overflow:hidden;
+    box-shadow:7px 7px 0 rgba(0,0,0,.35)}
+  .menu-book .label{flex:1;text-align:center;padding:1.05rem .9rem;
+    font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+  .menu-book .stub{flex:0 0 52px;align-self:stretch;display:flex;
+    align-items:center;justify-content:center;font-size:1.1rem;
+    border-left:2px dashed rgba(45,10,63,.45)}
+
+  /* --- footer fade targets (source: [data-menu-fade]) --- */
+  .menu-foot{position:relative;z-index:2;margin-top:1.8rem;
+    display:flex;flex-direction:column;gap:.55rem;
+    font-family:var(--font-mono);font-size:.78rem;letter-spacing:.06em;
+    color:var(--lilac)}
+  .menu-foot a{color:var(--offwhite);text-decoration:none;
+    display:inline-flex;align-items:center;min-height:44px}
+  .menu-foot .menu-rating{color:var(--offwhite)}
+  .menu-foot .lang-switch{align-self:flex-start;color:var(--offwhite)}
+  [data-menu-fade]{opacity:0;transform:translateY(24px);
+    transition:opacity .7s cubic-bezier(.65,.01,.05,.99),
+               transform .7s cubic-bezier(.65,.01,.05,.99)}
+  .menu-overlay.is-open [data-menu-fade]{opacity:1;transform:translateY(0)}
+  .menu-overlay.is-open [data-menu-fade="1"]{transition-delay:.55s}
+  .menu-overlay.is-open [data-menu-fade="2"]{transition-delay:.59s}
+  .menu-overlay.is-open [data-menu-fade="3"]{transition-delay:.63s}
+  .menu-overlay.is-open [data-menu-fade="4"]{transition-delay:.67s}
+  .menu-overlay.is-open [data-menu-fade="5"]{transition-delay:.71s}
+
+  /* header shrinks to one row: page tops reclaim the nav-row height */
+  .blog-head,.article-head,.legal-hero{padding-top:7.5rem}
+  .page-feedback .page-hero-inner{padding-top:8.5rem}
+  .hero-inner{padding-top:9.25rem}
+  .cat-bar{top:7.3rem}
+  .menu-panel{scroll-margin-top:11.45rem}
+  .builder-band .gn-cb .tk{top:7.65rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .menu-layer,.menu-link,.menu-dim,.menu-btn-text span,.menu-btn-icon,
+  [data-menu-fade]{transition:none}
+  .menu-shape.active .shape-element{animation:none}
+}

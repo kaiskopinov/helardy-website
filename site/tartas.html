@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tartas por encargo en Madrid | Helardy Maison Brunch</title>
+<meta name="description" content="Tartas artesanas hechas a mano en nuestro obrador de Salamanca: clásicas, de boda, cumpleaños, empresa, comuniones y roscón. Tartas enteras 35–60 €, encargo con 2–3 días, entrega en Madrid 6,90 € y gratis desde 60 €.">
+<meta property="og:title" content="Tartas por encargo — Helardy Maison Brunch">
+<meta property="og:description" content="Tartas hechas a mano en Conde de Peñalver 29. 35–60 €, 2–3 días de antelación, recogida o entrega en Madrid.">
+<meta property="og:image" content="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-11.jpg?width=1200">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://cartahelardy.shop/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Headline face: Fraunces working default, Kai confirms A/B/C.
+     Body Inter. DM Mono meta from Ganache type system. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tartas.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Helardy Maison Brunch",
+"address":{"@type":"PostalAddress","streetAddress":"Calle del Conde de Peñalver 29",
+"addressLocality":"Madrid","postalCode":"28006","addressCountry":"ES"},
+"telephone":"+34650629771","priceRange":"€€",
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"808"}}
+</script>
+<link rel="stylesheet" href="menu.css">
+</head>
+<body class="page-tartas">
+
+<div class="topbar">
+  <div class="announce">Helardy Maison Brunch · Conde de Peñalver 29 · Salamanca · Reserva tu mesa</div>
+  <!-- Header matches homepage. Brewora SolidNav.tsx behaviour.
+       Logo: real SVG artwork, never retyped. -->
+  <header class="site-header">
+    <nav class="nav-left" aria-label="Principal">
+      <a href="carta.html">Carta</a>
+      <a href="tartas.html" aria-current="page">Tartas</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="hosteleria.html">Hostelería</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="logo-slot" href="index.html" aria-label="Helardy Maison Brunch">
+      <img class="logo-img" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch">
+    </a>
+    <div class="nav-right">
+      <a class="header-book" href="reservar.html">Reservar mesa</a>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- HERO — Ganache Stripes.tsx awning + Scallop.tsx edge + receipt
+       ticket motif, same system as homepage. -->
+  <section class="hero cakes-hero">
+    <p class="ghost-word" aria-hidden="true">tartas</p>
+    <div class="hero-stripes gn-stripes" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow eyebrow--light">Obrador propio · Salamanca</p>
+        <h1>Tartas hechas a mano, <em>por encargo</em></h1>
+        <p class="lede">Tartas artesanales elaboradas a mano en nuestro obrador de Madrid. Desde clásicos como la tarta de chocolate hasta creaciones únicas como la tarta de pistacho y frambuesa o la tarta vegana de aguacate.</p>
+        <div class="hero-tag"><div class="gn-gifttag cc-tag" role="note" aria-label="Obrador · Salamanca">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">Obrador · Salamanca</span></div>
+            </div>
+          </div></div>
+        <div class="cta-row">
+          <a class="bw-ticket-btn" href="#constructor"><span class="label">Encargar mi tarta</span><span class="stub" aria-hidden="true">→</span></a>
+          <a class="bw-ticket-btn" href="#colecciones"><span class="label">Ver colecciones</span><span class="stub" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="gn-stamp cakes-hero-stamp" role="img" aria-label="Hecha a mano · Por encargo ·">
+          <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="gn-st-tartas-hero" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+            <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+            <text><textPath href="#gn-st-tartas-hero" textLength="236" lengthAdjust="spacing">Hecha a mano · Por encargo · Hecha a mano · Por encargo · </textPath></text>
+          </svg>
+          <svg class="centre" viewBox="0 0 100 100" aria-hidden="true"><text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text></svg>
+        </span>
+        <div class="hero-arch">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-11.jpg?width=1200" alt="Tartaleta de limón con merengue Helardy" fetchpriority="high">
+        </div>
+        <div class="bw-receipt hero-ticket">
+          <span class="r-stamp">2–3 días</span>
+          <p class="r-head">Tartas por encargo</p>
+          <div class="r-row"><span>Tarta entera</span><span class="dots"></span><span class="val">35–60 €</span></div>
+          <div class="r-row"><span>Antelación</span><span class="dots"></span><span class="val">2–3 días</span></div>
+          <div class="r-row"><span>Entrega en Madrid</span><span class="dots"></span><span class="val">6,90 €</span></div>
+          <div class="r-row"><span>Entrega gratis</span><span class="dots"></span><span class="val">desde 60 €</span></div>
+          <div class="r-total"><span class="t-label">Recogida</span><span class="t-val">Gratis</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="gn-scallop hero-scallop" aria-hidden="true"></div>
+  </section>
+
+  <!-- SIGNATURE BOOK — ported from Ganache CakeBook.tsx.
+       Click-driven only here: no autoplay, no forced auto-turn.
+       Leaf-turn animation, D=1150ms, reduced-motion 400ms fade. -->
+  <section class="band band--purple signature-xl" id="signature">
+    <p class="ghost-word ghost-word--book" aria-hidden="true">la casa</p>
+    <div class="wrap">
+      <p class="eyebrow eyebrow--light">Las de la casa</p>
+      <h2>El libro de <em>nuestras tartas</em></h2>
+      <p class="lede">Pasa las páginas. Precios de tarta entera donde la carta los publica.</p>
+      <div class="gn-bk" id="cake-book"></div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS — real photos lead. AI-named celebration images
+       flagged in comments; no real photo exists for those collections
+       in the manifest yet. Replace on reshoot. -->
+  <section class="band collections-band" id="colecciones">
+    <div class="wrap">
+      <p class="eyebrow">Colecciones</p>
+      <h2>Una tarta para <em>cada ocasión</em></h2>
+      <p class="lede">Cumpleaños, celebraciones o simplemente darte un capricho. Recogida en tienda o entrega en Madrid.</p>
+      <div class="collection-grid">
+        <article class="collection-card">
+          <div class="gn-wavycard cc-wavy" data-scallop="44" data-corner="40" aria-hidden="true">
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="cc-wavy-fill" d="M0 0H600V400H0Z"/></svg>
+        </div>
+        <div class="gn-gifttag cc-tag" role="note" aria-label="35–60 €">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">35–60 €</span></div>
+            </div>
+          </div>
+          
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYORIGINAL-13Large.jpg?width=800" alt="Tarta de chocolate y frambuesa Helardy" loading="lazy">
+          <div class="cc-body"><p class="rank">01 · Las de siempre</p><h3>Clásicas</h3>
+          <p>Cipriani, chocolate, miel, fraisier, pistacho y frambuesa, vegana de aguacate.</p>
+          <p class="price">enteras 35–60 €</p></div>
+        </article>
+        <article class="collection-card">
+          <div class="gn-wavycard cc-wavy" data-scallop="44" data-corner="40" aria-hidden="true">
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="cc-wavy-fill" d="M0 0H600V400H0Z"/></svg>
+        </div>
+        <div class="gn-gifttag cc-tag" role="note" aria-label="WhatsApp">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">WhatsApp</span></div>
+            </div>
+          </div>
+          
+          <!-- AI-named image: ChatGPTImageJun8_2026_03_38_48PM.png — flagged, replace with real photo -->
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/ChatGPTImageJun8_2026_03_38_48PM.png?width=800" alt="Tarta de boda Helardy" loading="lazy">
+          <div class="cc-body"><p class="rank">02 · El gran día</p><h3>Boda</h3>
+          <p>Clásica con flores, vintage, rayas con flores naturales, detalles en oro y rosas.</p>
+          <p class="price">consulta por WhatsApp</p></div>
+        </article>
+        <article class="collection-card">
+          <div class="gn-wavycard cc-wavy" data-scallop="44" data-corner="40" aria-hidden="true">
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="cc-wavy-fill" d="M0 0H600V400H0Z"/></svg>
+        </div>
+        <div class="gn-gifttag cc-tag" role="note" aria-label="WhatsApp">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">WhatsApp</span></div>
+            </div>
+          </div>
+          
+          <!-- AI-named image: ChatGPTImageJun9_2026_11_30_21AM.png — flagged, replace with real photo -->
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/ChatGPTImageJun9_2026_11_30_21AM.png?width=800" alt="Tarta de cumpleaños Helardy" loading="lazy">
+          <div class="cc-body"><p class="rank">03 · A soplar</p><h3>Cumpleaños</h3>
+          <p>Confeti, vintage bicolor, macarons, Heartbreaker. Con tu mensaje encima.</p>
+          <p class="price">consulta por WhatsApp</p></div>
+        </article>
+        <article class="collection-card">
+          <div class="gn-wavycard cc-wavy" data-scallop="44" data-corner="40" aria-hidden="true">
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="cc-wavy-fill" d="M0 0H600V400H0Z"/></svg>
+        </div>
+        <div class="gn-gifttag cc-tag" role="note" aria-label="WhatsApp">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">WhatsApp</span></div>
+            </div>
+          </div>
+          
+          <!-- AI-named image: ChatGPTImageJun8_2026_04_27_47PM.png — flagged, replace with real photo -->
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/ChatGPTImageJun8_2026_04_27_47PM.png?width=800" alt="Tarta de empresa Helardy" loading="lazy">
+          <div class="cc-body"><p class="rank">04 · Con tu logo</p><h3>Empresa</h3>
+          <p>Un piso, dos pisos o rectangular, con el logo de tu empresa.</p>
+          <p class="price">consulta por WhatsApp</p></div>
+        </article>
+        <article class="collection-card">
+          <div class="gn-wavycard cc-wavy" data-scallop="44" data-corner="40" aria-hidden="true">
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="cc-wavy-fill" d="M0 0H600V400H0Z"/></svg>
+        </div>
+        <div class="gn-gifttag cc-tag" role="note" aria-label="WhatsApp">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">WhatsApp</span></div>
+            </div>
+          </div>
+          
+          <!-- AI-named image: ChatGPT_Image_Jun_9_2026_10_40_34_AM.png — flagged, replace with real photo -->
+          <img src="https://helardymaisonbrunch.com/cdn/shop/collections/ChatGPT_Image_Jun_9_2026_10_40_34_AM.png?width=800" alt="Tarta de comunión Helardy" loading="lazy">
+          <div class="cc-body"><p class="rank">05 · Día especial</p><h3>Comuniones</h3>
+          <p>Flores u olivo. Bodas, comuniones y mesas dulces piden algo más de tiempo.</p>
+          <p class="price">consulta por WhatsApp</p></div>
+        </article>
+        <article class="collection-card">
+          <div class="gn-wavycard cc-wavy" data-scallop="44" data-corner="40" aria-hidden="true">
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="cc-wavy-fill" d="M0 0H600V400H0Z"/></svg>
+        </div>
+        <div class="gn-gifttag cc-tag" role="note" aria-label="2–3 días">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#4A1A6B" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">2–3 días</span></div>
+            </div>
+          </div>
+          
+          <!-- Manifest report-only roscón filename 404ed on HEAD check;
+               inventory blog photo used instead (real photography). -->
+          <img src="https://helardymaisonbrunch.com/cdn/shop/articles/roscon-de-reyes-con-nata-artesano-helardy-madrid.jpg?width=800" alt="Roscón de Reyes con nata Helardy" loading="lazy">
+          <div class="cc-body"><p class="rank">06 · Temporada</p><h3>Roscón y Navidad</h3>
+          <p>Roscón clásico, con nata, de chocolate o de pistacho. Masa brioche de fermentación lenta, agua de azahar y naranja.</p>
+          <p class="price">encarga con 2–3 días</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- LEAD-TIME CLOCK — ported from Ganache BakeClock.tsx, adapted
+       honest: the clock counts DAYS of lead time (encarga hoy, recoge
+       en 2-3 dias), never fake bake hours. Pinned scroll sweep, step
+       list lighting, photo fade, caption card and round sticker photo
+       keep BakeClock mechanics; list mode on phones/reduced motion.
+       Logic in tartas.js (gn-bc). -->
+  <section class="band bakeclock-band" id="plazos">
+    <div class="wrap">
+      <p class="eyebrow">El reloj del obrador</p>
+      <h2>Encarga hoy. <em>Recoge en 2–3 días.</em></h2>
+      <p class="lede">Sin prisas y sin atajos: tu tarta se hace a mano cuando la encargas. Sigue el reloj.</p>
+      <div class="gn-bc" id="bake-clock" data-mode="list"></div>
+    </div>
+  </section>
+
+  <!-- CAKE JOURNEY — ported from Ganache Journey.tsx: sideways pinned
+       cards, rail fill, dot lighting; list grid on phones/reduced
+       motion. Obrador to your table, honest steps only. Logic in
+       tartas.js (gn-jy). -->
+  <section class="band band--purple journey-band" id="viaje">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--light">Del obrador a tu mesa</p>
+      <h2>El viaje de <em>tu tarta</em></h2>
+      <div class="gn-jy" id="cake-journey" data-mode="list" role="list" aria-label="El viaje de tu tarta"></div>
+    </div>
+  </section>
+
+  <!-- BUILDER — ported from Ganache CakeBuilder.tsx.
+       Steps, defaults, sticky ticket, date rule, validation and
+       scroll-to-enquiry logic live in tartas.js. Estimate stays a
+       35–60 € range: price structure per size/flavour/finish is not
+       confirmed, so no surcharges print. -->
+  <section class="band builder-band" id="constructor">
+    <div class="wrap">
+      <p class="eyebrow">Encargo paso a paso</p>
+      <h2>Construye <em>tu tarta</em></h2>
+      <p class="lede">Elige tamaño, sabor y acabado. El ticket suma tu estimación en vivo. El precio final se confirma por WhatsApp.</p>
+      <div class="gn-cb" id="cake-builder"></div>
+    </div>
+  </section>
+
+  <!-- ENQUIRY — CakeBuilder.tsx send() copies the summary into this
+       form and scrolls here. Final step opens WhatsApp prefilled.
+       No fake checkout. -->
+  <section class="band band--purple enquiry-band" id="consulta">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="eyebrow">Último paso</p>
+        <h2>Envía tu <em>consulta</em></h2>
+        <p class="lede">Tu tarta viaja escrita en el mensaje. Solo añade tu nombre. Confirmamos precio final y hora por WhatsApp.</p>
+      </div>
+      <form id="order-form" class="enquiry-form" novalidate>
+        <label>Tu nombre
+          <input type="text" name="Nombre" autocomplete="name" placeholder="Nombre">
+        </label>
+        <label>Fecha
+          <input type="text" name="Fecha" readonly placeholder="Elige fecha en el constructor">
+        </label>
+        <label>Tu tarta
+          <textarea name="Tu tarta" rows="6" readonly placeholder="Tu selección aparece aquí"></textarea>
+        </label>
+        <label>Estimación
+          <input type="text" name="Estimación" readonly placeholder="35–60 €">
+        </label>
+        <label>Recogida o entrega
+          <input type="text" name="Recogida o entrega" readonly placeholder="Recogida en tienda">
+        </label>
+        <a class="bw-ticket-btn bw-ticket-btn--dark enquiry-go" id="whatsapp-go" href="https://wa.me/34650629771" target="_blank" rel="noopener"><span class="label">Enviar por WhatsApp</span><span class="stub" aria-hidden="true">→</span></a>
+        <p class="enquiry-note">Sin pago online. Confirmamos todo por WhatsApp en el +34 650 62 97 71.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ — Ganache/Brewora FAQ Item, split with sticky header -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="eyebrow">Preguntas</p>
+        <h2>Antes de <em>encargar</em></h2>
+        <p class="lede">Lo que más nos preguntan por WhatsApp, respondido aquí.</p>
+      </div>
+      <div>
+        <div class="faq-item" data-open="1">
+          <button aria-expanded="true">¿Con cuánta antelación encargo?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Las tartas por encargo necesitan 2–3 días de antelación. Bodas, comuniones y mesas dulces piden algo más de tiempo.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Cuánto cuesta una tarta entera?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Las tartas enteras de la carta van de 35 a 60 €: la vegana de aguacate y frutos rojos cuesta 35 €, la de miel 55 € y la de pistacho y frambuesa 60 €. El precio final de tu encargo se confirma por WhatsApp.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Entregáis a domicilio?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Entrega refrigerada en Madrid por 6,90 €, gratis desde 60 €. También recogida en tienda, en Calle del Conde de Peñalver 29.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Puedo poner un mensaje en la tarta?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Escríbelo en el paso de mensaje del constructor y viaja dentro de tu consulta de WhatsApp.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Hacéis tartas de boda y comunión?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Clásicas con flores, vintage, con rayas y flores naturales o detalles en oro y rosas. Escríbenos con tiempo por WhatsApp al +34 650 62 97 71.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER — matches homepage. Real logo artwork + Ganache Stamp.tsx -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="gn-stamp footer-stamp" href="visitanos.html" aria-label="Helardy, maison brunch, Salamanca">
+      <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="gn-st-p2" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+        <text><textPath href="#gn-st-p2" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+      </svg>
+      <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+        <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+      </svg>
+    </a>
+    <img class="footer-logo" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch" loading="lazy">
+    <div class="footer-grid">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="carta.html">Carta</a>
+        <a href="tartas.html">Tartas</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="hosteleria.html">Hostelería</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="domicilio.html">Domicilio</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <p>Calle del Conde de Peñalver 29 · 28006 Madrid<br>
+      <a href="tel:+34650629771">+34 650 62 97 71</a> ·
+      <a href="https://instagram.com/helardy_maisonbrunch">@helardy_maisonbrunch</a></p>
+    </div>
+    <p class="footer-meta">Helardy Maison Brunch · Obrador propio · Brunch 7 días</p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="legal.html#privacidad">Privacidad</a>
+      <a href="legal.html#cookies">Cookies</a>
+      <a href="legal.html#terminos">Términos</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="sticky-book" href="reservar.html">Reservar mesa</a>
+
+<script src="components.js"></script>
+<script src="tartas.js"></script>
+<script src="i18n-home.js"></script>
+<script src="i18n.js"></script>
+<script src="menu.js" defer></script>
+</body>
+</html>

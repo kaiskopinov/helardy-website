@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservar mesa en Salamanca, Madrid | Helardy Maison Brunch</title>
+<meta name="description" content="Reserva tu mesa en Helardy Maison Brunch, Calle del Conde de Peñalver 29, Salamanca, Madrid. Elige día, hora preferida y personas. Te confirmamos por WhatsApp.">
+<meta property="og:title" content="Reservar mesa en Salamanca, Madrid | Helardy Maison Brunch">
+<meta property="og:description" content="Reserva tu mesa en Helardy Maison Brunch, Calle del Conde de Peñalver 29, Salamanca, Madrid. Elige día, hora preferida y personas. Te confirmamos por WhatsApp.">
+<meta property="og:image" content="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-14_copy_Large_a6f832ab-fed9-46e1-ab9c-e4de318afb98.jpg?width=1200">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://cartahelardy.shop/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Headline face: Fraunces working default, Kai confirms A/B/C.
+     Body Inter. DM Mono meta from Ganache type system. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="reservar.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Helardy Maison Brunch",
+"address":{"@type":"PostalAddress","streetAddress":"Calle del Conde de Peñalver 29",
+"addressLocality":"Madrid","postalCode":"28006","addressCountry":"ES"},
+"telephone":"+34650629771","priceRange":"€€",
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"808"},
+"acceptsReservations":"True"}
+</script>
+<link rel="stylesheet" href="menu.css">
+</head>
+<body class="page-reservar">
+
+<div class="topbar">
+  <div class="announce">Helardy Maison Brunch · Conde de Peñalver 29 · Salamanca · Reserva tu mesa</div>
+  <!-- Header: Brewora SolidNav.tsx behaviour (solid past 0.85 viewport).
+       Logo: real SVG artwork, never retyped. -->
+  <header class="site-header">
+    <nav class="nav-left" aria-label="Principal">
+      <a href="carta.html">Carta</a>
+      <a href="tartas.html">Tartas</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="hosteleria.html">Hostelería</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="logo-slot" href="index.html" aria-label="Helardy Maison Brunch">
+      <img class="logo-img" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch">
+    </a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+      <a class="header-book" href="reservar.html" aria-current="page">Reservar mesa</a>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- PAGE HERO — Ganache Stripes.tsx awning + Scallop.tsx edge +
+       Stamp.tsx badge, reused from components.css. -->
+  <section class="page-hero res-hero">
+    <div class="page-hero-stripes gn-stripes" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <div>
+        <p class="eyebrow eyebrow--light">Reservas</p>
+        <h1>Tu mesa en <em>Salamanca</em>, sin prisas</h1>
+        <p class="lede">Elige día, hora preferida y cuántos venís. La solicitud nos llega por WhatsApp y te confirmamos la mesa en el mismo chat.</p>
+        <div class="cta-row">
+          <a class="bw-ticket-btn" href="#reserva"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a>
+          <a class="bw-ticket-btn" href="https://wa.me/34650629771"><span class="label">WhatsApp directo</span><span class="stub" aria-hidden="true">→</span></a>
+        </div>
+        <!-- ported from Ganache GiftTag.tsx -->
+        <div class="hero-tag res-tag">
+          <div class="gn-gifttag" role="note" aria-label="Sin pago, confirmación por WhatsApp">
+            <svg class="str" viewBox="0 0 64 54" aria-hidden="true"><path d="M63 30 C 48 30, 40 8, 26 10 S 6 22, 1 2" fill="none" stroke="#D4B3E8" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="edge"><div class="face"></div>
+              <div class="row"><span class="hole"></span><span class="txt">Sin pago · WhatsApp</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-hero-visual">
+        <!-- ported from Ganache Stamp.tsx -->
+        <a class="gn-stamp page-hero-stamp" href="reservar.html" aria-label="Helardy, maison brunch, Salamanca">
+          <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="gn-st-res" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+            <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+            <text><textPath href="#gn-st-res" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+          </svg>
+          <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+            <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+          </svg>
+        </a>
+        <div class="page-hero-arch">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-14_copy_Large_a6f832ab-fed9-46e1-ab9c-e4de318afb98.jpg?width=1400" alt="Mesa de brunch en Helardy" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+    <div class="gn-scallop page-hero-scallop" aria-hidden="true"></div>
+  </section>
+
+  <!-- BOOKING — form left, live receipt right.
+       Receipt: Brewora receipt combo card (components.css .bw-receipt),
+       Ganache receipt-ticket motif from CakeBuilder.tsx summary.
+       No backend yet: submit hands off to WhatsApp with the summary
+       prefilled. No opening hours printed: unverified, so the time
+       field asks for a preferred time and Helardy confirms by chat. -->
+  <section class="band ticket-band" id="reserva">
+    <div class="wrap">
+    <div class="ticket-card">
+    <div class="booking-grid">
+      <form class="booking-form" id="booking-form" novalidate>
+        <p class="eyebrow">Tu reserva</p>
+        <h2>Cuéntanos <em>cuándo</em> venís</h2>
+
+        <div class="field">
+          <label for="f-fecha">Día</label>
+          <input type="date" id="f-fecha" name="fecha" required>
+          <p class="field-error" id="e-fecha" hidden>Elige el día de tu visita.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-hora">Hora preferida</label>
+          <input type="time" id="f-hora" name="hora" required>
+          <p class="field-hint">Dinos tu hora ideal y te la confirmamos por WhatsApp.</p>
+          <p class="field-error" id="e-hora" hidden>Elige tu hora preferida.</p>
+        </div>
+
+        <div class="field">
+          <span class="field-label" id="personas-label">Personas</span>
+          <div class="stepper" role="group" aria-labelledby="personas-label">
+            <button type="button" id="p-minus" aria-label="Una persona menos">−</button>
+            <output id="p-value" aria-live="polite">2</output>
+            <button type="button" id="p-plus" aria-label="Una persona más">+</button>
+          </div>
+          <p class="field-hint">¿Sois más de 12? <a href="eventos.html">Mira eventos y grupos</a> o escríbenos por WhatsApp.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-nombre">Nombre</label>
+          <input type="text" id="f-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required>
+          <p class="field-error" id="e-nombre" hidden>Dinos a qué nombre va la mesa.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-telefono">Teléfono</label>
+          <input type="tel" id="f-telefono" name="telefono" autocomplete="tel" inputmode="tel" placeholder="+34 600 000 000" required>
+          <p class="field-error" id="e-telefono" hidden>Déjanos un teléfono para confirmarte.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-notas">Notas <span class="optional">(opcional)</span></label>
+          <textarea id="f-notas" name="notas" rows="3" placeholder="Alergias, trona, terraza, cumpleaños…"></textarea>
+        </div>
+
+        <button class="bw-ticket-btn bw-ticket-btn--dark booking-submit" type="submit">
+          <span class="label">Enviar solicitud por WhatsApp</span><span class="stub" aria-hidden="true">→</span>
+        </button>
+        <p class="field-hint">Sin registro y sin pago. La solicitud se envía por WhatsApp y Helardy te confirma la mesa en el chat.</p>
+
+        <div class="booking-done" id="booking-done" hidden tabindex="-1">
+          <!-- stamp seal: ported from Ganache Stamp.tsx -->
+          <span class="gn-stamp done-stamp" role="img" aria-label="Solicitud enviada">
+            <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+              <defs><path id="gn-st-done" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+              <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+              <text><textPath href="#gn-st-done" textLength="236" lengthAdjust="spacing">Solicitud lista · WhatsApp · Solicitud lista · WhatsApp · </textPath></text>
+            </svg>
+            <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+              <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+            </svg>
+          </span>
+          <p class="done-head">Solicitud lista en WhatsApp</p>
+          <p>Se ha abierto WhatsApp con tu reserva escrita. Pulsa enviar en el chat y te confirmamos la mesa allí. Si no se ha abierto, <a id="done-link" href="https://wa.me/34650629771">ábrelo aquí</a>.</p>
+        </div>
+      </form>
+
+      <aside class="booking-side">
+        <p class="stub-label" aria-hidden="true">✂ Resguardo · Tu copia</p>
+        <!-- Live receipt summary: Brewora receipt card + Ganache
+             CakeBuilder.tsx sticky ticket summary behaviour. -->
+        <div class="bw-receipt booking-receipt" aria-label="Resumen de tu reserva">
+          <span class="r-stamp">4,8 ★ Google</span>
+          <p class="r-head">Helardy · Maison Brunch</p>
+          <p class="r-head r-head--sub">Solicitud de reserva</p>
+          <div class="r-row"><span>Día</span><span class="dots"></span><span class="val" id="s-fecha">—</span></div>
+          <div class="r-row"><span>Hora preferida</span><span class="dots"></span><span class="val" id="s-hora">—</span></div>
+          <div class="r-row"><span>Personas</span><span class="dots"></span><span class="val" id="s-personas">2</span></div>
+          <div class="r-row"><span>Nombre</span><span class="dots"></span><span class="val" id="s-nombre">—</span></div>
+          <div class="r-row"><span>Teléfono</span><span class="dots"></span><span class="val" id="s-telefono">—</span></div>
+          <div class="r-row" id="s-notas-row" hidden><span>Notas</span><span class="dots"></span><span class="val" id="s-notas"></span></div>
+          <div class="r-total"><span class="t-label">Confirmación</span><span class="t-val">WhatsApp</span></div>
+        </div>
+        <div class="hours-note booking-note">
+          <p>¿Prefieres hablarlo? <a href="https://wa.me/34650629771">Escríbenos por WhatsApp</a> o llámanos al <a href="tel:+34650629771">+34 650 62 97 71</a>.</p>
+        </div>
+      </aside>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- FAQ — Ganache/Brewora FAQ Item, split with sticky header -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="eyebrow">Preguntas</p>
+        <h2>Antes de <em>reservar</em></h2>
+        <p class="lede">Lo que más nos preguntan antes de venir.</p>
+      </div>
+      <div>
+        <div class="faq-item" data-open="1">
+          <button aria-expanded="true">¿Cómo se confirma mi reserva?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Envías la solicitud por WhatsApp desde este formulario y te confirmamos la mesa en el mismo chat.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Puedo reservar para un grupo grande?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Para más de 12 personas, mira la página de eventos o escríbenos por WhatsApp y lo organizamos contigo.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Dónde estáis?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Calle del Conde de Peñalver 29, 28006 Madrid, barrio de Salamanca. Metro Lista a dos minutos y Goya a cinco.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿El brunch es todos los días?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Brunch 7 días a la semana: croissants de obrador, huevos Benedict, shakshuka, pancakes XL, tartas caseras y gelato artesano.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER — real logo artwork large + Ganache Stamp.tsx badge -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="gn-stamp footer-stamp" href="visitanos.html" aria-label="Helardy, maison brunch, Salamanca">
+      <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="gn-st-foot" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+        <text><textPath href="#gn-st-foot" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+      </svg>
+      <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+        <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+      </svg>
+    </a>
+    <img class="footer-logo" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch" loading="lazy" decoding="async">
+    <div class="footer-grid">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="carta.html">Carta</a>
+        <a href="tartas.html">Tartas</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="hosteleria.html">Hostelería</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="reservar.html">Reservar</a>
+        <a href="domicilio.html">Domicilio</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <p>Calle del Conde de Peñalver 29 · 28006 Madrid<br>
+      <a href="tel:+34650629771">+34 650 62 97 71</a> ·
+      <a href="https://instagram.com/helardy_maisonbrunch">@helardy_maisonbrunch</a></p>
+    </div>
+    <p class="footer-meta">Helardy Maison Brunch · Obrador propio · Brunch 7 días</p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="legal.html#privacidad">Privacidad</a>
+      <a href="legal.html#cookies">Cookies</a>
+      <a href="legal.html#terminos">Términos</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="sticky-book" href="#reserva">Reservar mesa</a>
+
+<script src="components.js"></script>
+<script src="reservar.js"></script>
+<script src="i18n-pages.js" defer></script>
+<script src="i18n.js" defer></script>
+<script src="menu.js" defer></script>
+</body>
+</html>

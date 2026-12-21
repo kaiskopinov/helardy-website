@@ -1,0 +1,82 @@
+/* Visítanos identity: Brewora visit page.
+   Arched storefront photo, tilted hours/facts card, route ticket
+   (Brewora Route Ticket canvas component, recreated), rotated sign
+   sticker (Ganache GiftTag.tsx port in components.css), ghost type
+   SALAMANCA (Brewora ghost big type). Page CSS only. */
+
+.visit-hero{overflow:hidden}
+.visit-ghost{position:absolute;left:0;right:0;bottom:-.18em;z-index:1;
+  font-family:var(--font-head);font-weight:600;line-height:.85;
+  font-size:clamp(4.5rem,14vw,12rem);letter-spacing:.02em;
+  color:transparent;-webkit-text-stroke:2px rgba(212,179,232,.4);
+  white-space:nowrap;pointer-events:none;text-align:center}
+.visit-hero .page-hero-inner{position:relative;z-index:2}
+.visit-hero .page-hero-arch{border-color:var(--lilac)}
+.visit-sign{position:absolute;left:-1.2rem;bottom:2.4rem;z-index:4;
+  transform:rotate(-4deg)}
+.visit-sign .gn-gifttag{transform:rotate(0)}
+
+/* tilted visit-facts card, harder Brewora shadow */
+.page-visitanos .visit-card{transform:rotate(-2.4deg);
+  box-shadow:10px 10px 0 rgba(74,26,107,.85);max-width:30rem}
+.page-visitanos .hours-note{transform:rotate(1deg);
+  border:2px dashed var(--violet)}
+
+/* route ticket: Brewora Route Ticket canvas recreation.
+   Ticket stub with dashed perforation, mono meta, arrow stub. */
+.route-band{background:var(--purple);color:var(--offwhite);
+  position:relative;overflow:hidden}
+.route-band h2{color:var(--white)}
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;
+  margin-top:3rem}
+.route-ticket{display:flex;align-items:stretch;background:var(--offwhite);
+  color:var(--purple);border-radius:18px;overflow:hidden;
+  box-shadow:8px 8px 0 rgba(212,179,232,.85);text-decoration:none}
+.route-ticket:nth-child(1){transform:rotate(-1.2deg)}
+.route-ticket:nth-child(2){transform:rotate(.9deg)}
+.route-ticket:nth-child(3){transform:rotate(-.6deg)}
+.route-ticket .rt-main{flex:1;padding:1.4rem}
+.route-ticket .rt-meta{font-family:var(--font-mono);font-size:.7rem;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--violet)}
+.route-ticket .rt-stop{font-family:var(--font-head);font-weight:600;
+  font-size:1.9rem;line-height:1.05;margin:.35rem 0}
+.route-ticket .rt-walk{font-family:var(--font-mono);font-size:.85rem}
+.route-ticket .rt-stub{display:flex;align-items:center;padding:0 1.1rem;
+  background:var(--lilac);border-left:2px dashed var(--purple);
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;
+  writing-mode:vertical-rl;text-transform:uppercase;
+  transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.route-ticket:hover .rt-stub{transform:translateX(4px) rotate(3deg)}
+@media (prefers-reduced-motion:reduce){.route-ticket .rt-stub{transition:none}}
+
+@media (max-width:860px){
+  .route-grid{grid-template-columns:1fr}
+  .route-ticket{transform:none}
+  .visit-sign{left:0;bottom:1.2rem}
+  .page-visitanos .visit-card{transform:rotate(-1.2deg)}
+}
+
+/* Mobile pass lane 2: 360/390px. Desktop rules above untouched. */
+@media (max-width:640px){
+  .page-visitanos .visit-ghost{font-size:13.5vw;bottom:0;max-width:100%}
+  .page-visitanos .visit-sign{left:.5rem;bottom:1rem;
+    transform:rotate(-3deg) scale(.92);transform-origin:0 100%}
+  .page-visitanos .visit-arch{border-width:4px}
+  .page-visitanos .visit-arch img{aspect-ratio:4/3}
+  .page-visitanos .visit-card{transform:rotate(-.8deg);max-width:100%;
+    box-shadow:6px 6px 0 rgba(74,26,107,.85)}
+  .page-visitanos .visit-card .val a{display:inline-flex;
+    align-items:center;min-height:44px}
+  .page-visitanos .hours-note{transform:rotate(.5deg)}
+  /* route tickets stack, stub keeps its perforation, copy wraps */
+  .page-visitanos .route-grid{gap:1rem;margin-top:2rem}
+  .page-visitanos .route-ticket{min-height:112px;
+    box-shadow:6px 6px 0 rgba(212,179,232,.85)}
+  .page-visitanos .route-ticket .rt-main{padding:1.1rem;min-width:0}
+  .page-visitanos .route-ticket .rt-meta{font-size:.75rem;line-height:1.5}
+  .page-visitanos .route-ticket .rt-stop{display:block;font-size:1.65rem;
+    overflow-wrap:break-word}
+  .page-visitanos .route-ticket .rt-walk{display:block;font-size:.95rem;
+    line-height:1.5}
+  .page-visitanos .route-ticket .rt-stub{padding:0 .8rem;flex:none}
+}

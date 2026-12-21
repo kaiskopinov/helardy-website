@@ -1,0 +1,77 @@
+/* Legal identity: minimal editorial.
+   Plain purple band, no decorative hero. Narrow column, numbered
+   clauses, mono meta (Ganache type system), sticky section nav.
+   Prototype text flag stays in legal.html comment. */
+
+.legal-hero{background:var(--purple);color:var(--offwhite);
+  padding:clamp(9.5rem,15vw,11rem) 0 clamp(2.5rem,5vw,3.5rem)}
+.legal-hero h1{color:var(--white);font-size:clamp(2.4rem,5.5vw,4.2rem)}
+.legal-hero .lede{color:var(--offwhite)}
+.legal-meta{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:2rem;
+  padding-top:1rem;border-top:2px dashed rgba(212,179,232,.55);
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--lilac)}
+.legal-meta a{color:var(--white);text-decoration:none}
+.legal-meta a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.legal-grid{display:grid;grid-template-columns:.35fr 1fr;
+  gap:clamp(2rem,6vw,5rem);align-items:start}
+.legal-nav{position:sticky;top:9rem;display:flex;flex-direction:column;
+  gap:.9rem}
+.legal-nav a{font-family:var(--font-mono);font-size:.8rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--violet);
+  text-decoration:none;font-weight:500}
+.legal-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.legal-body{counter-reset:clause}
+.legal-body article{max-width:42rem;padding-bottom:3rem;
+  margin-bottom:3rem;border-bottom:2px solid var(--lilac);
+  scroll-margin-top:9rem}
+.legal-body article:last-child{border-bottom:0;margin-bottom:0}
+.legal-body h2{margin-bottom:1.4rem}
+.legal-body h3{font-size:1.25rem;margin:1.8rem 0 .6rem;
+  color:var(--purple);counter-increment:clause}
+.legal-body h3::before{content:counter(clause,decimal-leading-zero)
+  " · ";font-family:var(--font-mono);font-size:.85rem;
+  letter-spacing:.1em;color:var(--violet)}
+.legal-body p{margin-bottom:1rem;line-height:1.65}
+.legal-body a{font-weight:600;color:var(--violet)}
+
+@media (max-width:860px){
+  .legal-grid{grid-template-columns:1fr}
+  .legal-nav{position:static;flex-direction:row;flex-wrap:wrap}
+}
+
+/* ===== MOBILE PASS lane 3 (Kai, 21 Dec 2026) 360/390px ===== */
+/* menu.css loads after legal.css, reclaim 7.5rem; body-scoped
+   rule wins. Header ~110px at 360/390, 8.25rem=132px clears ~22px. */
+@media (max-width:860px){
+  body.page-legal .legal-hero{padding-top:8.25rem}
+}
+@media (max-width:640px){
+  body.page-legal .legal-hero{padding:8.25rem 0 2.25rem}
+  .legal-hero h1{font-size:2.3rem}
+  .legal-meta{gap:.2rem 1.4rem;margin-top:1.5rem}
+  .legal-meta a{display:inline-flex;align-items:center;min-height:44px}
+  .legal-meta span{display:inline-flex;align-items:center;min-height:44px}
+
+  /* section nav becomes tappable pills, one wrapped row */
+  .legal-grid{gap:1.75rem}
+  .legal-nav{gap:.6rem}
+  .legal-nav a{display:inline-flex;align-items:center;min-height:44px;
+    padding:.6rem 1rem;border:1px solid var(--lilac);border-radius:999px}
+
+  /* narrow column breathes; clause numbers hang so wrapped
+     heading lines align after the number, not under it */
+  .legal-body article{padding-bottom:2rem;margin-bottom:2rem;
+    scroll-margin-top:8.25rem}
+  .legal-body h2{font-size:1.9rem;margin-bottom:1.1rem}
+  .legal-body h3{font-size:1.15rem;margin:1.5rem 0 .5rem;
+    padding-left:3rem;text-indent:-3rem}
+  .legal-body p{overflow-wrap:break-word}
+  .legal-body a[href^="tel:"]{white-space:nowrap}
+
+  /* sticky Reservar never covers footer end */
+  .page-legal .site-footer{
+    padding-bottom:calc(7rem + env(safe-area-inset-bottom,0px))}
+}

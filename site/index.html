@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brunch y Pastelería Artesanal en Salamanca, Madrid | Helardy</title>
+<meta name="description" content="Maison de inspiración francesa en el barrio de Salamanca: croissants de obrador, brunch todo el día, tartas artesanas y gelato. Calle del Conde de Peñalver 29, Madrid. 4,8 estrellas en 808 reseñas de Google.">
+<meta property="og:title" content="Helardy Maison Brunch — Salamanca, Madrid">
+<meta property="og:description" content="Croissant de pistacho, gelato artesanal y brunch todo el día en Conde de Peñalver 29.">
+<meta property="og:image" content="https://helardymaisonbrunch.com/cdn/shop/files/HORIZONTALES_HELARDY_WEB-1.jpg?width=1200">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://cartahelardy.shop/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Headline face: Fraunces working default, Kai confirms A/B/C.
+     Body Inter. DM Mono meta from Ganache type system. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ig.css">
+<link rel="stylesheet" href="hero.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Helardy Maison Brunch",
+"servesCuisine":["Brunch","Pastelería francesa","Gelato artesanal"],
+"address":{"@type":"PostalAddress","streetAddress":"Calle del Conde de Peñalver 29",
+"addressLocality":"Madrid","postalCode":"28006","addressCountry":"ES"},
+"telephone":"+34650629771","priceRange":"€€",
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"808"}}
+</script>
+<link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="announce">Helardy Maison Brunch · Conde de Peñalver 29 · Salamanca · Reserva tu mesa</div>
+  <!-- Header: Brewora SolidNav.tsx behaviour (solid past 0.85 viewport).
+       Logo: real SVG artwork, never retyped. Dark artwork inverted to
+       white over the hero, restored when nav turns solid. -->
+  <header class="site-header">
+    <nav class="nav-left" aria-label="Principal">
+      <a href="carta.html">Carta</a>
+      <a href="tartas.html">Tartas</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="hosteleria.html">Hostelería</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="logo-slot" href="index.html" aria-label="Helardy Maison Brunch">
+      <img class="logo-img" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch">
+    </a>
+    <div class="nav-right">
+      <a class="header-book" href="reservar.html">Reservar mesa</a>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- WALKTHROUGH HERO — scroll scrubs a walk through the real place.
+       Pinned-scroll ancestor: Ganache Journey.tsx. Video lands at
+       assets/walkthrough.mp4; until then place photos crossfade. -->
+  <section class="walk-track" aria-label="Helardy Maison Brunch">
+    <div class="walk-stage">
+      <div class="walk-media" aria-hidden="true">
+        <img class="walk-photo" src="assets/place-aboard-facade.jpg" alt="" fetchpriority="high">
+        <img class="walk-photo" src="assets/place-banquette.jpg" alt="" loading="lazy">
+        <img class="walk-photo" src="assets/place-interior-counter.jpg" alt="" loading="lazy">
+        <img class="walk-photo" src="assets/place-logo-wall.jpg" alt="" loading="lazy">
+        <video muted playsinline preload="auto" poster="assets/place-interior-counter.jpg"
+               src="assets/walkthrough.mp4"></video>
+      </div>
+      <div class="walk-shade" aria-hidden="true"></div>
+      <div class="walk-captions">
+        <div class="walk-chapter">
+          <p class="eyebrow">Barrio de Salamanca · Madrid</p>
+          <h1>Helardy Maison Brunch</h1>
+          <p>El nuevo ritual del brunch en Madrid</p>
+        </div>
+        <div class="walk-chapter" aria-hidden="true">
+          <h2>Entra. El obrador huele a croissant.</h2>
+        </div>
+        <div class="walk-chapter" aria-hidden="true">
+          <h2>Vitrina, gelato y café de especialidad</h2>
+        </div>
+        <div class="walk-chapter" aria-hidden="true">
+          <h2>Siéntate. Sin prisas.</h2>
+          <p class="walk-proof">4,8 ★ · 808 reseñas en Google</p>
+          <div class="walk-ctas">
+            <a class="bw-ticket-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a>
+            <a class="bw-ticket-btn" href="carta.html"><span class="label">Ver la carta</span><span class="stub" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+      <p class="walk-hint" aria-hidden="true">Desliza y entra</p>
+      <div class="walk-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- TRUST / PROOF STRIP — Ganache CountUp.tsx stats + RollingLine.tsx photos -->
+  <section class="trust">
+    <div class="wrap">
+      <!-- Slim proof strip: salvaged from the removed awning hero.
+           One hero only (walkthrough above); this is intro + prices. -->
+      <div class="proof-strip">
+        <p class="proof-lede">Una maison francesa en Conde de Peñalver 29. Croissants de obrador, tartas hechas a mano y más de 20 sabores de gelato. Sin prisas, los 7 días.</p>
+        <p class="proof-prices"><span>Croissant de obrador <strong>2,50 €</strong></span><span>Gelato artesanal <strong>desde 5,00 €</strong></span><span>Brunch Classic <strong>19,90 €</strong></span></p>
+      </div>
+      <div class="trust-grid">
+        <div>
+          <span class="gn-countup" data-value="4.8" data-decimals="1" data-suffix="★"><span class="sr">4,8★</span><span class="shown" aria-hidden="true">4,8<span class="suffix">★</span></span></span>
+          <p class="t-label">Nota en Google</p>
+        </div>
+        <div>
+          <span class="gn-countup" data-value="808"><span class="sr">808</span><span class="shown" aria-hidden="true">808</span></span>
+          <p class="t-label">Reseñas</p>
+        </div>
+        <div>
+          <span class="gn-countup" data-value="20" data-suffix="+"><span class="sr">20+</span><span class="shown" aria-hidden="true">20<span class="suffix">+</span></span></span>
+          <p class="t-label">Sabores de gelato</p>
+        </div>
+        <div>
+          <span class="gn-countup" data-value="7"><span class="sr">7</span><span class="shown" aria-hidden="true">7</span></span>
+          <p class="t-label">Días de brunch</p>
+        </div>
+      </div>
+      <!-- ported from Ganache RollingLine.tsx: SPEED/OFF in components.js -->
+      <div class="rolling-wrap">
+        <div class="gn-rollingline" aria-hidden="true">
+          <div class="ob" style="transform:translateX(2%)"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=300" alt="" loading="lazy"></div>
+          <div class="ob" style="transform:translateX(36%)"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-61_Large_64aa098e-4f8a-4410-95f9-cbb40926310d.jpg?width=300" alt="" loading="lazy"></div>
+          <div class="ob" style="transform:translateX(68%)"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-14_copy_Large_a6f832ab-fed9-46e1-ab9c-e4de318afb98.jpg?width=300" alt="" loading="lazy"></div>
+          <div class="ln"></div>
+          <div class="lb"><span>Recién salido del obrador</span><span>Hecho a mano</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CROSSED MARQUEE RIBBONS — Brewora canvas pattern (Ticker Item),
+       Helardy words. Pause on hover, still for reduced motion.
+       Canvas recreation, no Brewora code file exists. -->
+  <div class="ribbons" aria-hidden="true">
+    <div class="ribbon ribbon--a"><div class="ribbon-track">
+      <span>Croissant de pistacho ✦ Gelato artesanal ✦ Brunch 7 días ✦ Obrador propio ✦ Sin prisas ✦&nbsp;</span><span>Croissant de pistacho ✦ Gelato artesanal ✦ Brunch 7 días ✦ Obrador propio ✦ Sin prisas ✦&nbsp;</span>
+    </div></div>
+    <div class="ribbon ribbon--b"><div class="ribbon-track">
+      <span>Salamanca · Madrid ✦ Conde de Peñalver 29 ✦ 4,8 en Google ✦ Hecho a mano ✦ Maison Brunch ✦&nbsp;</span><span>Salamanca · Madrid ✦ Conde de Peñalver 29 ✦ 4,8 en Google ✦ Hecho a mano ✦ Maison Brunch ✦&nbsp;</span>
+    </div></div>
+  </div>
+
+  <!-- MOST LOVED — review-mention order: gelato, pistachio croissant,
+       croissant, tarts, Eggs Benedict. Prices from site inventory. -->
+  <section class="band loved" id="carta">
+    <!-- Brewora ghost big type behind the section. Decorative only. -->
+    <span class="ghost-word" aria-hidden="true">FAMA</span>
+    <div class="wrap">
+      <p class="eyebrow">Sabor artesano</p>
+      <h2>Lo que Madrid <em>repite</em></h2>
+      <p class="lede">Ordenado por lo que más nombran las 808 reseñas. Primero el gelato. Después, el pistacho.</p>
+      <div class="loved-grid">
+        <article class="loved-card">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/FOTOS_HELARDY_IG_MARZO_26-19_1_Large_f7ebdf36-d8e4-405a-8fcb-18a1104a06c5.jpg?width=800" alt="Gelato artesanal Helardy" loading="lazy">
+          <div class="lc-body"><p class="rank">01 · El más nombrado</p><h3>Gelato artesanal</h3>
+          <p>Más de 20 sabores. Pistacho siciliano, fresa de Aranjuez, turrón, horchata.</p>
+          <p class="price">desde 5,00 €</p></div>
+        </article>
+        <article class="loved-card">
+          <img src="https://cdn.shopify.com/s/files/1/1041/5233/4667/articles/croissant-de-pistacho-helardy-madrid-1.jpg?width=800" alt="Croissant de pistacho" loading="lazy">
+          <div class="lc-body"><p class="rank">02 · Fama de la casa</p><h3>Croissant de pistacho</h3>
+          <p>Relleno en el obrador, cada mañana.</p>
+          <p class="price">4,20 €</p></div>
+        </article>
+        <article class="loved-card">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-6_copy_Large_3380eec9-37ee-4625-8641-6e9ec15f9f59.jpg?width=800" alt="Croissants de obrador" loading="lazy">
+          <div class="lc-body"><p class="rank">03 · Horneado a mano</p><h3>Croissant clásico</h3>
+          <p>¿Te imaginas empezar el día con uno recién salido del obrador?</p>
+          <p class="price">2,50 €</p></div>
+        </article>
+        <article class="loved-card">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-30Large.jpg?width=800" alt="Tarta de miel Helardy" loading="lazy">
+          <div class="lc-body"><p class="rank">04 · Porción o entera</p><h3>Tarta de miel</h3>
+          <p>Una buena tarta casera para acompañar el café.</p>
+          <p class="price">porción 6,50 €</p></div>
+        </article>
+        <article class="loved-card">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-54_copy_Large_9ac96d34-d7c5-4f45-9625-1bfc5618c106.jpg?width=800" alt="Croissant con jamón, huevo poché y holandesa" loading="lazy">
+          <div class="lc-body"><p class="rank">05 · Nota 4,94 en reseñas</p><h3>Huevos Benedict</h3>
+          <p>Trufados, con jamón ibérico, sobre croissant.</p>
+          <p class="price">15,50 €</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRUNCH FORMULES — Brewora receipt combo cards on Ganache
+       WavyCard.tsx scalloped shape. Contents from site inventory;
+       Signature price flagged for verification before publish. -->
+  <section class="band band--purple formules">
+    <div class="gn-wavycard" data-scallop="44" data-corner="40" aria-hidden="true">
+      <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="none"><path class="wavy-fill" d="M0 0H600V400H0Z"/></svg>
+    </div>
+    <div class="wrap formules-inner">
+      <p class="eyebrow eyebrow--light">Brunch 7 días a la semana</p>
+      <h2>El nuevo ritual del <em>brunch</em> en Madrid</h2>
+      <p class="lede">Algunos brunchs necesitan ingredientes de lujo para justificarse. Este no. Solo necesita que te sientes y no mires el reloj.</p>
+      <div class="receipt-grid">
+        <article class="bw-receipt">
+          <span class="r-stamp">El ritual</span>
+          <p class="r-head">Brunch Classic</p>
+          <div class="r-row"><span>Bollería recién horneada</span><span class="dots"></span><span class="val">✓</span></div>
+          <div class="r-row"><span>Gelato artesano</span><span class="dots"></span><span class="val">✓</span></div>
+          <div class="r-row"><span>Sin prisas, todo recién hecho</span><span class="dots"></span><span class="val">✓</span></div>
+          <div class="r-total"><span class="t-label">Total</span><span class="t-val">19,90 €</span></div>
+        </article>
+        <article class="bw-receipt">
+          <span class="r-stamp">Signature</span>
+          <p class="r-head">Brunch Signature</p>
+          <div class="r-row"><span>Trufa</span><span class="dots"></span><span class="val">✓</span></div>
+          <div class="r-row"><span>Jamón ibérico</span><span class="dots"></span><span class="val">✓</span></div>
+          <div class="r-row"><span>La versión larga del ritual</span><span class="dots"></span><span class="val">✓</span></div>
+          <div class="r-total"><span class="t-label">Total</span><span class="t-val">27,90 €</span></div>
+        </article>
+      </div>
+      <div class="cta-row">
+        <a class="bw-ticket-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACKING SIGNATURE CARDS — Brewora craft-card stack pattern:
+       cards stick and pile on scroll, each full-bleed colour panel
+       with frameless photo. Canvas recreation. Ganache mono meta. -->
+  <section class="stack-band" aria-label="Firmas de la casa">
+    <div class="wrap"><p class="eyebrow">Firmas de la casa</p>
+    <h2>Tres gestos, <em>una maison</em></h2></div>
+    <div class="stack">
+      <article class="stack-card stack-card--1">
+        <div class="sc-text"><p class="rank">01 · Obrador</p><h3>Horneado a mano</h3>
+        <p>Croissants y bollería salen del obrador de Salamanca cada mañana. Clásico 2,50 €, rellenos 4,20 €.</p>
+        <a class="bw-ticket-btn" href="carta.html#dulce"><span class="label">Ver dulce</span><span class="stub" aria-hidden="true">→</span></a></div>
+        <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-2_Large_03bf7a17-2ee8-47ce-85dc-5ada5a77ea4e.jpg?width=1000" alt="Croissant bañado en chocolate" loading="lazy">
+      </article>
+      <article class="stack-card stack-card--2">
+        <div class="sc-text"><p class="rank">02 · Vitrina</p><h3>Tartas de autor</h3>
+        <p>Porción para el café o entera para celebrar. Enteras 35–60 €, por encargo con 2–3 días.</p>
+        <a class="bw-ticket-btn bw-ticket-btn--dark" href="tartas.html"><span class="label">Encargar tarta</span><span class="stub" aria-hidden="true">→</span></a></div>
+        <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYORIGINAL-13Large.jpg?width=1000" alt="Tarta artesanal Helardy" loading="lazy">
+      </article>
+      <article class="stack-card stack-card--3">
+        <div class="sc-text"><p class="rank">03 · Ritual</p><h3>Brunch sin reloj</h3>
+        <p>Classic 19,90 € o Signature 27,90 €. Siete días, sin prisas, todo recién hecho.</p>
+        <a class="bw-ticket-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
+        <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-24.jpg?width=1000" alt="Tarta Cipriani Helardy" loading="lazy">
+      </article>
+    </div>
+  </section>
+
+  <!-- GELATO SWITCHER — Brewora Drink Switcher canvas pattern:
+       flavour chips swap photo, name and price. Prices from carta:
+       multicapa 6,00 €, sin azúcar/vegano 5,00 €, affogato 5,00 €. -->
+  <section class="band switcher-band" id="gelato">
+    <div class="wrap switcher-grid">
+      <div>
+        <p class="eyebrow">Gelato artesanal · +20 sabores</p>
+        <h2>Elige tu <em>sabor</em></h2>
+        <p class="lede">El más nombrado en las 808 reseñas. Toca un sabor y mira el precio.</p>
+        <div class="flavour-chips" role="group" aria-label="Sabores de gelato">
+          <button type="button" class="f-chip is-active" data-name="Pistacho-Frambuesa" data-price="6,00 €" data-note="Multicapa. El de la fama." data-photo="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-31.jpg?width=900">Pistacho-Frambuesa</button>
+          <button type="button" class="f-chip" data-name="Dubái" data-price="6,00 €" data-note="Multicapa, de la vitrina." data-photo="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-32Large.jpg?width=900">Dubái</button>
+          <button type="button" class="f-chip" data-name="Tiramisú" data-price="6,00 €" data-note="Multicapa, clásico italiano." data-photo="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGJULIO-38Medium.jpg?width=900">Tiramisú</button>
+          <button type="button" class="f-chip" data-name="Mojito" data-price="5,00 €" data-note="Sin azúcar y vegano." data-photo="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-31.jpg?width=900">Mojito</button>
+          <button type="button" class="f-chip" data-name="Affogato" data-price="5,00 €" data-note="Gelato con café de especialidad." data-photo="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-32Large.jpg?width=900">Affogato</button>
+        </div>
+        <div class="bw-receipt switcher-ticket" aria-live="polite">
+          <p class="r-head">Gelato · Helardy</p>
+          <div class="r-row"><span id="flavour-name">Pistacho-Frambuesa</span><span class="dots"></span><span class="val" id="flavour-price">6,00 €</span></div>
+          <div class="r-row"><span id="flavour-note">Multicapa. El de la fama.</span><span class="dots"></span><span class="val">★ 4,8</span></div>
+        </div>
+      </div>
+      <div class="switcher-photo">
+        <span class="hero-sticker switcher-sticker" aria-hidden="true">+20 sabores</span>
+        <img id="flavour-photo" src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-31.jpg?width=900" alt="Vitrina dulce de Helardy" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUR DOORS — Ganache Occasion Row + PeekPhoto.tsx hover/pop photo -->
+  <section class="band" id="tartas">
+    <div class="wrap">
+      <p class="eyebrow">Más que un brunch</p>
+      <h2>Cuatro puertas, <em>una maison</em></h2>
+      <div class="doors">
+        <a class="gn-occasion-row" href="tartas.html">
+          <span class="num">01</span>
+          <span><h3>Tartas por encargo</h3>
+          <p>Cumpleaños, bodas, empresa, comuniones. Hechas a mano en el obrador, con 2–3 días de antelación. Entrega en Madrid 6,90 €, gratis desde 60 €.</p>
+          <span class="from">Tartas enteras 35–60 €</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+          <span class="peek"><span class="gn-peekphoto" data-m="still" data-f="1"><span class="fl"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-21.jpg?width=500" alt="" loading="lazy"></span></span></span>
+        </a>
+        <a class="gn-occasion-row" id="eventos" href="eventos.html">
+          <span class="num">02</span>
+          <span><h3>Eventos y clases</h3>
+          <p>Celebraciones privadas y clases de repostería artesanal. Croissants, tartas y helados en grupos pequeños, con nuestros maestros pasteleros.</p>
+          <span class="from">Consulta por WhatsApp</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+          <span class="peek"><span class="gn-peekphoto" data-m="still" data-f="1"><span class="fl"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-11.jpg?width=500" alt="" loading="lazy"></span></span></span>
+        </a>
+        <a class="gn-occasion-row" href="domicilio.html">
+          <span class="num">03</span>
+          <span><h3>Gelato en casa</h3>
+          <p>Helado artesano, tartas y bollería de obrador con entrega refrigerada en Madrid. También recogida en tienda.</p>
+          <span class="from">Envío 6,90 € · gratis desde 60 €</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+          <span class="peek"><span class="gn-peekphoto" data-m="still" data-f="1"><span class="fl"><img src="https://cdn.shopify.com/s/files/1/1041/5233/4667/articles/cono-de-croissant-helado-helardy-madrid-1.jpg?width=500" alt="" loading="lazy"></span></span></span>
+        </a>
+        <a class="gn-occasion-row" id="b2b" href="hosteleria.html">
+          <span class="num">04</span>
+          <span><h3>Hostelería B2B</h3>
+          <p>Pastelería y helado artesanal para restaurantes, hoteles y coffee shops de Madrid. Productos exclusivos para tu oferta culinaria.</p>
+          <span class="from">Pide el catálogo</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+          <span class="peek"><span class="gn-peekphoto" data-m="still" data-f="1"><span class="fl"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIG-27.jpg?width=500" alt="" loading="lazy"></span></span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO — Brewora inline capsule photos inside the sentence -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <p class="manifesto">Horneado y hecho a mano
+        <span class="capsule"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGJULIO-37.jpg?width=600" alt="Tarta fraisier Helardy" loading="lazy"></span>
+        en nuestro obrador de Salamanca, para desayunar, merendar
+        <span class="capsule"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-16Large.jpg?width=600" alt="Tarta de chocolate Helardy" loading="lazy"></span>
+        y celebrar
+        <span class="capsule"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-12Large.jpg?width=600" alt="Tarta de pistacho Helardy" loading="lazy"></span>
+        <em>sin prisas</em>, los siete días de la semana.</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS — Brewora Review Ticket. One real quote from site
+       inventory; score tickets from reviews overview. No invented
+       names or quotes. -->
+  <section class="band band--purple">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--light">808 reseñas en Google</p>
+      <h2>Lo que dice <em>el barrio</em></h2>
+      <div class="review-grid">
+        <article class="bw-review-ticket">
+          <p class="stars" aria-label="5 estrellas">★★★★★</p>
+          <blockquote>«Me encantó el brunch, muy completo. Todo elaborado en el local, súper casero y con una atención maravillosa. ¡Definitivamente volveremos!»</blockquote>
+          <p class="who">Reseña verificada · Google</p>
+        </article>
+        <article class="bw-review-ticket">
+          <p class="stars" aria-label="701 reseñas de 5 estrellas">★★★★★</p>
+          <p class="big-score">701</p>
+          <blockquote>reseñas de 5 estrellas sobre 808 en Google.</blockquote>
+          <p class="who">Google · 4,8 de media</p>
+        </article>
+        <article class="bw-review-ticket">
+          <p class="stars" aria-label="Comida 4,79 sobre 5">★★★★★</p>
+          <p class="big-score">4,79</p>
+          <blockquote>nota de la comida dentro de las reseñas. Servicio 4,83. Ambiente 4,81.</blockquote>
+          <p class="who">Puntuaciones de reseñas</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MASONRY GALLERY — Brewora masonry gallery pattern, varied
+       heights, hard offset shadows, rotated stickers. Manifest
+       photos, one copy each. -->
+  <section class="band gallery-band">
+    <div class="wrap">
+      <p class="eyebrow">De la vitrina</p>
+      <h2>Recién hecho, <em>hoy</em></h2>
+      <div class="masonry">
+        <figure class="m-item m-tall"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-17Large.jpg?width=700" alt="Tarta de chocolate Helardy" loading="lazy"><figcaption>Chocolate</figcaption></figure>
+        <figure class="m-item"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-14.jpg?width=700" alt="Tarta de pistacho y frambuesa" loading="lazy"><figcaption>Pistacho</figcaption></figure>
+        <figure class="m-item m-wide"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-38Large.jpg?width=900" alt="Tarta de miel Helardy" loading="lazy"><figcaption>Miel</figcaption></figure>
+        <figure class="m-item"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-13.jpg?width=700" alt="Tarta de pistacho Helardy" loading="lazy"><figcaption>De la casa</figcaption></figure>
+        <figure class="m-item m-tall"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGJULIO-39Medium.jpg?width=700" alt="Tarta fraisier Helardy" loading="lazy"><figcaption>Fraisier</figcaption></figure>
+        <figure class="m-item"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARYIGJUNIO-19.jpg?width=700" alt="Tarta artesanal Helardy" loading="lazy"><figcaption>Obrador</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT — Brewora arched storefront + tilted card. No opening
+       hours: sources conflict, unverified. -->
+  <section class="band" id="visitanos">
+    <div class="wrap visit-grid">
+      <div class="visit-arch">
+        <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-48_Large_40c9b585-8e14-493d-b553-b390b069fc12.jpg?width=1200" alt="Fachada de Helardy en Conde de Peñalver 29" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Encuéntranos</p>
+        <h2>Helardy en el barrio de <em>Salamanca</em></h2>
+        <p class="lede">Estamos en la Calle del Conde de Peñalver 29, a dos pasos del Corte Inglés de Goya y muy cerca del metro Lista y Diego de León. Un espacio acogedor para el mejor brunch artesanal de Madrid.</p>
+        <div class="bw-receipt visit-card">
+          <p class="r-head">Visítanos</p>
+          <div class="r-row"><span>Dirección</span><span class="dots"></span><span class="val">Conde de Peñalver 29</span></div>
+          <div class="r-row"><span>Barrio</span><span class="dots"></span><span class="val">Salamanca · 28006</span></div>
+          <div class="r-row"><span>Teléfono</span><span class="dots"></span><span class="val"><a href="tel:+34650629771">+34 650 62 97 71</a></span></div>
+          <div class="r-row"><span>WhatsApp</span><span class="dots"></span><span class="val"><a href="https://wa.me/34650629771">Escríbenos</a></span></div>
+          <div class="r-row"><span>Instagram</span><span class="dots"></span><span class="val"><a href="https://instagram.com/helardy_maisonbrunch">@helardy_maisonbrunch</a></span></div>
+        </div>
+        <div class="cta-row">
+          <a class="bw-ticket-btn bw-ticket-btn--dark" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a>
+          <a class="bw-ticket-btn bw-ticket-btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Helardy+Maison+Brunch+Conde+de+Pe%C3%B1alver+29+Madrid"><span class="label">Cómo llegar</span><span class="stub" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ — Ganache/Brewora FAQ Item, split with sticky header -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <p class="eyebrow">Preguntas</p>
+        <h2>Antes de <em>venir</em></h2>
+        <p class="lede">Lo que más nos preguntan por WhatsApp, respondido aquí.</p>
+      </div>
+      <div>
+        <div class="faq-item" data-open="1">
+          <button aria-expanded="true">¿El brunch es todos los días?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Brunch 7 días a la semana en Conde de Peñalver 29, barrio de Salamanca. Croissants de obrador, huevos Benedict, shakshuka, pancakes XL, tartas caseras y gelato artesano.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Cuánto cuesta el brunch?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">El Brunch Classic cuesta 19,90 €, con bollería recién horneada y gelato artesano. El Signature, con trufa y jamón ibérico, cuesta 27,90 €.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Cómo encargo una tarta?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Las tartas por encargo necesitan 2–3 días de antelación; bodas, comuniones y mesas dulces, algo más. Recogida en tienda o entrega en Madrid por 6,90 €, gratis desde 60 €.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Hacéis eventos y clases?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Celebraciones privadas en nuestro espacio o en tu casa, carrito de helados, catering a medida y clases de repostería artesanal en grupos pequeños. Escríbenos por WhatsApp al +34 650 62 97 71.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Vendéis a cafés y hoteles?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Sí. Somos proveedores artesanales para hostelería en Madrid: helados y pastelería de autor elaborados a diario en nuestro obrador, con entregas en toda la Comunidad de Madrid.</p>
+        </div>
+        <div class="faq-item" data-open="0">
+          <button aria-expanded="false">¿Dónde estáis?<span class="plus" aria-hidden="true">+</span></button>
+          <p class="answer">Calle del Conde de Peñalver 29, 28006 Madrid, barrio de Salamanca. Metro Lista a dos minutos y Goya a cinco.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM — 4-col feed grid per design system. Thumbnails are
+       feed stills from media-manifest.md pending live feed
+       integration; every tile links the profile. -->
+  <section class="band" id="instagram" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Síguenos en Instagram</p>
+      <h2>@helardy_<em>maisonbrunch</em></h2>
+      <p class="lede">Brunch artesanal, pastelería de autor y gelato italiano en el corazón de Madrid.</p>
+      <div class="ig-grid">
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/02e7d7dbb801b345217013321a90191a0ddd5229.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/2758a1461a0e9900c6beb08d62d053feac960133.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/85dafd3bfd12828ef28c4b93c24ea012ffb36507.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/9a8c93fe5d607ca1a94e0028839bdf401fdafa38.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/ada1fa8b47737770efa403b16fd7a898823be403.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/c1218472d272cffc243131e250a78c4692b7a181.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/d7736739667bfb54e43314733140f36c437fa730.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+        <a href="https://instagram.com/helardy_maisonbrunch" aria-label="Helardy en Instagram"><img src="https://cdn.sqa-api.com/instagram-feed/thumbnails/104152334667/v1/faa19fdf1601e33f2dfc29214b75f72767678169.webp" alt="Foto de Helardy en Instagram" loading="lazy"></a>
+      </div>
+      <div class="cta-row">
+        <a class="bw-ticket-btn bw-ticket-btn--dark" href="https://instagram.com/helardy_maisonbrunch"><span class="label">Ver el perfil</span><span class="stub" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER — real logo artwork large + Ganache Stamp.tsx badge -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="gn-stamp footer-stamp" href="visitanos.html" aria-label="Helardy, maison brunch, Salamanca">
+      <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="gn-st-p2" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+        <text><textPath href="#gn-st-p2" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+      </svg>
+      <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+        <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+      </svg>
+    </a>
+    <!-- Giant footer wordmark sized by ported Ganache WordmarkFit.tsx
+         (home.js): fills footer width, stamp room kept free. -->
+    <div class="footer-wordmark" data-wordmark-fit>
+      <img class="footer-logo" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch" loading="lazy">
+    </div>
+    <div class="footer-grid">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="carta.html">Carta</a>
+        <a href="tartas.html">Tartas</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="hosteleria.html">Hostelería</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="domicilio.html">Domicilio</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <p>Calle del Conde de Peñalver 29 · 28006 Madrid<br>
+      <a href="tel:+34650629771">+34 650 62 97 71</a> ·
+      <a href="https://instagram.com/helardy_maisonbrunch">@helardy_maisonbrunch</a></p>
+    </div>
+    <p class="footer-meta">Helardy Maison Brunch · Obrador propio · Brunch 7 días</p>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="legal.html#privacidad">Privacidad</a>
+      <a href="legal.html#cookies">Cookies</a>
+      <a href="legal.html#terminos">Términos</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="sticky-book" href="reservar.html">Reservar mesa</a>
+
+<script src="components.js"></script>
+<script src="home.js"></script>
+<script src="hero.js"></script>
+<script src="i18n-home.js"></script>
+<script src="i18n.js"></script>
+<script src="menu.js" defer></script>
+</body>
+</html>

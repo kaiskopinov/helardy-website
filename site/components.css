@@ -1,0 +1,272 @@
+/* Helardy components — template code imported and ported, not imitated.
+   Sources: Ganache + Brewora Framer copies in Kai's account, extracted
+   20 Dec 2026 to ~/workspace/helardy-web/templates/. Framer property
+   controls and React wrappers stripped. Formulas, constants and motion
+   kept. Colours swapped to Helardy tokens. Copy and media swapped to
+   Helardy. Every block cites its source file. */
+
+:root{
+  --purple:#2D0A3F;
+  --offwhite:#FDFAF6;
+  --violet:#4A1A6B;
+  --lilac:#D4B3E8;
+  --white:#FFFFFF;
+  --ink:#1A1A1A;
+  --font-head:"Fraunces",Georgia,serif; /* working default, Kai A/B/C pending */
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"DM Mono",ui-monospace,monospace; /* Ganache type system */
+  --wrap:1240px;
+}
+
+/* ported from Ganache Stripes.tsx
+   background: repeating-linear-gradient(angle, a 0 stripe, b stripe stripe*2)
+   Ganache defaults a #B83A52 b #A8334A stripe 26 angle 90.
+   Helardy awning: violet/deep-purple stripes, stripe 26 kept. */
+.gn-stripes{width:100%;height:100%;
+  background:repeating-linear-gradient(90deg,var(--violet) 0 26px,var(--purple) 26px 52px)}
+.gn-stripes--lilac{
+  background:repeating-linear-gradient(90deg,var(--lilac) 0 26px,#c49ade 26px 52px)}
+
+/* ported from Ganache Scallop.tsx
+   radial-gradient(circle at 50% 0, color d/2-.5px, transparent d/2px),
+   background-size d x d/2, repeat-x. Default size 36 kept. */
+.gn-scallop{width:100%;height:18px;min-height:18px;
+  background-image:radial-gradient(circle at 50% 0,var(--offwhite) 17.5px,transparent 18px);
+  background-size:36px 18px;background-repeat:repeat-x;background-position:center top}
+.gn-scallop--up{
+  background-image:radial-gradient(circle at 50% 100%,var(--offwhite) 17.5px,transparent 18px);
+  background-position:center bottom}
+.gn-scallop--purple{
+  background-image:radial-gradient(circle at 50% 0,var(--purple) 17.5px,transparent 18px)}
+.gn-scallop--purple-up{
+  background-image:radial-gradient(circle at 50% 100%,var(--purple) 17.5px,transparent 18px);
+  background-position:center bottom}
+
+/* ported from Ganache Stamp.tsx
+   Rotating SVG textPath ring, speed 18s linear infinite, dotted inner
+   circle stroke-dasharray 1.6 2.2, hover scale(1.05) rotate(-6deg),
+   reduced-motion stops rotation. Centre letter in headline serif. */
+.gn-stamp{position:relative;display:block;width:132px;height:132px;border-radius:50%;
+  text-decoration:none;background:var(--violet);color:var(--offwhite);
+  transition:transform .45s cubic-bezier(.22,1,.36,1)}
+a.gn-stamp:hover{transform:scale(1.05) rotate(-6deg)}
+a.gn-stamp:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.gn-stamp .rt{position:absolute;inset:0;width:100%;height:100%;animation:gn-stamp-r 18s linear infinite}
+@keyframes gn-stamp-r{to{transform:rotate(360deg)}}
+.gn-stamp .rt text{font-family:var(--font-mono);font-size:8.2px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;fill:currentColor}
+.gn-stamp .centre{position:absolute;inset:0;width:100%;height:100%}
+.gn-stamp .centre text{font-family:var(--font-head);font-style:italic;font-size:30px;fill:currentColor}
+@media (prefers-reduced-motion:reduce){.gn-stamp .rt{animation:none}}
+
+/* ported from Ganache GiftTag.tsx
+   Cream tag, angled notched end via clip-path polygon, punched eyelet,
+   string path looping from eyelet. size 24: h=round(size*1.9)=46,
+   notch=round(h*.42)=19, edge 1.5, tilt -1.5deg. Font swapped from
+   League Gothic to DM Mono meta. */
+.gn-gifttag{position:relative;display:inline-flex;align-items:center;
+  transform-origin:0 50%;transform:rotate(-1.5deg);
+  filter:drop-shadow(0 5px 8px rgba(45,10,63,.22))}
+.gn-gifttag .edge{position:relative;height:46px;background:var(--violet);
+  clip-path:polygon(19px 0,100% 0,100% 100%,19px 100%,0 50%)}
+.gn-gifttag .face{position:absolute;inset:1.5px;background:var(--offwhite);
+  clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%)}
+.gn-gifttag .row{position:relative;display:flex;align-items:center;height:100%;
+  padding:0 18px 0 41px}
+.gn-gifttag .txt{font-family:var(--font-mono);font-size:15px;line-height:1;
+  letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;
+  padding-top:.08em;color:var(--violet)}
+.gn-gifttag .hole{position:absolute;left:14px;top:50%;width:10px;height:10px;
+  margin-top:-5px;border-radius:50%;box-sizing:border-box;
+  border:1.6px solid var(--violet);background:var(--offwhite)}
+.gn-gifttag .str{position:absolute;left:-44px;top:-30px;width:64px;height:54px;
+  overflow:visible;pointer-events:none}
+
+/* ported from Ganache RollingLine.tsx
+   Round photos roll along a line on scroll. SPEED/OFF constants and
+   transform formula live in components.js. size 76 kept. */
+.gn-rollingline{position:relative;width:100%;padding-top:76px;font-family:var(--font-mono)}
+.gn-rollingline .ln{height:2px;background:var(--purple);border-radius:2px}
+.gn-rollingline .lb{display:flex;justify-content:space-between;margin-top:10px;
+  font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--violet)}
+.gn-rollingline .ob{position:absolute;left:0;top:0;width:76px;height:76px;
+  border-radius:50%;overflow:hidden;box-shadow:0 14px 24px -14px rgba(45,10,63,.55);
+  will-change:transform}
+.gn-rollingline .ob img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ported from Ganache CountUp.tsx
+   Counts up in view, quartic ease-out, final number shown straight
+   away for reduced motion / no JS. Logic in components.js.
+   Type swapped from League Gothic to Fraunces. */
+.gn-countup{position:relative;font-family:var(--font-head);font-weight:600;
+  line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums;
+  display:inline-block;color:var(--purple)}
+.gn-countup .suffix{color:var(--violet)}
+.gn-countup .sr{position:absolute;width:1px;height:1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ported from Ganache WavyCard.tsx
+   Scalloped-edge background shape. SVG path generated in components.js
+   with the original path() formula. scallop 44, corner 40 kept. */
+/* inset alone sizes the card; width/height 100% plus a non-zero inset
+   overflowed phones by the inset amount (Space preview caught 12px) */
+.gn-wavycard{position:absolute;inset:0}
+.gn-wavycard svg{position:absolute;inset:0;overflow:visible}
+
+/* ported from Ganache PeekPhoto.tsx
+   Pops in tilted when scrolled into view, then floats. tilt 4deg,
+   radius 16, float 2.6s alternate after .9s, replay on re-entry.
+   State machine in components.js. */
+.gn-peekphoto{display:block;width:100%;height:100%;transform:rotate(var(--t,4deg));
+  transition:transform .8s cubic-bezier(.22,1,.36,1) .1s,opacity .8s cubic-bezier(.22,1,.36,1) .1s}
+.gn-peekphoto[data-m="out"]{opacity:0;
+  transform:translateY(24px) scale(.86) rotate(calc(var(--t,4deg) - 10deg));transition:none}
+.gn-peekphoto .fl{display:block;width:100%;height:100%;border-radius:16px;overflow:hidden;
+  box-shadow:0 24px 40px -18px rgba(45,10,63,.45);background:var(--lilac)}
+.gn-peekphoto[data-m="in"][data-f="1"] .fl{animation:gn-peek-f 2.6s cubic-bezier(.45,0,.55,1) .9s infinite alternate}
+.gn-peekphoto img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes gn-peek-f{to{transform:translateY(-6px) rotate(2deg)}}
+@media (prefers-reduced-motion:reduce){
+  .gn-peekphoto,.gn-peekphoto .fl{transition:none!important;animation:none!important;opacity:1!important}}
+
+/* Brewora canvas component: Button (ticket-stub CTA).
+   No code file exists for Brewora canvas components; structure and
+   behaviour recreated in CSS from the mined template: label segment
+   plus arrow segment, dashed perforation, arrow stub detaches and
+   rotates on hover. */
+.bw-ticket-btn{display:inline-flex;align-items:stretch;text-decoration:none;
+  font-family:var(--font-body);font-weight:700;font-size:.8rem;
+  letter-spacing:.14em;text-transform:uppercase}
+.bw-ticket-btn .label{display:flex;align-items:center;padding:1rem 1.6rem;
+  background:var(--offwhite);color:var(--purple);border-radius:14px 0 0 14px}
+.bw-ticket-btn .stub{display:flex;align-items:center;padding:0 1.1rem;
+  background:var(--lilac);color:var(--purple);border-radius:0 14px 14px 0;
+  border-left:2px dashed var(--purple);
+  transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.bw-ticket-btn:hover .stub{transform:translateX(6px) rotate(8deg)}
+.bw-ticket-btn--dark .label{background:var(--purple);color:var(--offwhite)}
+.bw-ticket-btn--dark .stub{background:var(--violet);color:var(--offwhite);
+  border-left-color:var(--offwhite)}
+@media (prefers-reduced-motion:reduce){.bw-ticket-btn .stub{transition:none}}
+
+/* Brewora canvas components: Receipt Row + combo card, with Ganache
+   receipt-ticket motif (CakeBuilder.tsx summary). Dotted leaders,
+   dashed separator, big total, rotated stamp. Canvas recreation. */
+.bw-receipt{background:var(--offwhite);color:var(--ink);border-radius:16px;
+  padding:1.6rem;box-shadow:8px 8px 0 rgba(45,10,63,.9);position:relative}
+.bw-receipt .r-head{font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--violet);
+  text-align:center;padding-bottom:.9rem;border-bottom:2px dashed var(--lilac)}
+.bw-receipt .r-row{display:flex;align-items:baseline;gap:.6rem;padding:.55rem 0;
+  font-size:.95rem}
+.bw-receipt .r-row .dots{flex:1;border-bottom:2px dotted var(--lilac);min-width:1.5rem}
+.bw-receipt .r-row .val{font-family:var(--font-mono);font-weight:500;white-space:nowrap}
+.bw-receipt .r-total{display:flex;align-items:baseline;justify-content:space-between;
+  margin-top:.6rem;padding-top:1rem;border-top:2px dashed var(--lilac)}
+.bw-receipt .r-total .t-label{font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--violet)}
+.bw-receipt .r-total .t-val{font-family:var(--font-head);font-weight:600;
+  font-size:2.2rem;line-height:1;color:var(--purple)}
+.bw-receipt .r-stamp{position:absolute;top:-14px;right:14px;transform:rotate(8deg);
+  background:var(--violet);color:var(--offwhite);font-family:var(--font-mono);
+  font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  padding:.4rem .7rem;border-radius:999px}
+
+/* Brewora canvas component: Review Ticket. Cream card, slight
+   rotation, hard offset shadow, clip at top, stars, item label.
+   Canvas recreation. */
+.bw-review-ticket{background:var(--offwhite);color:var(--ink);border-radius:16px;
+  padding:2rem 1.6rem 1.6rem;position:relative;
+  box-shadow:8px 8px 0 rgba(45,10,63,.9)}
+.bw-review-ticket::before{content:"";position:absolute;top:-10px;left:50%;
+  width:44px;height:20px;margin-left:-22px;border-radius:10px;
+  background:var(--lilac);border:2px solid var(--purple)}
+.bw-review-ticket .stars{color:var(--violet);letter-spacing:.2em;font-size:1rem}
+.bw-review-ticket blockquote{margin:.8rem 0;font-size:1.02rem;line-height:1.55}
+.bw-review-ticket .who{font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--violet)}
+
+/* Ganache canvas component: Occasion Row, with PeekPhoto.tsx hover
+   photo. Number, big title, description, from-price, circle arrow.
+   Rows work without hover; photo also pops in on touch via PeekPhoto. */
+.gn-occasion-row{display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;
+  align-items:center;padding:1.8rem 0;border-top:2px solid var(--purple);
+  text-decoration:none;color:inherit;position:relative}
+.gn-occasion-row .num{font-family:var(--font-mono);font-size:.8rem;color:var(--violet)}
+.gn-occasion-row h3{font-family:var(--font-head);font-weight:600;
+  font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.05}
+.gn-occasion-row p{margin-top:.4rem;max-width:34rem;opacity:.85}
+.gn-occasion-row .from{display:block;font-family:var(--font-mono);font-size:.8rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--violet);margin-top:.6rem}
+.gn-occasion-row .arrow{width:52px;height:52px;border-radius:50%;
+  border:2px solid var(--purple);display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;transition:transform .35s cubic-bezier(.22,1,.36,1),background .35s}
+.gn-occasion-row:hover .arrow{transform:rotate(-45deg);background:var(--lilac)}
+.gn-occasion-row .peek{position:absolute;right:90px;top:50%;width:150px;height:150px;
+  margin-top:-75px;opacity:0;pointer-events:none;z-index:3;
+  transition:opacity .35s cubic-bezier(.22,1,.36,1)}
+.gn-occasion-row:hover .peek,.gn-occasion-row:focus-visible .peek{opacity:1}
+@media (hover:none){.gn-occasion-row .peek{display:none}}
+@media (prefers-reduced-motion:reduce){
+  .gn-occasion-row .arrow,.gn-occasion-row .peek{transition:none}}
+
+/* Ganache/Brewora canvas component: FAQ Item. Split layout with
+   sticky header lives in style.css; item behaviour here. */
+.faq-item{border-top:2px solid var(--purple)}
+.faq-item button{width:100%;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;background:none;border:0;cursor:pointer;text-align:left;
+  padding:1.3rem 0;font-family:var(--font-head);font-weight:600;
+  font-size:1.25rem;color:var(--purple)}
+.faq-item .plus{font-family:var(--font-mono);font-size:1.3rem;color:var(--violet);
+  transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.faq-item[data-open="1"] .plus{transform:rotate(45deg)}
+.faq-item .answer{display:none;padding:0 0 1.4rem;max-width:38rem;line-height:1.6}
+.faq-item[data-open="1"] .answer{display:block}
+@media (prefers-reduced-motion:reduce){.faq-item .plus{transition:none}}
+
+/* ported from Brewora SolidNav.tsx
+   Nav turns solid once scroll passes 0.85 x viewport height.
+   Threshold logic in components.js; solid state styles here. */
+.site-header{transition:background .35s ease,color .35s ease,box-shadow .35s ease}
+.site-header.is-solid{background:var(--offwhite);color:var(--purple);
+  box-shadow:0 10px 30px -18px rgba(45,10,63,.45)}
+.site-header .logo-img{filter:brightness(0) invert(1);transition:filter .35s ease}
+.site-header.is-solid .logo-img{filter:none}
+@media (prefers-reduced-motion:reduce){.site-header{transition:none}}
+
+/* EN/ES language switch (i18n.js core, lane 1).
+   Pill toggle in header next to Reservar. currentColor border reads
+   on purple hero header and solid off-white nav alike; active side
+   fills lilac with purple text. Mono meta from Ganache type system.
+   Mobile: stays visible when header-book hides, two-row safe. */
+.site-header .nav-right{display:flex;align-items:center;gap:.7rem;justify-content:flex-end}
+.lang-switch{display:inline-flex;flex:0 0 auto;border:2px solid currentColor;
+  border-radius:999px;overflow:hidden;line-height:1}
+.lang-switch button{appearance:none;background:transparent;border:0;cursor:pointer;
+  color:inherit;font-family:var(--font-mono);font-size:.72rem;font-weight:500;
+  letter-spacing:.12em;padding:.55rem .7rem;opacity:.72;
+  transition:background .25s ease,color .25s ease,opacity .25s ease}
+.lang-switch button:hover{opacity:1}
+.lang-switch button.is-active{background:var(--lilac);color:var(--purple);opacity:1}
+.lang-switch button:focus-visible{outline:2px solid var(--lilac);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.lang-switch button{transition:none}}
+
+/* ===== MOBILE PASS lane 1 (Kai, 21 Dec 2026): 44px tap targets,
+   receipt/occasion/faq phone sizing. Desktop untouched. ===== */
+@media (max-width:860px){
+  .lang-switch button{min-height:44px;min-width:44px;padding:.55rem .6rem}
+  .bw-ticket-btn{min-height:52px}
+  .bw-ticket-btn .label{padding:.9rem 1.2rem}
+  .bw-ticket-btn .stub{padding:0 .9rem}
+  .bw-receipt{padding:1.25rem;box-shadow:6px 6px 0 rgba(45,10,63,.9)}
+  .bw-receipt .r-row{font-size:.98rem}
+  .bw-receipt .r-total .t-val{font-size:1.9rem}
+  .bw-review-ticket{padding:1.8rem 1.25rem 1.4rem;box-shadow:6px 6px 0 rgba(45,10,63,.9)}
+  .gn-occasion-row{gap:.9rem;padding:1.4rem 0}
+  .gn-occasion-row .arrow{width:48px;height:48px}
+  .gn-occasion-row p{font-size:1rem;line-height:1.55}
+  .faq-item button{min-height:56px;font-size:1.15rem;padding:1.1rem 0}
+  .faq-item .answer{font-size:1rem}
+  .gn-gifttag .txt{font-size:13px}
+  .gn-gifttag .row{padding:0 14px 0 38px}
+}

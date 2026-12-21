@@ -1,0 +1,117 @@
+/* Walkthrough hero — scroll-scrubbed place tour.
+   Pinned-scroll ancestor: Ganache Journey.tsx (sticky stage,
+   progress from track rect). Helardy adaptation: progress scrubs
+   walkthrough video time, photo crossfade fallback. */
+.walk-track{position:relative;height:350vh;background:var(--purple)}
+.walk-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.walk-media{position:absolute;inset:0}
+.walk-media video,.walk-media img{position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:center}
+.walk-media video{opacity:0;transition:opacity .6s ease}
+.walk-track.has-video .walk-media video{opacity:1}
+.walk-track.has-video .walk-photo{opacity:0!important}
+.walk-photo{opacity:0;will-change:opacity,transform}
+.walk-shade{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(45,10,63,.55) 0%,rgba(45,10,63,0) 32%,
+  rgba(45,10,63,0) 55%,rgba(45,10,63,.78) 100%)}
+.walk-captions{position:absolute;inset:0;z-index:3;color:var(--offwhite)}
+.walk-chapter{position:absolute;left:0;right:0;bottom:12vh;padding:0 6vw;
+  opacity:0;transform:translateY(28px);pointer-events:none;will-change:opacity,transform}
+.walk-chapter.is-live{pointer-events:auto}
+.walk-chapter .eyebrow{color:var(--lilac)}
+.walk-chapter h1,.walk-chapter h2{color:var(--white);font-family:Fraunces,Georgia,serif;
+  font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.02;margin:.2rem 0 .6rem;max-width:12ch}
+.walk-chapter p{font-size:clamp(1.05rem,2.2vw,1.4rem);max-width:34ch;margin:0}
+.walk-proof{font-family:"DM Mono",ui-monospace,monospace;letter-spacing:.04em;
+  color:var(--lilac);margin-top:1rem!important}
+.walk-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.walk-hint{position:absolute;left:50%;bottom:4.5vh;transform:translateX(-50%);z-index:4;
+  color:var(--offwhite);font-family:"DM Mono",ui-monospace,monospace;font-size:.78rem;
+  letter-spacing:.18em;text-transform:uppercase;text-align:center;transition:opacity .4s}
+.walk-hint::after{content:"";display:block;width:1px;height:38px;margin:.55rem auto 0;
+  background:linear-gradient(180deg,var(--lilac),transparent);
+  animation:walk-drop 1.8s ease-in-out infinite}
+@keyframes walk-drop{0%{transform:scaleY(.3);transform-origin:top}
+  55%{transform:scaleY(1)}100%{transform:scaleY(.3);transform-origin:bottom}}
+.walk-progress{position:absolute;left:0;bottom:0;height:3px;width:100%;z-index:5;
+  background:rgba(253,250,246,.18)}
+.walk-progress span{display:block;height:100%;width:0;background:var(--lilac)}
+@media (max-width:640px){
+  .walk-chapter{bottom:20vh;padding:0 1.4rem}
+  .walk-chapter h1,.walk-chapter h2{font-size:clamp(2.3rem,11vw,3.4rem)}
+  .walk-hint{bottom:11vh}
+}
+@media (prefers-reduced-motion:reduce){
+  .walk-hint::after{animation:none}
+  .walk-media video{transition:none}
+}
+
+/* ===== MOBILE PASS lane 1 (Kai, 21 Dec 2026): shorter track,
+   chapter text clears sticky Reservar, stronger shade. ===== */
+@media (max-width:640px){
+  .walk-track{height:300vh;height:300svh}
+  .walk-media video,.walk-media img{object-position:50% 42%}
+  .walk-shade{background:linear-gradient(180deg,rgba(45,10,63,.62) 0%,
+    rgba(45,10,63,.12) 34%,rgba(45,10,63,.22) 55%,rgba(45,10,63,.88) 100%)}
+  .walk-chapter{bottom:calc(9.8rem + env(safe-area-inset-bottom));padding:0 1.25rem}
+  .walk-chapter h1,.walk-chapter h2{font-size:clamp(2.15rem,10.5vw,3rem)}
+  .walk-chapter p{font-size:1.05rem;line-height:1.45;
+    text-shadow:0 2px 14px rgba(45,10,63,.65)}
+  .walk-ctas{gap:.6rem;margin-top:1.1rem}
+  .walk-hint{bottom:calc(5.2rem + env(safe-area-inset-bottom))}
+  .walk-hint::after{height:24px}
+  .walk-progress{height:4px}
+}
+
+/* ===== CONTRAST PASS (Kai screenshot, 21 Dec 2026): hero text
+   washed out on bright opening frames (A-board/pavement).
+   Layered scrim: radial pool behind left-bottom text zone,
+   left edge falloff, top band under header nav, bottom band.
+   Video stays visible centre/right where scrim fades out. ===== */
+.walk-shade{background:
+  radial-gradient(ellipse 95% 70% at 16% 90%,
+    rgba(45,10,63,.84) 0%,rgba(45,10,63,.52) 46%,rgba(45,10,63,0) 74%),
+  linear-gradient(90deg,rgba(45,10,63,.52) 0%,rgba(45,10,63,.16) 46%,
+    rgba(45,10,63,0) 72%),
+  linear-gradient(180deg,rgba(45,10,63,.70) 0%,rgba(45,10,63,.30) 15%,
+    rgba(45,10,63,0) 32%,rgba(45,10,63,0) 46%,
+    rgba(45,10,63,.52) 78%,rgba(45,10,63,.88) 100%)}
+/* font-size restated: .walk-chapter p (0,1,1) outranks .eyebrow
+   (0,1,0), so pill inherited chapter copy size (1.05–1.4rem)
+   and wrapped two lines inside a giant pill (Kai screenshot). */
+.walk-chapter .eyebrow{display:inline-block;color:var(--white);
+  font-size:.72rem;letter-spacing:.18em;white-space:nowrap;
+  max-width:calc(100vw - 2rem);
+  background:rgba(45,10,63,.58);border:1px solid rgba(212,179,232,.50);
+  border-radius:999px;padding:.48rem .85rem;margin-bottom:.9rem;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  text-shadow:0 1px 3px rgba(45,10,63,.85)}
+.walk-chapter h1,.walk-chapter h2{
+  text-shadow:0 2px 6px rgba(45,10,63,.55),
+    0 6px 28px rgba(45,10,63,.78),0 18px 60px rgba(45,10,63,.55)}
+.walk-chapter p{color:var(--offwhite);
+  text-shadow:0 1px 3px rgba(45,10,63,.85),0 4px 18px rgba(45,10,63,.80)}
+.walk-proof{color:#E9D5F7;
+  text-shadow:0 1px 3px rgba(45,10,63,.90),0 4px 16px rgba(45,10,63,.85)}
+.walk-hint{color:var(--white);font-weight:700;
+  text-shadow:0 1px 3px rgba(45,10,63,.95),0 2px 12px rgba(45,10,63,.90),
+    0 6px 28px rgba(45,10,63,.85)}
+.walk-hint::after{background:linear-gradient(180deg,var(--white),transparent);
+  filter:drop-shadow(0 1px 4px rgba(45,10,63,.85))}
+@media (max-width:640px){
+  .walk-shade{background:
+    radial-gradient(ellipse 130% 62% at 50% 94%,
+      rgba(45,10,63,.88) 0%,rgba(45,10,63,.56) 52%,rgba(45,10,63,0) 80%),
+    linear-gradient(180deg,rgba(45,10,63,.74) 0%,rgba(45,10,63,.34) 16%,
+      rgba(45,10,63,.10) 36%,rgba(45,10,63,.30) 58%,
+      rgba(45,10,63,.92) 100%)}
+  /* pill hugs one line at 360px: DM Mono advance .6em + .18em
+     tracking = .78em/char; ES 28 chars x .78 x 10.4px = 227px
+     + 28.8px padding + 2px border = 258px in 320px chapter box.
+     EN "Salamanca district · Madrid" 27 chars = 250px. */
+  .walk-chapter .eyebrow{font-size:.65rem;padding:.45rem .9rem;
+    margin-bottom:.8rem}
+  .walk-chapter h1,.walk-chapter h2{
+    text-shadow:0 2px 6px rgba(45,10,63,.60),
+      0 6px 26px rgba(45,10,63,.82),0 16px 52px rgba(45,10,63,.60)}
+}

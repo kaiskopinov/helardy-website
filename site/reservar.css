@@ -1,0 +1,172 @@
+/* Reservar identity: ticket stub.
+   Form inside a perforated ticket card, dashed tear line, stub
+   summary that reads detachable, Ganache Stamp.tsx seal on the
+   confirmation panel. Brewora ticket-stub CTA + receipt card from
+   components.css. Form logic in reservar.js, ids untouched.
+   Scoped to body.page-reservar so feedback keeps its own identity. */
+
+.page-reservar .res-hero .page-hero-arch{border-radius:24px;
+  transform:rotate(2deg)}
+.res-tag{margin:2rem 0 0 3rem}
+
+.ticket-band{background:
+  repeating-linear-gradient(90deg,var(--lilac) 0 26px,#c49ade 26px 52px);
+  /* Ganache Stripes.tsx formula, lilac awning variant */}
+
+/* perforated ticket card: punched holes on the tear line */
+.ticket-card{position:relative;background:var(--offwhite);
+  border:2px solid var(--purple);border-radius:24px;
+  box-shadow:12px 12px 0 rgba(45,10,63,.9);
+  padding:clamp(1.6rem,4vw,3rem)}
+.ticket-card::before,.ticket-card::after{content:"";position:absolute;
+  width:34px;height:34px;border-radius:50%;background:#c49ade;
+  border:2px solid var(--purple);z-index:2}
+.ticket-card::before{top:-19px;right:calc(31% - 17px)}
+.ticket-card::after{bottom:-19px;right:calc(31% - 17px)}
+
+.page-reservar .booking-grid{display:grid;
+  grid-template-columns:1.45fr 1fr;gap:0;align-items:start}
+.page-reservar .booking-form{padding-right:clamp(1.2rem,3vw,2.6rem)}
+/* dashed tear line + detachable stub summary */
+.page-reservar .booking-side{position:sticky;top:112px;
+  border-left:3px dashed var(--violet);
+  padding-left:clamp(1.2rem,3vw,2.6rem)}
+.stub-label{font-family:var(--font-mono);font-size:.7rem;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--violet);
+  text-align:center;margin-bottom:1rem}
+.page-reservar .booking-receipt{transform:rotate(1.6deg);
+  transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.page-reservar .booking-receipt:hover{transform:rotate(3deg)
+  translateX(6px)}
+@media (prefers-reduced-motion:reduce){
+  .page-reservar .booking-receipt{transition:none}}
+.page-reservar .booking-receipt .r-head--sub{margin-top:.2rem;
+  color:var(--violet)}
+.page-reservar .booking-receipt .val{max-width:55%;text-align:right;
+  white-space:normal;overflow-wrap:anywhere}
+.page-reservar .booking-note{margin-top:2rem;transform:rotate(-1deg)}
+
+.page-reservar .booking-form h2{margin-bottom:2rem}
+.page-reservar .field{margin-bottom:1.6rem;max-width:32rem}
+.page-reservar .field label,.page-reservar .field-label{display:block;
+  font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;
+  letter-spacing:.18em;color:var(--violet);margin-bottom:.55rem}
+.page-reservar .field .optional{text-transform:none;letter-spacing:0;
+  color:var(--ink);opacity:.6}
+.page-reservar .field input,.page-reservar .field textarea{
+  font-family:var(--font-body);font-size:16px;color:var(--purple);
+  background:var(--white);border:1px solid var(--lilac);
+  border-radius:12px;padding:.85rem 1rem;width:100%;box-sizing:border-box}
+.page-reservar .field textarea{resize:vertical}
+.page-reservar .field input:focus-visible,
+.page-reservar .field textarea:focus-visible{
+  outline:2px solid var(--violet);outline-offset:3px}
+.page-reservar .field input[aria-invalid="true"]{border-color:#a11c4d}
+.page-reservar .field-hint{font-size:.9rem;margin-top:.55rem;opacity:.85}
+.page-reservar .field-hint a{font-weight:600;color:var(--violet)}
+.page-reservar .field-error{font-size:.9rem;margin-top:.55rem;
+  color:#a11c4d;font-weight:600}
+
+/* party-size stepper, chip values from tartas.css .gn-cb .chip */
+.page-reservar .stepper{display:inline-flex;align-items:center;gap:0;
+  background:var(--white);border:1px solid var(--lilac);
+  border-radius:999px;overflow:hidden}
+.page-reservar .stepper button{font-family:var(--font-body);
+  font-size:1.3rem;line-height:1;width:3rem;height:3rem;border:0;
+  background:transparent;color:var(--purple);cursor:pointer}
+.page-reservar .stepper button:hover{background:var(--lilac)}
+.page-reservar .stepper button:focus-visible{
+  outline:2px solid var(--violet);outline-offset:-2px}
+.page-reservar .stepper button:disabled{opacity:.35;cursor:default;
+  background:transparent}
+.page-reservar .stepper output{font-family:var(--font-mono);
+  font-weight:500;font-size:1.1rem;min-width:2.5rem;text-align:center;
+  color:var(--purple)}
+
+.page-reservar .booking-submit{border:0;background:none;padding:0;
+  cursor:pointer;font-family:var(--font-body);margin-top:.4rem}
+
+/* confirmation panel with Ganache Stamp.tsx seal */
+.page-reservar .booking-done{position:relative;margin-top:1.8rem;
+  max-width:32rem;background:var(--white);border:2px dashed var(--violet);
+  border-radius:16px;padding:1.2rem 7.5rem 1.2rem 1.4rem}
+.page-reservar .booking-done .done-stamp{position:absolute;right:.9rem;
+  top:50%;margin-top:-42px;width:84px;height:84px;transform:rotate(8deg)}
+.page-reservar .booking-done .done-head{font-family:var(--font-head);
+  font-weight:600;font-size:1.25rem;color:var(--purple);
+  margin-bottom:.4rem}
+.page-reservar .booking-done a{font-weight:600;color:var(--violet)}
+
+@media (max-width:860px){
+  .page-reservar .booking-grid{grid-template-columns:1fr;gap:2.5rem}
+  .page-reservar .booking-form{padding-right:0}
+  .page-reservar .booking-side{position:static;border-left:0;
+    border-top:3px dashed var(--violet);padding-left:0;padding-top:2rem}
+  .ticket-card::before{top:auto;bottom:calc(38% - 17px);right:-19px}
+  .ticket-card::after{bottom:calc(38% - 17px);left:-19px;right:auto}
+  .page-reservar .booking-receipt{transform:rotate(.6deg)}
+  .page-reservar .booking-done{padding-right:1.4rem}
+  .page-reservar .booking-done .done-stamp{position:static;
+    margin:0 0 .8rem}
+}
+
+/* Mobile pass lane 2: 360/390px. Desktop rules above untouched. */
+@media (max-width:640px){
+  .page-reservar .res-hero .page-hero-arch{transform:rotate(1deg)}
+  .page-reservar .res-tag{margin:1.5rem 0 0 .5rem}
+  .page-reservar #reserva{scroll-margin-top:7rem}
+  .page-reservar .ticket-band{padding-bottom:4rem}
+  .page-reservar .ticket-card{padding:1.25rem;border-radius:20px;
+    box-shadow:7px 7px 0 rgba(45,10,63,.9)}
+  .page-reservar .ticket-card::before,
+  .page-reservar .ticket-card::after{width:26px;height:26px}
+  .page-reservar .ticket-card::before{right:-15px}
+  .page-reservar .ticket-card::after{left:-15px}
+  .page-reservar .booking-grid{gap:2rem}
+  .page-reservar .booking-form h2{margin-bottom:1.5rem}
+  .page-reservar .field{max-width:none;margin-bottom:1.35rem}
+  .page-reservar .field label,.page-reservar .field-label{
+    font-size:.78rem}
+  /* 16px inputs stop iOS focus zoom; 52px+ tap height */
+  .page-reservar .field input,.page-reservar .field textarea{
+    font-size:16px;min-height:52px;padding:.9rem 1rem}
+  .page-reservar .field textarea{min-height:112px}
+  .page-reservar .field-hint,.page-reservar .field-error{
+    font-size:.95rem;line-height:1.55}
+  .page-reservar .field-hint a{display:inline-flex;align-items:center;
+    min-height:44px}
+  /* stepper: big thumb targets */
+  .page-reservar .stepper{display:flex;width:100%;max-width:240px}
+  .page-reservar .stepper button{flex:1;min-width:56px;height:56px;
+    font-size:1.5rem}
+  .page-reservar .stepper output{min-width:64px;font-size:1.2rem}
+  .page-reservar .booking-submit{width:100%;min-height:60px}
+  /* receipt stub stacks under the form, tear line turns horizontal */
+  .page-reservar .booking-side{padding-top:1.75rem}
+  .page-reservar .booking-receipt{transform:rotate(.4deg)}
+  .page-reservar .booking-receipt:hover{transform:rotate(.4deg)}
+  .page-reservar .booking-receipt .val{max-width:58%}
+  .page-reservar .booking-receipt .r-total .t-val{font-size:1.8rem}
+  .page-reservar .booking-note{transform:rotate(-.5deg)}
+  .page-reservar .booking-note a{display:inline-flex;align-items:center;
+    min-height:44px}
+  .page-reservar .booking-done{max-width:none;padding:1.25rem}
+  .page-reservar .booking-done .done-stamp{width:76px;height:76px}
+  .page-reservar .booking-done a{display:inline-flex;align-items:center;
+    min-height:44px}
+  /* sticky Reservar would sit on the submit button here; the form
+     is the destination, so the bar steps aside on this page */
+  body.page-reservar .sticky-book{display:none}
+}
+
+/* Mobile overlap audit: #reserva anchor landed at 7rem (112px),
+   flush under the ~110px fixed topbar; 7.75rem clears it.
+   Booking side is static on mobile, no sticky offset to fix. */
+@media (max-width:640px){
+  .page-reservar #reserva{scroll-margin-top:7.75rem}
+}
+@media (max-width:640px){
+  /* gift-tag string hangs 44px left of the tag; at margin-left
+     .5rem it clipped off the hero edge. 2.5rem keeps it in. */
+  .page-reservar .res-tag{margin-left:2.5rem}
+}

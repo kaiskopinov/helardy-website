@@ -1,0 +1,199 @@
+/* Carta page styles. Shared components live in components.css:
+   Ganache Stripes.tsx, Scallop.tsx, Stamp.tsx ports; Brewora
+   ticket-stub CTA, receipt rows, SolidNav.tsx port. This file adds
+   the Brewora menu system only. */
+
+/* Brewora canvas components: Category Chip + sticky menu pill bar.
+   No code file exists for Brewora canvas components; structure
+   recreated from the mined template. Pills scroll sideways on
+   phones, bar sticks under the fixed header. */
+.cat-bar{position:sticky;top:6.9rem;z-index:40;background:var(--offwhite);
+  border-bottom:2px solid var(--purple);padding:.7rem 0}
+.cat-pills{display:flex;gap:.6rem;overflow-x:auto;scrollbar-width:none;
+  -webkit-overflow-scrolling:touch}
+.cat-pills::-webkit-scrollbar{display:none}
+.cat-pills a{flex:0 0 auto;text-decoration:none;font-family:var(--font-mono);
+  font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
+  padding:.62rem 1.1rem;border:2px solid var(--purple);border-radius:999px;
+  color:var(--purple);background:var(--white);
+  transition:background .25s ease,color .25s ease}
+.cat-pills a:hover,.cat-pills a:focus-visible{background:var(--purple);
+  color:var(--offwhite)}
+@media (prefers-reduced-motion:reduce){.cat-pills a{transition:none}}
+
+/* Brewora menu panels: alternating colour, photo/text split.
+   Ganache Scallop.tsx edge reused via components.css classes. */
+.menu-panel{padding:clamp(3.5rem,8vw,6rem) 0;scroll-margin-top:10.5rem}
+.menu-panel--purple{background:var(--purple);color:var(--offwhite)}
+.menu-panel--purple h2{color:var(--white)}
+.menu-grid{display:grid;grid-template-columns:.85fr 1.15fr;
+  gap:clamp(2rem,6vw,5rem);align-items:start}
+.menu-side{position:sticky;top:11.5rem}
+.menu-photo{margin-top:2rem;border-radius:999px 999px 24px 24px;
+  overflow:hidden;border:6px solid var(--lilac)}
+.menu-panel--purple .menu-photo{border-color:var(--violet)}
+.menu-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+
+/* Brewora canvas component: Menu Row. Dotted price leaders from the
+   Brewora Receipt Row recreation in components.css. Tag pills from
+   Brewora Tag canvas component. Canvas recreation, no code file. */
+.menu-list{padding-top:.4rem}
+.menu-row{display:flex;align-items:baseline;gap:.7rem;padding:.85rem 0;
+  border-bottom:1px solid rgba(212,179,232,.55)}
+.menu-row .item{font-weight:600;font-size:1.02rem}
+.menu-row .note{display:block;font-weight:400;font-size:.88rem;
+  opacity:.78;margin-top:.2rem;max-width:32rem}
+.menu-row .dots{flex:1;border-bottom:2px dotted var(--lilac);
+  min-width:1.5rem;transform:translateY(-4px)}
+.menu-row .val{font-family:var(--font-mono);font-weight:500;
+  white-space:nowrap;color:var(--violet)}
+.menu-panel--purple .menu-row .val{color:var(--lilac)}
+.menu-row .val--none{opacity:.35}
+.menu-row .tag{display:inline-block;margin-left:.6rem;vertical-align:2px;
+  font-family:var(--font-mono);font-size:.64rem;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;padding:.28rem .6rem;
+  border-radius:999px;background:var(--lilac);color:var(--purple);
+  transform:rotate(-2deg)}
+.menu-panel--purple .menu-row .tag{background:var(--violet);
+  color:var(--offwhite)}
+
+/* Closing receipt note reuses Brewora receipt card from
+   components.css; layout only here. */
+.carta-closing-grid{display:grid;grid-template-columns:1.1fr .9fr;
+  gap:clamp(2rem,6vw,5rem);align-items:center}
+.carta-note{transform:rotate(-1.2deg)}
+.carta-note a{text-decoration:none}
+.carta-note a:hover{text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:860px){
+  .cat-bar{top:5.6rem}
+  .menu-panel{scroll-margin-top:9rem}
+  .menu-grid,.carta-closing-grid{grid-template-columns:1fr}
+  .menu-side{position:static}
+  .menu-photo{max-width:420px}
+  .menu-photo img{aspect-ratio:16/10}
+}
+
+/* ===== VARIETY REDESIGN lane 1 (Kai, 20 Dec 2026) =====
+   Carta identity: Brewora menu system at full strength.
+   No marquee, no stacking — distinct from home. Ghost category
+   words, alternating colour panels, flipped photo sides,
+   rotated sticker tags, route ticket, active pill state. */
+
+/* Brewora ghost big type per category panel. Clipped, decorative. */
+.menu-panel{position:relative;overflow:hidden}
+.menu-panel .wrap{position:relative;z-index:1}
+.ghost-word{position:absolute;top:.1rem;left:-.5rem;z-index:0;
+  pointer-events:none;font-family:var(--font-head);font-weight:600;
+  line-height:.85;font-size:clamp(5.5rem,17vw,14rem);letter-spacing:-.03em;
+  color:transparent;-webkit-text-stroke:2px rgba(74,26,107,.20)}
+.ghost-word--light{-webkit-text-stroke-color:rgba(212,179,232,.28)}
+.ghost-word--hero{top:auto;bottom:-1.2rem;left:auto;right:-.5rem;
+  font-size:clamp(4.5rem,13vw,10rem);
+  -webkit-text-stroke-color:rgba(212,179,232,.30)}
+.hero{overflow:hidden}
+.hero-sticker{position:absolute;left:-1.2rem;top:1.2rem;z-index:4;
+  transform:rotate(-7deg);background:var(--lilac);color:var(--purple);
+  font-family:var(--font-mono);font-size:.72rem;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;padding:.55rem .9rem;
+  border:2px solid var(--purple);border-radius:999px;
+  box-shadow:4px 4px 0 var(--purple)}
+
+/* Alternating colour panels: off-white / purple / lilac / violet */
+.panel--lilac{background:var(--lilac);color:var(--purple)}
+.panel--lilac h2{color:var(--purple)}
+.panel--lilac .menu-row{border-bottom-color:rgba(74,26,107,.35)}
+.panel--lilac .menu-row .dots{border-bottom-color:var(--violet)}
+.panel--lilac .menu-row .tag{background:var(--purple);color:var(--offwhite)}
+.panel--lilac .menu-photo{border-color:var(--offwhite)}
+.panel--violet{background:var(--violet);color:var(--offwhite)}
+.panel--violet h2{color:var(--white)}
+.panel--violet .menu-row .val{color:var(--lilac)}
+.panel--violet .menu-photo{border-color:var(--lilac)}
+.panel--gelato{background:var(--offwhite)}
+.panel-scallop{position:absolute;top:0;left:0;right:0}
+
+/* Photo panels 50/50 alternating sides */
+.panel--flip .menu-grid{grid-template-columns:1.15fr .85fr}
+.panel--flip .menu-side{order:2}
+.panel--flip .menu-list{order:1}
+@media (max-width:860px){
+  .panel--flip .menu-grid{grid-template-columns:1fr}
+  .panel--flip .menu-side{order:0}
+  .panel--flip .menu-list{order:1}}
+
+/* Photo shape varies per panel: arch, circle, tilted, arch-flip, blob */
+.panel--croasts .menu-photo{border-radius:50%;aspect-ratio:1}
+.panel--croasts .menu-photo img{aspect-ratio:1}
+.panel--dulce .menu-photo{border-radius:24px;transform:rotate(-2.4deg);
+  box-shadow:10px 10px 0 var(--purple)}
+.panel--cafe .menu-photo{border-radius:24px 999px 24px 999px}
+.panel--gelato .menu-photo{border-radius:58% 42% 55% 45%/48% 55% 45% 52%;
+  border-color:var(--violet)}
+
+/* Rotated sticker tag pills, varied angles, hard shadow */
+.menu-row .tag{border:2px solid var(--purple);box-shadow:3px 3px 0 var(--purple)}
+.menu-row:nth-child(odd) .tag{transform:rotate(-3.4deg)}
+.menu-row:nth-child(even) .tag{transform:rotate(2.6deg)}
+.menu-panel--purple .menu-row .tag,.panel--violet .menu-row .tag{
+  border-color:var(--offwhite);box-shadow:3px 3px 0 rgba(45,10,63,.9)}
+
+/* Brewora canvas: Route Ticket. Stops on a dashed route line,
+   perforated stub link. Canvas recreation. */
+.route-ticket{margin-top:2rem;max-width:24rem;background:var(--offwhite);
+  border:2px solid var(--purple);border-radius:20px;padding:1.4rem 1.5rem 0;
+  box-shadow:8px 8px 0 var(--purple);transform:rotate(-1.2deg);color:var(--ink)}
+.rt-head{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--violet);text-align:center;
+  padding-bottom:.9rem;border-bottom:2px dashed var(--lilac)}
+.rt-stop{display:flex;align-items:center;gap:.8rem;padding:.85rem 0}
+.rt-dot{width:16px;height:16px;border-radius:50%;flex:0 0 auto;
+  border:3px solid var(--purple);background:var(--lilac)}
+.rt-dot--end{background:var(--purple)}
+.rt-name{font-family:var(--font-head);font-weight:600;font-size:1.3rem;
+  color:var(--purple)}
+.rt-price{margin-left:auto;font-family:var(--font-mono);font-weight:500}
+.rt-line{height:26px;margin-left:7px;border-left:3px dashed var(--violet)}
+.rt-stub{display:block;margin:0 -1.5rem;padding:1rem 1.5rem;text-align:center;
+  border-top:2px dashed var(--purple);background:var(--lilac);
+  color:var(--purple);text-decoration:none;font-weight:700;font-size:.8rem;
+  letter-spacing:.14em;text-transform:uppercase;border-radius:0 0 18px 18px;
+  transition:background .25s ease}
+.rt-stub:hover{background:var(--purple);color:var(--offwhite)}
+@media (prefers-reduced-motion:reduce){.rt-stub{transition:none}}
+
+/* Sticky pill bar active state (JS in carta.js) */
+.cat-pills a.is-active{background:var(--purple);color:var(--offwhite);
+  transform:rotate(-1.6deg);box-shadow:3px 3px 0 var(--lilac)}
+
+/* ===== MOBILE PASS lane 1 (Kai, 21 Dec 2026): pill bar offset
+   matches two-row fixed header (~162px), 44px pills, menu row
+   price alignment at 360px, ghost words contained. ===== */
+@media (max-width:860px){
+  .cat-bar{top:10.05rem;padding:.55rem 0}
+  .cat-pills{scroll-padding-inline:1rem;padding-bottom:.1rem}
+  .cat-pills a{display:inline-flex;align-items:center;min-height:44px;
+    padding:.6rem 1rem}
+  .menu-panel{padding:3rem 0;scroll-margin-top:14.2rem}
+  .menu-photo{max-width:none}
+  .ghost-word{font-size:clamp(3.6rem,16vw,5.5rem)}
+  .ghost-word--hero{font-size:clamp(3.2rem,14vw,4.5rem);bottom:-.8rem}
+  .hero-sticker{left:.6rem}
+  .menu-row{gap:.55rem;padding:.95rem 0}
+  .menu-row .item{font-size:1rem}
+  .menu-row .note{font-size:.95rem;line-height:1.5}
+  .menu-row .dots{min-width:.9rem}
+  .menu-row .val{font-size:.95rem}
+  .menu-row .tag{margin-left:.4rem;padding:.3rem .55rem}
+  .route-ticket{max-width:none}
+  .rt-stub{display:flex;align-items:center;justify-content:center;min-height:52px}
+}
+
+/* ===== MOBILE OVERLAP FIX lane 1 (Kai screenshot, 21 Dec 2026) =====
+   Stamp clipped right viewport edge (right:-1rem, 132px),
+   sticker hung off left, receipt crowded arch. Contained. */
+@media (max-width:860px){
+  .carta-hero .hero-sticker{left:.5rem;top:.8rem;max-width:calc(100% - 1rem)}
+  .carta-hero .hero-ticket{transform:rotate(-2deg)}
+  .carta-hero-inner{padding-bottom:3.2rem}
+}

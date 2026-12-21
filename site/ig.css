@@ -1,0 +1,16 @@
+/* Helardy Instagram feed section (index only).
+   Grid follows the design-system 4-col Instagram grid from the
+   current site. Thumbnails are feed stills pending live feed
+   integration. Tokens from components.css :root. */
+.ig-grid{display:grid;grid-template-columns:repeat(4,1fr);
+  gap:clamp(.6rem,1.6vw,1.1rem);margin-top:2.5rem}
+.ig-grid a{display:block;border-radius:16px;overflow:hidden;
+  box-shadow:6px 6px 0 rgba(74,26,107,.16);
+  transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.ig-grid a:hover{transform:translateY(-4px) rotate(-.6deg)}
+.ig-grid img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
+@media (prefers-reduced-motion:reduce){
+  .ig-grid a{transition:none}
+  .ig-grid a:hover{transform:none}
+}
+@media (max-width:860px){.ig-grid{grid-template-columns:repeat(2,1fr)}}

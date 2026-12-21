@@ -1,0 +1,377 @@
+/* Helardy homepage layout. Components live in components.css
+   (ported template code). Tokens: design-system.md. */
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--font-body);color:var(--ink);background:var(--offwhite);line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-head);font-weight:600;line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,6.5vw,5rem)}
+h2{font-size:clamp(2.1rem,4.8vw,3.6rem)}
+h1 em,h2 em{font-style:italic;font-weight:500}
+.eyebrow{font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.18em;
+  font-size:.72rem;color:var(--violet);margin-bottom:1rem}
+.eyebrow--light{color:var(--lilac)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(1rem,4vw,3rem)}
+.band{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.band--purple{background:var(--purple);color:var(--offwhite)}
+.band--purple h2{color:var(--white)}
+.lede{max-width:38rem;font-size:1.05rem;opacity:.9;margin-top:1rem}
+
+/* announcement + header (Brewora SolidNav behaviour in components) */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50}
+.announce{background:var(--purple);color:var(--white);text-align:center;
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;
+  text-transform:uppercase;padding:.55rem 1rem;
+  border-bottom:1px solid rgba(212,179,232,.35)}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.8rem clamp(1rem,4vw,3rem);color:var(--white)}
+.nav-left{display:flex;gap:1.6rem;flex:1}
+.nav-left a{text-decoration:none;font-size:.92rem;font-weight:500}
+.nav-left a:hover{text-decoration:underline;text-underline-offset:4px}
+.logo-slot{flex:0 0 auto;line-height:0}
+.logo-img{height:58px;width:auto}
+.nav-right{flex:1;display:flex;justify-content:flex-end}
+.header-book{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  text-decoration:none;border:2px solid currentColor;border-radius:999px;padding:.65rem 1.2rem}
+.site-header.is-solid .header-book{background:var(--purple);color:var(--offwhite);border-color:var(--purple)}
+
+/* hero: Ganache awning stripes + scalloped panel + arched photo +
+   receipt ticket. Stripes/Scallop/Stamp/GiftTag ports in components. */
+.hero{position:relative;background:var(--purple);color:var(--offwhite);overflow:hidden}
+.hero-stripes{position:absolute;inset:0;opacity:.55}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(2rem,5vw,4.5rem);align-items:center;
+  padding:clamp(9rem,16vw,11rem) clamp(1rem,4vw,3rem) clamp(3rem,6vw,5rem);
+  max-width:var(--wrap);margin:0 auto}
+.hero h1,.hero .hero-title{color:var(--white)}
+.hero .lede{color:var(--offwhite)}
+.hero-tag{margin:2rem 0 0 3rem}
+.cta-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2rem;align-items:center}
+.hero-visual{position:relative}
+.hero-arch{border-radius:999px 999px 24px 24px;overflow:hidden;
+  border:6px solid var(--offwhite);box-shadow:14px 14px 0 rgba(45,10,63,.9)}
+.hero-arch img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-ticket{position:absolute;left:-3rem;bottom:2.2rem;width:min(320px,82%);
+  transform:rotate(-3deg)}
+.hero-stamp{position:absolute;right:-1rem;top:-2rem;z-index:3}
+.hero-scallop{position:relative;z-index:2}
+
+/* trust bar + CountUp stats */
+.trust{padding:2.6rem 0 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.trust .gn-countup{font-size:clamp(2.2rem,4.5vw,3.4rem)}
+.trust .t-label{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--violet);margin-top:.4rem}
+.rolling-wrap{margin-top:3rem}
+/* slim proof strip under the walkthrough hero (salvaged intro/prices
+   from the removed awning hero; one hero only) */
+.proof-strip{display:flex;flex-wrap:wrap;gap:1rem 3rem;align-items:baseline;
+  justify-content:space-between;border-bottom:2px solid var(--purple);
+  padding-bottom:1.6rem;margin-bottom:2.2rem}
+.proof-lede{max-width:38rem;font-size:1.05rem;opacity:.92}
+.proof-prices{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;
+  font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--violet)}
+.proof-prices strong{color:var(--purple);font-weight:500}
+
+/* most-loved grid, review order */
+.loved-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1.2rem;margin-top:3rem}
+.loved-card{background:var(--white);border-radius:20px;overflow:hidden;
+  box-shadow:6px 6px 0 rgba(74,26,107,.16)}
+.loved-card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.loved-card .lc-body{padding:1.1rem}
+.loved-card .rank{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--violet)}
+.loved-card h3{font-size:1.25rem;margin:.35rem 0}
+.loved-card p{font-size:.92rem;opacity:.85}
+.loved-card .price{font-family:var(--font-mono);font-weight:500;color:var(--violet);margin-top:.7rem}
+
+/* brunch formules on WavyCard shape */
+.formules{position:relative}
+.formules .gn-wavycard{inset:1.2rem clamp(.5rem,3vw,2.5rem)}
+.formules .wavy-fill{fill:#3a1454}
+.formules-inner{position:relative;z-index:2;padding:clamp(3rem,6vw,5rem) clamp(1.6rem,5vw,4rem)}
+.receipt-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:3rem;align-items:start}
+.receipt-grid .bw-receipt:nth-child(2){transform:rotate(1.2deg)}
+.formules .cta-row{justify-content:center}
+
+/* four doors: Ganache occasion rows */
+.doors{margin-top:2.5rem;border-bottom:2px solid var(--purple)}
+
+/* manifesto with inline capsule photos (Brewora) */
+.manifesto{font-family:var(--font-head);font-weight:500;
+  font-size:clamp(1.7rem,3.8vw,2.9rem);line-height:1.35;color:var(--purple);max-width:62rem}
+.manifesto .capsule{display:inline-block;width:2.6em;height:1.05em;border-radius:999px;
+  overflow:hidden;vertical-align:-.18em;margin:0 .12em;border:3px solid var(--lilac)}
+.manifesto .capsule img{width:100%;height:100%;object-fit:cover}
+
+/* review tickets */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:3.2rem}
+.review-grid .bw-review-ticket:nth-child(1){transform:rotate(-1.4deg)}
+.review-grid .bw-review-ticket:nth-child(2){transform:rotate(1deg)}
+.review-grid .bw-review-ticket:nth-child(3){transform:rotate(-.8deg)}
+.review-grid .big-score{font-family:var(--font-head);font-weight:600;font-size:2.6rem;
+  color:var(--purple);line-height:1;margin:.5rem 0}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.visit-arch{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid var(--lilac)}
+.visit-arch img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.visit-card{margin-top:2rem;max-width:26rem;transform:rotate(-1.2deg)}
+.visit-card a{text-decoration:none}
+.visit-card a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* FAQ split, sticky header */
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.faq-head{position:sticky;top:9rem}
+
+/* footer */
+.site-footer{background:var(--purple);color:var(--offwhite);padding:4rem 0 7rem;position:relative;overflow:hidden}
+.footer-logo{height:clamp(90px,16vw,180px);width:auto;filter:brightness(0) invert(1);opacity:.92}
+.footer-grid{display:flex;flex-wrap:wrap;gap:2.5rem;justify-content:space-between;align-items:flex-end;margin-top:2.5rem}
+.footer-nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+.footer-nav a{text-decoration:none;font-weight:500}
+.footer-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.footer-meta{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--lilac);margin-top:2.5rem}
+.footer-stamp{position:absolute;right:clamp(1rem,5vw,4rem);top:3rem}
+
+/* mobile sticky Reservar */
+.sticky-book{display:none}
+
+@media (max-width:1020px){
+  .loved-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding-top:9.5rem}
+  .hero-visual{max-width:520px}
+  .hero-ticket{left:0}
+}
+@media (max-width:860px){
+  .nav-left{display:none}
+  .logo-img{height:46px}
+  .announce{font-size:.64rem}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .loved-grid{grid-template-columns:1fr 1fr}
+  .receipt-grid,.visit-grid,.faq-grid,.review-grid{grid-template-columns:1fr}
+  .faq-head{position:static}
+  .hero-tag{margin-left:2.6rem}
+  .footer-stamp{display:none}
+  .sticky-book{display:block;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;
+    background:var(--violet);color:var(--offwhite);text-align:center;padding:1.05rem;
+    border-radius:16px;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;
+    font-weight:700;text-decoration:none;box-shadow:0 18px 34px -14px rgba(45,10,63,.65)}
+}
+@media (max-width:480px){
+  .loved-grid{grid-template-columns:1fr}
+  .header-book{display:none}
+  .nav-right{flex:0}
+  .logo-slot{margin:0 auto}
+}
+
+/* footer legal row (wired site-wide, missing-pages batch).
+   Mono meta from the Ganache type system. */
+.footer-legal{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1rem;
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--lilac)}
+.footer-legal a{text-decoration:none}
+.footer-legal a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ===== VARIETY REDESIGN lane 1 (Kai, 20 Dec 2026) =====
+   Home identity: Brewora café energy inside Helardy purple.
+   Every section mixes Ganache + Brewora + Helardy differently. */
+
+/* Brewora canvas: Sticker. Rotated sign, hard offset shadow. */
+.hero-sticker{position:absolute;left:-1.2rem;top:1.2rem;z-index:4;
+  transform:rotate(-7deg);background:var(--lilac);color:var(--purple);
+  font-family:var(--font-mono);font-size:.72rem;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;padding:.55rem .9rem;
+  border:2px solid var(--purple);border-radius:999px;
+  box-shadow:4px 4px 0 var(--purple)}
+
+/* Brewora crossed marquee ribbons (Ticker Item canvas pattern).
+   Two ribbons cross at angles, opposite directions. Pause on
+   hover; still for reduced motion. Overflow clipped. */
+.ribbons{position:relative;padding:2.6rem 0 1.4rem;overflow:hidden}
+.ribbon{overflow:hidden;white-space:nowrap;border-block:2px solid var(--purple);
+  font-family:var(--font-mono);font-size:.8rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.65rem 0;width:110%;margin-left:-5%}
+.ribbon--a{background:var(--lilac);color:var(--purple);transform:rotate(-1.6deg)}
+.ribbon--b{background:var(--purple);color:var(--offwhite);transform:rotate(1.1deg);
+  margin-top:-.4rem}
+.ribbon-track{display:inline-flex;animation:ribbon-move 26s linear infinite;will-change:transform}
+.ribbon--b .ribbon-track{animation-direction:reverse;animation-duration:31s}
+@keyframes ribbon-move{to{transform:translateX(-50%)}}
+.ribbons:hover .ribbon-track{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.ribbon-track{animation:none}}
+
+/* Brewora ghost big type behind most-loved. Decorative, clipped. */
+.loved{position:relative;overflow:hidden}
+.ghost-word{position:absolute;top:.2rem;right:-1rem;z-index:0;pointer-events:none;
+  font-family:var(--font-head);font-weight:600;line-height:.85;
+  font-size:clamp(7rem,22vw,19rem);letter-spacing:-.03em;
+  color:transparent;-webkit-text-stroke:2px rgba(74,26,107,.22)}
+.loved .wrap{position:relative;z-index:1}
+.loved-card{border:2px solid var(--purple);box-shadow:8px 8px 0 var(--purple)}
+.loved-card:nth-child(odd){transform:rotate(-1.3deg)}
+.loved-card:nth-child(even){transform:rotate(1.1deg) translateY(1.4rem)}
+.loved-card:nth-child(3){transform:rotate(-.6deg) translateY(.6rem)}
+@media (max-width:860px){.loved-card:nth-child(even){transform:rotate(1.1deg)}}
+
+/* Brewora stacking craft cards: sticky pile, colour panels,
+   frameless photo right, Ganache mono rank meta. */
+.stack-band{padding:clamp(3.5rem,8vw,6rem) 0 2rem;background:var(--offwhite)}
+.stack{max-width:var(--wrap);margin:2.5rem auto 0;
+  padding:0 clamp(1rem,4vw,3rem);display:grid;gap:1.4rem}
+.stack-card{position:sticky;display:grid;grid-template-columns:1fr 1fr;
+  border:2px solid var(--purple);border-radius:28px;overflow:hidden;
+  min-height:min(72vh,540px);box-shadow:10px 10px 0 rgba(45,10,63,.9)}
+.stack-card--1{top:7.5rem;background:var(--lilac);color:var(--purple)}
+.stack-card--2{top:8.6rem;background:var(--violet);color:var(--offwhite)}
+.stack-card--3{top:9.7rem;background:var(--purple);color:var(--offwhite)}
+.stack-card .sc-text{padding:clamp(1.6rem,4vw,3.2rem);display:flex;
+  flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem}
+.stack-card .rank{font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.stack-card h3{font-size:clamp(2rem,4.6vw,3.4rem)}
+.stack-card img{width:100%;height:100%;object-fit:cover;min-height:280px}
+@media (max-width:760px){
+  .stack-card{grid-template-columns:1fr;min-height:0}
+  .stack-card img{aspect-ratio:16/10;min-height:0;order:-1}
+  .stack-card--1{top:6.2rem}.stack-card--2{top:7rem}.stack-card--3{top:7.8rem}}
+
+/* Brewora Drink Switcher pattern, gelato flavours. Lilac band,
+   chips with hard shadows, receipt ticket readout (Ganache motif). */
+.switcher-band{background:var(--lilac);color:var(--purple);overflow:hidden}
+.switcher-grid{display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(2rem,6vw,5rem);align-items:center}
+.flavour-chips{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.f-chip{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;
+  text-transform:uppercase;padding:.7rem 1.1rem;border-radius:999px;
+  border:2px solid var(--purple);background:var(--offwhite);color:var(--purple);
+  cursor:pointer;box-shadow:4px 4px 0 var(--purple);
+  transition:transform .25s cubic-bezier(.22,1,.36,1),background .25s,color .25s}
+.f-chip:nth-child(odd){transform:rotate(-1.6deg)}
+.f-chip:nth-child(even){transform:rotate(1.3deg)}
+.f-chip:hover{transform:translateY(-3px) rotate(0)}
+.f-chip.is-active{background:var(--purple);color:var(--offwhite)}
+.f-chip:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.switcher-ticket{margin-top:2rem;max-width:26rem;transform:rotate(-1.4deg)}
+.switcher-photo{position:relative}
+.switcher-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;
+  border-radius:999px 999px 28px 28px;border:6px solid var(--offwhite);
+  box-shadow:14px 14px 0 var(--purple);transition:opacity .3s ease}
+.switcher-photo img.is-swapping{opacity:.25}
+.switcher-sticker{left:auto;right:-.6rem;top:2rem;transform:rotate(6deg)}
+@media (prefers-reduced-motion:reduce){
+  .f-chip,.switcher-photo img{transition:none}
+  .f-chip:hover{transform:none}}
+@media (max-width:860px){.switcher-grid{grid-template-columns:1fr}
+  .switcher-photo{max-width:460px}}
+
+/* Manifesto band gets lilac wash to differ from doors/reviews */
+.manifesto{position:relative}
+
+/* Brewora masonry gallery: CSS columns, varied heights,
+   sticker captions, hard shadows. */
+.gallery-band{background:var(--offwhite)}
+.masonry{columns:3;column-gap:1.2rem;margin-top:2.8rem}
+.m-item{break-inside:avoid;margin:0 0 1.2rem;position:relative;
+  border:2px solid var(--purple);border-radius:20px;overflow:hidden;
+  box-shadow:7px 7px 0 rgba(74,26,107,.35);background:var(--white)}
+.m-item:nth-child(odd){transform:rotate(-.8deg)}
+.m-item:nth-child(even){transform:rotate(.7deg)}
+.m-item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.m-item.m-tall img{aspect-ratio:3/4}
+.m-item.m-wide img{aspect-ratio:16/9}
+.m-item figcaption{position:absolute;left:.8rem;bottom:.8rem;
+  transform:rotate(-3deg);background:var(--lilac);color:var(--purple);
+  font-family:var(--font-mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;padding:.35rem .65rem;border-radius:999px;
+  border:2px solid var(--purple)}
+@media (max-width:860px){.masonry{columns:2}}
+@media (max-width:480px){.masonry{columns:2;column-gap:.7rem}
+  .m-item{margin-bottom:.7rem;box-shadow:4px 4px 0 rgba(74,26,107,.35)}}
+
+/* Footer giant wordmark (Ganache WordmarkFit.tsx port in home.js).
+   Logo artwork scales to fill width; stamp room kept free. */
+.footer-wordmark{width:100%;overflow:hidden;line-height:0}
+.footer-wordmark .footer-logo{height:auto;width:min(720px,100%)}
+
+/* ===== MOBILE PASS lane 1 (Kai, 21 Dec 2026) =====
+   Two-row header in code files (Space fix synced back): row 1
+   logo + Reservar + ES|EN, row 2 scrollable nav. Tap targets
+   44px+, safe-area sticky bar, footer clears sticky bar. */
+@media (max-width:860px){
+  html{scroll-padding-top:11rem;scroll-padding-bottom:7rem}
+  body{font-size:16px;overflow-x:clip}
+  input,textarea,select{font-size:16px}
+  .announce{font-size:.68rem;line-height:1.45;padding:.5rem .8rem;text-wrap:balance}
+  .site-header{flex-wrap:wrap;gap:.35rem .6rem;padding:.55rem 1rem .35rem}
+  .logo-slot{order:1;margin:0}
+  .logo-img{height:38px}
+  .nav-right{order:2;flex:0 0 auto;margin-left:auto;gap:.5rem}
+  .header-book{display:inline-flex;align-items:center;min-height:44px;
+    padding:.55rem .85rem;font-size:.7rem;letter-spacing:.1em;white-space:nowrap}
+  .nav-left{order:3;flex:1 1 100%;display:flex;gap:.2rem;overflow-x:auto;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:.15rem 0 .4rem}
+  .nav-left::-webkit-scrollbar{display:none}
+  .nav-left a{flex:0 0 auto;display:inline-flex;align-items:center;
+    min-height:44px;padding:.6rem .7rem;font-size:.95rem}
+  .hero-inner{padding-top:12rem}
+  .hero-tag{margin-left:3rem}
+  .sticky-book{left:.75rem;right:.75rem;min-height:56px;
+    bottom:calc(.75rem + env(safe-area-inset-bottom));
+    display:flex;align-items:center;justify-content:center}
+  .site-footer{padding-bottom:calc(8.5rem + env(safe-area-inset-bottom))}
+  .footer-grid{gap:1.2rem}
+  .footer-nav a,.footer-legal a{display:inline-flex;align-items:center;min-height:44px}
+  .lede,.proof-lede{font-size:1.02rem}
+  .loved-card p{font-size:1rem;line-height:1.5}
+  .proof-prices{font-size:.8rem;line-height:1.7}
+  .f-chip{min-height:44px;padding:.75rem 1.1rem}
+  .stack-card--1{top:10.6rem}.stack-card--2{top:11.4rem}.stack-card--3{top:12.2rem}
+  .visit-card{max-width:none}
+}
+@media (max-width:480px){
+  .logo-img{height:34px}
+  .header-book{padding:.5rem .65rem;font-size:.66rem;letter-spacing:.08em}
+  .nav-right{gap:.4rem}
+  .loved-grid{gap:1.4rem}
+  .trust .t-label{font-size:.68rem}
+}
+
+/* ===== MOBILE OVERLAP FIX lane 1 (Kai screenshot, 21 Dec 2026) =====
+   Fixed header stayed transparent until 0.85 viewport scroll
+   (Brewora SolidNav), so hero copy/CTAs slid under logo/toggle/
+   menu mid-scroll and read as collisions. Mobile header now
+   carries a solid purple blur bar from scroll 0; is-solid state
+   still flips off-white. Menu-open transparency in menu.css
+   (higher specificity, later file) still wins. Hero visual
+   badges/ticket contained inside viewport. */
+@media (max-width:860px){
+  .site-header:not(.is-solid){background:rgba(45,10,63,.94);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    box-shadow:0 10px 24px -14px rgba(45,10,63,.7)}
+  .cta-row .bw-ticket-btn{flex:1 1 100%}
+  .cta-row .bw-ticket-btn .label{flex:1;justify-content:center}
+  .hero-visual{margin-top:.5rem}
+  .hero-arch{box-shadow:8px 8px 0 rgba(45,10,63,.9)}
+  .hero-stamp{width:96px;height:96px;right:.5rem;top:-1.1rem}
+  .hero-ticket{position:relative;left:.4rem;bottom:auto;
+    width:min(320px,92%);margin-top:-3rem}
+  .switcher-sticker{right:.4rem}
+}
+
+/* ===== MOBILE EYEBROW PASS (Kai screenshot, 21 Dec 2026) =====
+   Base .72rem/.18em = .78em per DM Mono char. Longest eyebrow
+   site-wide EN "Events and one-of-a-kind experiences" 36 chars
+   = 323px, wraps in 328px box at 360px; pages.css even raised
+   it to .78rem (350px). Mobile .66rem/.14em = .74em/char:
+   36 x .74 x 10.56px = 281px, one line with room. ES longest
+   "Gelato artesanal · +20 sabores" 30 chars = 234px.
+   Blog group-head serif eyebrow (.95rem, ls 0, higher
+   specificity) keeps its editorial look untouched. */
+@media (max-width:640px){
+  .eyebrow{font-size:.66rem;letter-spacing:.14em}
+}

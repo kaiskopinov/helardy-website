@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>/* helardy early lang: set html lang from stored choice before CSS paints, no wrong-language flash */try{var l=localStorage.getItem('helardy-lang');if(l==='en'||l==='es')document.documentElement.lang=l;}catch(e){}</script>
+<title>Blog de brunch, tartas y gelato en Madrid | Helardy Maison Brunch</title>
+<meta name="description" content="Guías de brunch en Madrid, tartas, clases de repostería, gelato artesano y temporada desde el obrador de Helardy en Salamanca.">
+<meta property="og:title" content="Blog de brunch, tartas y gelato en Madrid | Helardy Maison Brunch">
+<meta property="og:description" content="Guías de brunch en Madrid, tartas, clases de repostería, gelato artesano y temporada desde el obrador de Helardy en Salamanca.">
+<meta property="og:image" content="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-6_copy_Large_3380eec9-37ee-4625-8641-6e9ec15f9f59.jpg?width=1400">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://cartahelardy.shop/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Headline face: Fraunces working default, Kai confirms A/B/C.
+     Body Inter. DM Mono meta from Ganache type system. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="blog.css">
+<link rel="stylesheet" href="menu.css">
+</head>
+<body class="page-blog">
+
+<div class="topbar">
+  <div class="announce">Helardy Maison Brunch · Conde de Peñalver 29 · Salamanca · Reserva tu mesa</div>
+  <!-- Header: Brewora SolidNav.tsx behaviour (solid past 0.85 viewport).
+       Logo: real SVG artwork, never retyped. -->
+  <header class="site-header">
+    <nav class="nav-left" aria-label="Principal">
+      <a href="carta.html">Carta</a>
+      <a href="tartas.html">Tartas</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="hosteleria.html">Hostelería</a>
+    </nav>
+    <a class="logo-slot" href="index.html" aria-label="Helardy Maison Brunch">
+      <img class="logo-img" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch">
+    </a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+      <a class="header-book" href="reservar.html">Reservar mesa</a>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- JOURNAL HEADER — editorial, no hero stripes.
+       Ghost word DIARIO: Brewora ghost big type. Mono dateline:
+       Ganache type system. -->
+  <section class="blog-head">
+    <p class="blog-ghost" aria-hidden="true">DIARIO</p>
+    <div class="wrap">
+      <p class="eyebrow">El blog de Helardy</p>
+      <h1>Historias del <em>obrador</em></h1>
+      <p class="lede">Brunch, tartas, clases y gelato. Lo que horneamos, lo que aprendemos y lo que nos gusta compartir desde Salamanca.</p>
+      <p class="blog-dateline"><span>56 artículos</span><span>6 secciones</span><span>Salamanca · Madrid</span><span><a href="carta.html">Ver la carta</a></span><span><a href="reservar.html">Reservar mesa</a></span></p>
+    </div>
+  </section>
+
+  <!-- BLOG INDEX — all articles bilingual local (21 Dec 2026). Cards link site/blog/<slug>.html. -->
+  <section class="band" id="articulos">
+    <div class="wrap">
+      <p class="eyebrow">Artículos</p>
+      <h2>Busca por <em>antojo</em></h2>
+      <div class="blog-tools">
+        <div class="field blog-search">
+          <label for="blog-q">Buscar en el blog</label>
+          <input type="search" id="blog-q" placeholder="brunch, roscón, clases…" autocomplete="off">
+        </div>
+        <div class="blog-chips" role="group" aria-label="Filtrar por tema">
+          <button type="button" class="blog-chip" data-filter="all" aria-pressed="true">Todo</button>
+          <button type="button" class="blog-chip" data-filter="brunch" aria-pressed="false">Brunch en Madrid</button><button type="button" class="blog-chip" data-filter="tartas" aria-pressed="false">Tartas y celebraciones</button><button type="button" class="blog-chip" data-filter="clases" aria-pressed="false">Clases de repostería</button><button type="button" class="blog-chip" data-filter="gelato" aria-pressed="false">Gelato artesano</button><button type="button" class="blog-chip" data-filter="b2b" aria-pressed="false">Hostelería y empresa</button><button type="button" class="blog-chip" data-filter="temporada" aria-pressed="false">Temporada</button>
+        </div>
+        <p class="blog-count" id="blog-count" aria-live="polite"></p>
+      </div>
+      
+      <section class="blog-group" data-group="brunch" aria-label="Brunch en Madrid">
+        <div class="blog-group-head">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-54_copy_Large_9ac96d34-d7c5-4f45-9625-1bfc5618c106.jpg?width=400" alt="Brunch en Madrid en Helardy" loading="lazy" decoding="async">
+          <div><p class="eyebrow">Brunch en Madrid</p><p class="blog-group-desc">Guías de brunch, desayuno y panadería francesa en Madrid.</p></div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card blog-card--featured" data-title="¿el mejor brunch de madrid? empieza en salamanca, en helardy best brunch in madrid? start in salamanca, at helardy best brunch madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">01</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">¿El mejor brunch de Madrid? Empieza en Salamanca, en Helardy</span><span data-article-lang="en" lang="en">Best Brunch in Madrid? Start in Salamanca, at Helardy</span></h3>
+            <a class="blog-card-link" href="blog/best-brunch-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+            <img src="https://helardymaisonbrunch.com/cdn/shop/articles/huevos-benedict-trufados-jamon-iberico-helardy-madrid-1.jpg?v=1792508777&amp;width=800" alt="Huevos Benedict trufados con jamón ibérico en Helardy Maison Brunch, Barrio de Salamanca, Madrid" loading="lazy" decoding="async">
+          </article>
+          <article class="blog-card" data-title="qué buscar en una buena pastelería en madrid: 5 señales de que es de verdad artesanal what to look for in a good pastry shop in madrid: 5 signs that it is truly artisan que buscar buena pasteleria madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">02</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Qué buscar en una buena pastelería en Madrid: 5 señales de que es de verdad artesanal</span><span data-article-lang="en" lang="en">What to look for in a good pastry shop in Madrid: 5 signs that it is truly artisan</span></h3>
+            <a class="blog-card-link" href="blog/que-buscar-buena-pasteleria-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="cómo llegar al brunch en salamanca: guía del visitante para helardy getting to brunch in salamanca: a visitor&#x27;s guide to helardy visitors guide brunch salamanca madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">03</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cómo llegar al brunch en Salamanca: guía del visitante para Helardy</span><span data-article-lang="en" lang="en">Getting to Brunch in Salamanca: A Visitor&#x27;s Guide to Helardy</span></h3>
+            <a class="blog-card-link" href="blog/visitors-guide-brunch-salamanca-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="desayunar y hacer brunch en el barrio de salamanca: la guía de un vecino breakfast and brunch in the salamanca district: a local&#x27;s guide brunch barrio salamanca madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">04</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Desayunar y hacer brunch en el barrio de Salamanca: la guía de un vecino</span><span data-article-lang="en" lang="en">Breakfast and Brunch in the Salamanca District: A Local&#x27;s Guide</span></h3>
+            <a class="blog-card-link" href="blog/brunch-barrio-salamanca-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="¿brunch en grupo en madrid? así se reserva bien planning group brunch in madrid? here&#x27;s how to book it right group brunch madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">05</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">¿Brunch en grupo en Madrid? Así se reserva bien</span><span data-article-lang="en" lang="en">Planning Group Brunch in Madrid? Here&#x27;s How to Book It Right</span></h3>
+            <a class="blog-card-link" href="blog/group-brunch-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="pastelerías francesas en madrid: qué hace que una maison sea auténtica french bakeries in madrid: what makes a maison authentic pastelerias francesas madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">06</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Pastelerías francesas en Madrid: qué hace que una maison sea auténtica</span><span data-article-lang="en" lang="en">French Bakeries in Madrid: What Makes a Maison Authentic</span></h3>
+            <a class="blog-card-link" href="blog/pastelerias-francesas-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="qué hay realmente en una carta de pastelería europea en madrid what&#x27;s actually on a european patisserie menu in madrid european patisserie menu madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">07</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Qué hay realmente en una carta de pastelería europea en Madrid</span><span data-article-lang="en" lang="en">What&#x27;s Actually on a European Patisserie Menu in Madrid</span></h3>
+            <a class="blog-card-link" href="blog/european-patisserie-menu-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="brunch en grupo en madrid: cómo organizar la mesa perfecta en helardy group brunch in madrid: how to organise the perfect table at helardy brunch en grupo madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">08</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Brunch en grupo en Madrid: cómo organizar la mesa perfecta en Helardy</span><span data-article-lang="en" lang="en">Group Brunch in Madrid: How to Organise the Perfect Table at Helardy</span></h3>
+            <a class="blog-card-link" href="blog/brunch-en-grupo-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="¿buscas una pastelería francesa en madrid? empieza en esta maison en salamanca finding a french bakery in madrid? start at this maison in salamanca french bakery madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">09</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">¿Buscas una pastelería francesa en Madrid? Empieza en esta maison en Salamanca</span><span data-article-lang="en" lang="en">Finding a French Bakery in Madrid? Start at This Maison in Salamanca</span></h3>
+            <a class="blog-card-link" href="blog/french-bakery-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="la mejor pastelería de madrid está en salamanca the best pastry shop in madrid is in salamanca mejor pasteleria madrid salamanca brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">10</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">La mejor pastelería de Madrid está en Salamanca</span><span data-article-lang="en" lang="en">The best pastry shop in Madrid is in Salamanca</span></h3>
+            <a class="blog-card-link" href="blog/mejor-pasteleria-madrid-salamanca.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="el brunch classic de helardy: el ritual de domingo que no falla helardy&#x27;s classic brunch: the sunday ritual that never fails brunch classic salamanca madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">11</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">El brunch Classic de Helardy: el ritual de domingo que no falla</span><span data-article-lang="en" lang="en">Helardy&#x27;s Classic Brunch: The Sunday Ritual That Never Fails</span></h3>
+            <a class="blog-card-link" href="blog/brunch-classic-salamanca-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="comida de mediodía en salamanca, sin prisas lunch in salamanca, without the rush comida mediodia salamanca brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">12</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Comida de mediodía en Salamanca, sin prisas</span><span data-article-lang="en" lang="en">Lunch in Salamanca, Without the Rush</span></h3>
+            <a class="blog-card-link" href="blog/comida-mediodia-salamanca.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="brunch para grupos en madrid: cómo organizarlo group brunch in madrid: how to organise it brunch para grupos madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">13</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Brunch para grupos en Madrid: cómo organizarlo</span><span data-article-lang="en" lang="en">Group Brunch in Madrid: How to Organise It</span></h3>
+            <a class="blog-card-link" href="blog/brunch-para-grupos-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="dónde comer entre semana en madrid sin rutina where to eat during the week in madrid without routine donde comer entre semana madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">14</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Dónde comer entre semana en Madrid sin rutina</span><span data-article-lang="en" lang="en">Where to eat during the week in Madrid without routine</span></h3>
+            <a class="blog-card-link" href="blog/donde-comer-entre-semana-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="desayuno con bollería artesanal, sin prisas breakfast with artisan pastries, without rushing desayuno con bolleria artesanal brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">15</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Desayuno con bollería artesanal, sin prisas</span><span data-article-lang="en" lang="en">Breakfast with artisan pastries, without rushing</span></h3>
+            <a class="blog-card-link" href="blog/desayuno-con-bolleria-artesanal.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="brunch artesanal en barrio salamanca, sin prisa artisan brunch in the salamanca district, without the rush brunch artesanal barrio salamanca brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">16</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Brunch Artesanal en Barrio Salamanca, Sin Prisa</span><span data-article-lang="en" lang="en">Artisan Brunch in the Salamanca District, Without the Rush</span></h3>
+            <a class="blog-card-link" href="blog/brunch-artesanal-barrio-salamanca.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="el mejor desayuno de madrid: una mesa de brunch de inspiración francesa best breakfast in madrid: a french-inspired brunch table best breakfast madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">17</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">El mejor desayuno de Madrid: una mesa de brunch de inspiración francesa</span><span data-article-lang="en" lang="en">Best Breakfast in Madrid: A French-Inspired Brunch Table</span></h3>
+            <a class="blog-card-link" href="blog/best-breakfast-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="la mejor panadería de madrid no es lo que piensas: es una pâtisserie the best bakery in madrid isn&#x27;t what you think — it&#x27;s a pâtisserie best bakery madrid brunch en madrid brunch in madrid" data-group="brunch">
+            <span class="blog-num" aria-hidden="true">18</span>
+            <div>
+            <p class="blog-card-meta">Brunch en Madrid</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">La mejor panadería de Madrid no es lo que piensas: es una pâtisserie</span><span data-article-lang="en" lang="en">The Best Bakery in Madrid Isn&#x27;t What You Think — It&#x27;s a Pâtisserie</span></h3>
+            <a class="blog-card-link" href="blog/best-bakery-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="blog-group" data-group="tartas" aria-label="Tartas y celebraciones">
+        <div class="blog-group-head">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDYIGFEBRERO26-30Large.jpg?width=400" alt="Tartas y celebraciones en Helardy" loading="lazy" decoding="async">
+          <div><p class="eyebrow">Tartas y celebraciones</p><p class="blog-group-desc">Tartas de boda, cumpleaños, comunión, baby shower y tartas a domicilio.</p></div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card" data-title="precios de tartas de boda en madrid: qué esperar y cómo elegir la tuya wedding cake prices in madrid: what to expect and how to choose yours precio tartas de boda madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">19</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Precios de tartas de boda en Madrid: qué esperar y cómo elegir la tuya</span><span data-article-lang="en" lang="en">Wedding Cake Prices in Madrid: What to Expect and How to Choose Yours</span></h3>
+            <a class="blog-card-link" href="blog/precio-tartas-de-boda-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="tartas de boda personalizadas en madrid: hechas en casa, diseñadas a tu medida custom wedding cakes in madrid: made in-house, designed around you custom wedding cakes madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">20</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Tartas de boda personalizadas en Madrid: hechas en casa, diseñadas a tu medida</span><span data-article-lang="en" lang="en">Custom Wedding Cakes in Madrid: Made In-House, Designed Around You</span></h3>
+            <a class="blog-card-link" href="blog/custom-wedding-cakes-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="tartas de boda espectaculares en madrid: el lado visual de tu celebración spectacular wedding cakes in madrid: the visual side of your celebration tartas de boda espectaculares madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">21</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Tartas de boda espectaculares en Madrid: el lado visual de tu celebración</span><span data-article-lang="en" lang="en">Spectacular Wedding Cakes in Madrid: The Visual Side of Your Celebration</span></h3>
+            <a class="blog-card-link" href="blog/tartas-de-boda-espectaculares-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="tartas para boda civil en madrid: sencillas, elegantes y hechas a medida civil wedding cakes in madrid: simple, elegant and made to measure tartas boda civil madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">22</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Tartas para boda civil en Madrid: sencillas, elegantes y hechas a medida</span><span data-article-lang="en" lang="en">Civil Wedding Cakes in Madrid: Simple, Elegant and Made to Measure</span></h3>
+            <a class="blog-card-link" href="blog/tartas-boda-civil-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="tarta de boda en madrid: una guía para parejas que planifican una boda de destino wedding cake in madrid: a guide for couples planning a destination wedding wedding cake madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">23</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Tarta de boda en Madrid: una guía para parejas que planifican una boda de destino</span><span data-article-lang="en" lang="en">Wedding Cake in Madrid: A Guide for Couples Planning a Destination Wedding</span></h3>
+            <a class="blog-card-link" href="blog/wedding-cake-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="pastelería a domicilio en madrid para acertar home-delivery pastries in madrid, done right pasteleria a domicilio madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">24</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Pastelería a domicilio en Madrid para acertar</span><span data-article-lang="en" lang="en">Home-Delivery Pastries in Madrid, Done Right</span></h3>
+            <a class="blog-card-link" href="blog/pasteleria-a-domicilio-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="espacio para eventos privados en madrid space for private events in madrid espacio para eventos privados madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">25</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Espacio para eventos privados en Madrid</span><span data-article-lang="en" lang="en">Space for private events in Madrid</span></h3>
+            <a class="blog-card-link" href="blog/espacio-para-eventos-privados-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="ideas para celebrar un baby shower en madrid ideas for celebrating a baby shower in madrid celebrar baby shower madrid tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">26</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Ideas para celebrar un baby shower en Madrid</span><span data-article-lang="en" lang="en">Ideas for Celebrating a Baby Shower in Madrid</span></h3>
+            <a class="blog-card-link" href="blog/celebrar-baby-shower-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="cómo elegir una tarta de comunión personalizada how to choose a personalised communion cake tarta de comunion personalizada tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">27</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cómo elegir una tarta de comunión personalizada</span><span data-article-lang="en" lang="en">How to choose a personalised communion cake</span></h3>
+            <a class="blog-card-link" href="blog/tarta-de-comunion-personalizada.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="tartas de boda personalizadas con sentido personalized wedding cakes with meaning tartas de boda personalizadas tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">28</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Tartas de boda personalizadas con sentido</span><span data-article-lang="en" lang="en">Personalized Wedding Cakes With Meaning</span></h3>
+            <a class="blog-card-link" href="blog/tartas-de-boda-personalizadas.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="tarta de cumpleaños personalizada que se recuerda a personalized birthday cake to remember tarta de cumpleanos personalizada tartas y celebraciones cakes and celebrations" data-group="tartas">
+            <span class="blog-num" aria-hidden="true">29</span>
+            <div>
+            <p class="blog-card-meta">Tartas y celebraciones</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Tarta de cumpleaños personalizada que se recuerda</span><span data-article-lang="en" lang="en">A Personalized Birthday Cake to Remember</span></h3>
+            <a class="blog-card-link" href="blog/tarta-de-cumpleanos-personalizada.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="blog-group" data-group="clases" aria-label="Clases de repostería">
+        <div class="blog-group-head">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-2_Large_03bf7a17-2ee8-47ce-85dc-5ada5a77ea4e.jpg?width=400" alt="Clases de repostería en Helardy" loading="lazy" decoding="async">
+          <div><p class="eyebrow">Clases de repostería</p><p class="blog-group-desc">Clases de cocina en español e inglés, privadas y en pareja.</p></div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card" data-title="clases de repostería para principiantes en madrid: ideal en familia baking classes for beginners in madrid: ideal for families clases cocina principiantes madrid clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">30</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Clases de repostería para principiantes en Madrid: ideal en familia</span><span data-article-lang="en" lang="en">Baking Classes for Beginners in Madrid: Ideal for Families</span></h3>
+            <a class="blog-card-link" href="blog/clases-cocina-principiantes-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="clases privadas de cocina en madrid para grupos y eventos corporativos private cooking classes in madrid for groups and corporate events private cooking classes madrid clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">31</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Clases privadas de cocina en Madrid para grupos y eventos corporativos</span><span data-article-lang="en" lang="en">Private Cooking Classes in Madrid for Groups and Corporate Events</span></h3>
+            <a class="blog-card-link" href="blog/private-cooking-classes-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="clases de cocina en madrid en inglés: sin necesidad de hablar español cooking classes in madrid in english: no spanish required cooking classes madrid english clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">32</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Clases de cocina en Madrid en inglés: sin necesidad de hablar español</span><span data-article-lang="en" lang="en">Cooking Classes in Madrid in English: No Spanish Required</span></h3>
+            <a class="blog-card-link" href="blog/cooking-classes-madrid-english.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="curso de cocina en pareja en madrid: un plan de cita diferente couples&#x27; cooking class in madrid: a different kind of date curso cocina en pareja madrid clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">33</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Curso de cocina en pareja en Madrid: un plan de cita diferente</span><span data-article-lang="en" lang="en">Couples&#x27; Cooking Class in Madrid: A Different Kind of Date</span></h3>
+            <a class="blog-card-link" href="blog/curso-cocina-en-pareja-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="¿buscas una clase de cocina en madrid? esto es lo que helardy enseña de verdad looking for a cooking class in madrid? here&#x27;s what helardy actually teaches spanish cooking class madrid clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">34</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">¿Buscas una clase de cocina en Madrid? Esto es lo que Helardy enseña de verdad</span><span data-article-lang="en" lang="en">Looking for a Cooking Class in Madrid? Here&#x27;s What Helardy Actually Teaches</span></h3>
+            <a class="blog-card-link" href="blog/spanish-cooking-class-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="cursos de repostería en madrid: aprende en el mismo obrador de helardy pastry courses in madrid: learn in helardy&#x27;s own bakery workshop cursos reposteria madrid clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">35</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cursos de repostería en Madrid: aprende en el mismo obrador de Helardy</span><span data-article-lang="en" lang="en">Pastry Courses in Madrid: Learn in Helardy&#x27;s Own Bakery Workshop</span></h3>
+            <a class="blog-card-link" href="blog/cursos-reposteria-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="clase de cocina en madrid: un taller práctico de pastelería y gelato en helardy cooking class in madrid: a hands-on pastry and gelato workshop at helardy cooking class madrid clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">36</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Clase de cocina en Madrid: un taller práctico de pastelería y gelato en Helardy</span><span data-article-lang="en" lang="en">Cooking Class in Madrid: A Hands-On Pastry and Gelato Workshop at Helardy</span></h3>
+            <a class="blog-card-link" href="blog/cooking-class-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="clases de repostería artesanal para aprender bien artisan baking classes to learn properly clases reposteria artesanal clases de repostería pastry classes" data-group="clases">
+            <span class="blog-num" aria-hidden="true">37</span>
+            <div>
+            <p class="blog-card-meta">Clases de repostería</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Clases de repostería artesanal para aprender bien</span><span data-article-lang="en" lang="en">Artisan Baking Classes to Learn Properly</span></h3>
+            <a class="blog-card-link" href="blog/clases-reposteria-artesanal.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="blog-group" data-group="gelato" aria-label="Gelato artesano">
+        <div class="blog-group-head">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/FOTOS_HELARDY_IG_MARZO_26-19_1_Large_f7ebdf36-d8e4-405a-8fcb-18a1104a06c5.jpg?width=400" alt="Gelato artesano en Helardy" loading="lazy" decoding="async">
+          <div><p class="eyebrow">Gelato artesano</p><p class="blog-group-desc">Guías de helado artesano en Madrid.</p></div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card" data-title="cómo elegir la mejor heladería en madrid (y por qué el &quot;artesanal&quot; importa) how to choose the best ice cream shop in madrid (and why &quot;artisan&quot; matters) mejores heladerias madrid gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">38</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cómo elegir la mejor heladería en Madrid (y por qué el &quot;artesanal&quot; importa)</span><span data-article-lang="en" lang="en">How to choose the best ice cream shop in Madrid (and why &quot;artisan&quot; matters)</span></h3>
+            <a class="blog-card-link" href="blog/mejores-heladerias-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="cómo reconocer el gelato artesano de verdad en madrid how to spot real artisan gelato in madrid best gelato madrid gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">39</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cómo reconocer el gelato artesano de verdad en Madrid</span><span data-article-lang="en" lang="en">How to Spot Real Artisan Gelato in Madrid</span></h3>
+            <a class="blog-card-link" href="blog/best-gelato-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="gelato artesanal en madrid: el italiano de helardy artisan gelato in madrid: helardy&#x27;s italian gelato gelato artesanal madrid helardy gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">40</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Gelato artesanal en Madrid: el italiano de Helardy</span><span data-article-lang="en" lang="en">Artisan gelato in Madrid: Helardy&#x27;s Italian gelato</span></h3>
+            <a class="blog-card-link" href="blog/gelato-artesanal-madrid-helardy.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="gelato italiano versus helado industrial italian gelato versus industrial ice cream gelato italiano versus helado industrial gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">41</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Gelato italiano versus helado industrial</span><span data-article-lang="en" lang="en">Italian gelato versus industrial ice cream</span></h3>
+            <a class="blog-card-link" href="blog/gelato-italiano-versus-helado-industrial.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="gelato artesanal en madrid: dentro de la barra de gelato de estilo italiano de helardy artisan gelato in madrid: inside helardy&#x27;s italian-style gelato counter gelato madrid gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">42</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Gelato artesanal en Madrid: dentro de la barra de gelato de estilo italiano de Helardy</span><span data-article-lang="en" lang="en">Artisan Gelato in Madrid: Inside Helardy&#x27;s Italian-Style Gelato Counter</span></h3>
+            <a class="blog-card-link" href="blog/gelato-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="helado artesanal leche natural: sabor y textura artisan ice cream with natural milk: flavour and texture helado artesanal leche natural gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">43</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Helado artesanal leche natural: sabor y textura</span><span data-article-lang="en" lang="en">Artisan ice cream with natural milk: flavour and texture</span></h3>
+            <a class="blog-card-link" href="blog/helado-artesanal-leche-natural.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="merienda con gelato artesanal en madrid afternoon snack with artisan gelato in madrid merienda con gelato artesanal madrid gelato artesano artisan gelato" data-group="gelato">
+            <span class="blog-num" aria-hidden="true">44</span>
+            <div>
+            <p class="blog-card-meta">Gelato artesano</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Merienda con gelato artesanal en Madrid</span><span data-article-lang="en" lang="en">Afternoon snack with artisan gelato in Madrid</span></h3>
+            <a class="blog-card-link" href="blog/merienda-con-gelato-artesanal-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="blog-group" data-group="b2b" aria-label="Hostelería y empresa">
+        <div class="blog-group-head">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-11.jpg?width=400" alt="Hostelería y empresa en Helardy" loading="lazy" decoding="async">
+          <div><p class="eyebrow">Hostelería y empresa</p><p class="blog-group-desc">Pastelería para profesionales, coffee breaks y dulces de empresa.</p></div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card" data-title="coffee break: qué es, qué servir y cómo organizarlo coffee break: what it is, what to serve and how to organize it guia para organizar coffee break hostelería y empresa trade and corporate" data-group="b2b">
+            <span class="blog-num" aria-hidden="true">45</span>
+            <div>
+            <p class="blog-card-meta">Hostelería y empresa</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Coffee break: qué es, qué servir y cómo organizarlo</span><span data-article-lang="en" lang="en">Coffee break: what it is, what to serve and how to organize it</span></h3>
+            <a class="blog-card-link" href="blog/guia-para-organizar-coffee-break.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="cómo pedir postres refrigerados sin perder calidad how to order refrigerated desserts without losing quality como pedir postres refrigerados hostelería y empresa trade and corporate" data-group="b2b">
+            <span class="blog-num" aria-hidden="true">46</span>
+            <div>
+            <p class="blog-card-meta">Hostelería y empresa</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cómo pedir postres refrigerados sin perder calidad</span><span data-article-lang="en" lang="en">How to Order Refrigerated Desserts Without Losing Quality</span></h3>
+            <a class="blog-card-link" href="blog/como-pedir-postres-refrigerados.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="guía de pastelería para hoteles con personalidad guide to patisserie for hotels with personality guia pasteleria para hoteles hostelería y empresa trade and corporate" data-group="b2b">
+            <span class="blog-num" aria-hidden="true">47</span>
+            <div>
+            <p class="blog-card-meta">Hostelería y empresa</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Guía de pastelería para hoteles con personalidad</span><span data-article-lang="en" lang="en">Guide to patisserie for hotels with personality</span></h3>
+            <a class="blog-card-link" href="blog/guia-pasteleria-para-hoteles.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="mejores desayunos para reuniones en madrid best breakfasts for meetings in madrid mejores desayunos para reuniones madrid hostelería y empresa trade and corporate" data-group="b2b">
+            <span class="blog-num" aria-hidden="true">48</span>
+            <div>
+            <p class="blog-card-meta">Hostelería y empresa</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Mejores desayunos para reuniones en Madrid</span><span data-article-lang="en" lang="en">Best breakfasts for meetings in Madrid</span></h3>
+            <a class="blog-card-link" href="blog/mejores-desayunos-para-reuniones-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="proveedor de bollería artesanal para hostelería artisan pastry supplier for hospitality proveedor bolleria artesanal hosteleria hostelería y empresa trade and corporate" data-group="b2b">
+            <span class="blog-num" aria-hidden="true">49</span>
+            <div>
+            <p class="blog-card-meta">Hostelería y empresa</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Proveedor de bollería artesanal para hostelería</span><span data-article-lang="en" lang="en">Artisan Pastry Supplier for Hospitality</span></h3>
+            <a class="blog-card-link" href="blog/proveedor-bolleria-artesanal-hosteleria.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="dulces para eventos corporativos con buen gusto sweets for corporate events with good taste dulces para eventos corporativos hostelería y empresa trade and corporate" data-group="b2b">
+            <span class="blog-num" aria-hidden="true">50</span>
+            <div>
+            <p class="blog-card-meta">Hostelería y empresa</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Dulces para eventos corporativos con buen gusto</span><span data-article-lang="en" lang="en">Sweets for corporate events with good taste</span></h3>
+            <a class="blog-card-link" href="blog/dulces-para-eventos-corporativos.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="blog-group" data-group="temporada" aria-label="Temporada">
+        <div class="blog-group-head">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-61_Large_64aa098e-4f8a-4410-95f9-cbb40926310d.jpg?width=400" alt="Temporada en Helardy" loading="lazy" decoding="async">
+          <div><p class="eyebrow">Temporada</p><p class="blog-group-desc">Postres de temporada, Navidad y guías de roscón de Reyes.</p></div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card" data-title="navidad en madrid: una guía dulce del barrio de salamanca christmas in madrid: a sweet guide to the salamanca district christmas in madrid sweet guide temporada seasonal" data-group="temporada">
+            <span class="blog-num" aria-hidden="true">51</span>
+            <div>
+            <p class="blog-card-meta">Temporada</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Navidad en Madrid: una guía dulce del barrio de Salamanca</span><span data-article-lang="en" lang="en">Christmas in Madrid: A Sweet Guide to the Salamanca District</span></h3>
+            <a class="blog-card-link" href="blog/christmas-in-madrid-sweet-guide.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="qué hacer en madrid en navidad: planes dulces en el barrio de salamanca what to do in madrid at christmas: sweet plans in the salamanca district que hacer en madrid en navidad temporada seasonal" data-group="temporada">
+            <span class="blog-num" aria-hidden="true">52</span>
+            <div>
+            <p class="blog-card-meta">Temporada</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Qué hacer en Madrid en Navidad: planes dulces en el barrio de Salamanca</span><span data-article-lang="en" lang="en">What to do in Madrid at Christmas: sweet plans in the Salamanca district</span></h3>
+            <a class="blog-card-link" href="blog/que-hacer-en-madrid-en-navidad.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="roscón de reyes: el pastel de reyes de madrid, explicado roscón de reyes: madrid&#x27;s three kings cake, explained roscon de reyes madrid guide temporada seasonal" data-group="temporada">
+            <span class="blog-num" aria-hidden="true">53</span>
+            <div>
+            <p class="blog-card-meta">Temporada</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Roscón de Reyes: el pastel de Reyes de Madrid, explicado</span><span data-article-lang="en" lang="en">Roscón de Reyes: Madrid&#x27;s Three Kings Cake, Explained</span></h3>
+            <a class="blog-card-link" href="blog/roscon-de-reyes-madrid-guide.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="dónde comprar el mejor roscón de reyes en madrid (2027) where to buy the best roscón de reyes in madrid (2027) mejor roscon de reyes madrid temporada seasonal" data-group="temporada">
+            <span class="blog-num" aria-hidden="true">54</span>
+            <div>
+            <p class="blog-card-meta">Temporada</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Dónde comprar el mejor roscón de Reyes en Madrid (2027)</span><span data-article-lang="en" lang="en">Where to buy the best Roscón de Reyes in Madrid (2027)</span></h3>
+            <a class="blog-card-link" href="blog/mejor-roscon-de-reyes-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="postres de temporada en helardy: por qué nuestra carta de dulces cambia con las estaciones seasonal desserts at helardy: why our sweet menu changes with the seasons postres de temporada madrid temporada seasonal" data-group="temporada">
+            <span class="blog-num" aria-hidden="true">55</span>
+            <div>
+            <p class="blog-card-meta">Temporada</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Postres de temporada en Helardy: por qué nuestra carta de dulces cambia con las estaciones</span><span data-article-lang="en" lang="en">Seasonal Desserts at Helardy: Why Our Sweet Menu Changes With the Seasons</span></h3>
+            <a class="blog-card-link" href="blog/postres-de-temporada-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card" data-title="cómo cambia la carta de postres de helardy con las estaciones de madrid how helardy&#x27;s dessert menu changes with madrid&#x27;s seasons seasonal desserts madrid temporada seasonal" data-group="temporada">
+            <span class="blog-num" aria-hidden="true">56</span>
+            <div>
+            <p class="blog-card-meta">Temporada</p>
+            <h3 data-no-i18n><span data-article-lang="es" lang="es">Cómo cambia la carta de postres de Helardy con las estaciones de Madrid</span><span data-article-lang="en" lang="en">How Helardy&#x27;s Dessert Menu Changes With Madrid&#x27;s Seasons</span></h3>
+            <a class="blog-card-link" href="blog/seasonal-desserts-madrid.html">Leer artículo <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <p class="blog-empty" id="blog-empty" hidden>Nada con ese antojo por aquí. Prueba con «brunch» o mira <a href="carta.html">la carta</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER — real logo artwork large + Ganache Stamp.tsx badge -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="gn-stamp footer-stamp" href="visitanos.html" aria-label="Helardy, maison brunch, Salamanca">
+      <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="gn-st-foot" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+        <text><textPath href="#gn-st-foot" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+      </svg>
+      <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+        <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+      </svg>
+    </a>
+    <img class="footer-logo" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch" loading="lazy" decoding="async">
+    <div class="footer-grid">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="carta.html">Carta</a>
+        <a href="tartas.html">Tartas</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="hosteleria.html">Hostelería</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="reservar.html">Reservar</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Tu opinión</a>
+        <a href="legal.html">Legal</a>
+      </nav>
+      <p>Calle del Conde de Peñalver 29 · 28006 Madrid<br>
+      <a href="tel:+34650629771">+34 650 62 97 71</a> ·
+      <a href="https://instagram.com/helardy_maisonbrunch">@helardy_maisonbrunch</a></p>
+    </div>
+    <p class="footer-meta">Helardy Maison Brunch · Obrador propio · Brunch 7 días</p>
+  </div>
+</footer>
+
+<a class="sticky-book" href="reservar.html">Reservar mesa</a>
+
+<script src="components.js"></script>
+<script src="blog.js"></script>
+<script src="i18n-blog.js" defer></script>
+<script src="i18n.js" defer></script>
+<script src="menu.js" defer></script>
+</body>
+</html>

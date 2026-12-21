@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tu opinión | Helardy Maison Brunch</title>
+<meta name="description" content="Cuéntanos qué tal tu visita a Helardy Maison Brunch en Salamanca, Madrid. Comida, servicio y ambiente. Te leemos por WhatsApp.">
+<meta property="og:title" content="Tu opinión | Helardy Maison Brunch">
+<meta property="og:description" content="Cuéntanos qué tal tu visita a Helardy Maison Brunch en Salamanca, Madrid. Comida, servicio y ambiente. Te leemos por WhatsApp.">
+<meta property="og:image" content="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=800">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://cartahelardy.shop/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Headline face: Fraunces working default, Kai confirms A/B/C.
+     Body Inter. DM Mono meta from Ganache type system. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="reservar.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="stylesheet" href="menu.css">
+</head>
+<body class="page-feedback">
+
+<div class="topbar">
+  <div class="announce">Helardy Maison Brunch · Conde de Peñalver 29 · Salamanca · Reserva tu mesa</div>
+  <!-- Header: Brewora SolidNav.tsx behaviour (solid past 0.85 viewport).
+       Logo: real SVG artwork, never retyped. -->
+  <header class="site-header">
+    <nav class="nav-left" aria-label="Principal">
+      <a href="carta.html">Carta</a>
+      <a href="tartas.html">Tartas</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="hosteleria.html">Hostelería</a>
+    </nav>
+    <a class="logo-slot" href="index.html" aria-label="Helardy Maison Brunch">
+      <img class="logo-img" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch">
+    </a>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+      <a class="header-book" href="reservar.html">Reservar mesa</a>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- PAGE HERO — Ganache Stripes.tsx awning + Scallop.tsx edge +
+       Stamp.tsx badge, reused from components.css. -->
+  <section class="page-hero fb-hero">
+    <div class="page-hero-stripes gn-stripes" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <div>
+        <p class="eyebrow eyebrow--light">Tu opinión</p>
+        <h1>Cuéntanos qué <em>tal</em></h1>
+        <p class="lede">Lo bueno nos alegra el día. Lo malo nos ayuda a hacerlo mejor. Dos minutos y nos llega directo.</p>
+        <p class="fb-stars-hero" aria-label="4,8 de 5 en Google, 808 reseñas">★★★★★ <span>4,8 · 808 reseñas en Google</span></p>
+        <div class="cta-row">
+          <a class="bw-ticket-btn" href="#opinion"><span class="label">Dejar mi opinión</span><span class="stub" aria-hidden="true">→</span></a>
+          <a class="bw-ticket-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="page-hero-visual">
+        <!-- ported from Ganache Stamp.tsx -->
+        <a class="gn-stamp page-hero-stamp" href="reservar.html" aria-label="Helardy, maison brunch, Salamanca">
+          <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="gn-st-fb" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+            <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+            <text><textPath href="#gn-st-fb" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+          </svg>
+          <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+            <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+          </svg>
+        </a>
+        <div class="page-hero-arch">
+          <img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=800" alt="Croissant de aguacate y huevo poché en Helardy" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </div>
+    <div class="gn-scallop page-hero-scallop" aria-hidden="true"></div>
+  </section>
+
+  <!-- FEEDBACK — form prototype, no backend. Submit hands off to
+       WhatsApp with the summary prefilled, same route as reservar.
+       Receipt: Brewora receipt card. Chips: tartas.css .gn-cb .chip
+       values (Ganache CakeBuilder.tsx chip pattern). -->
+  <section class="band fb-band" id="opinion">
+    <div class="wrap">
+    <div class="fb-ticket">
+    <div class="booking-grid">
+      <form class="booking-form" id="feedback-form" novalidate>
+        <p class="eyebrow">Tu visita</p>
+        <h2>¿Qué tal <em>todo</em>?</h2>
+
+        <div class="field">
+          <span class="field-label" id="stars-label">Valoración general</span>
+          <div class="fb-stars" role="radiogroup" aria-labelledby="stars-label">
+            <button type="button" class="fb-star" data-stars="1" role="radio" aria-checked="false" aria-label="1 estrella">★</button>
+            <button type="button" class="fb-star" data-stars="2" role="radio" aria-checked="false" aria-label="2 estrellas">★</button>
+            <button type="button" class="fb-star" data-stars="3" role="radio" aria-checked="false" aria-label="3 estrellas">★</button>
+            <button type="button" class="fb-star" data-stars="4" role="radio" aria-checked="false" aria-label="4 estrellas">★</button>
+            <button type="button" class="fb-star" data-stars="5" role="radio" aria-checked="false" aria-label="5 estrellas">★</button>
+          </div>
+          <p class="field-error" id="e-stars" hidden>Marca una valoración o escribe tu mensaje abajo.</p>
+        </div>
+
+        <div class="field">
+          <span class="field-label">La comida</span>
+          <div class="fb-chips" data-aspect="comida" role="group" aria-label="Qué tal la comida">
+            <button type="button" class="fb-chip" data-value="De 10" aria-pressed="false">De 10</button>
+            <button type="button" class="fb-chip" data-value="Muy buena" aria-pressed="false">Muy buena</button>
+            <button type="button" class="fb-chip" data-value="Normal" aria-pressed="false">Normal</button>
+            <button type="button" class="fb-chip" data-value="A mejorar" aria-pressed="false">A mejorar</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">El servicio</span>
+          <div class="fb-chips" data-aspect="servicio" role="group" aria-label="Qué tal el servicio">
+            <button type="button" class="fb-chip" data-value="De 10" aria-pressed="false">De 10</button>
+            <button type="button" class="fb-chip" data-value="Muy bueno" aria-pressed="false">Muy bueno</button>
+            <button type="button" class="fb-chip" data-value="Normal" aria-pressed="false">Normal</button>
+            <button type="button" class="fb-chip" data-value="A mejorar" aria-pressed="false">A mejorar</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">El ambiente</span>
+          <div class="fb-chips" data-aspect="ambiente" role="group" aria-label="Qué tal el ambiente">
+            <button type="button" class="fb-chip" data-value="De 10" aria-pressed="false">De 10</button>
+            <button type="button" class="fb-chip" data-value="Muy bueno" aria-pressed="false">Muy bueno</button>
+            <button type="button" class="fb-chip" data-value="Normal" aria-pressed="false">Normal</button>
+            <button type="button" class="fb-chip" data-value="A mejorar" aria-pressed="false">A mejorar</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-mensaje">Tu mensaje</label>
+          <textarea id="f-mensaje" name="mensaje" rows="4" placeholder="Qué te gustó, qué cambiarías, qué echaste de menos…"></textarea>
+          <p class="field-error" id="e-mensaje" hidden>Escribe algo o marca una valoración arriba.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-nombre">Nombre <span class="optional">(opcional)</span></label>
+          <input type="text" id="f-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre">
+        </div>
+
+        <div class="field">
+          <label for="f-contacto">Contacto <span class="optional">(opcional)</span></label>
+          <input type="text" id="f-contacto" name="contacto" autocomplete="email" placeholder="Teléfono o correo, si quieres respuesta">
+        </div>
+
+        <button class="bw-ticket-btn bw-ticket-btn--dark booking-submit" type="submit">
+          <span class="label">Enviar opinión por WhatsApp</span><span class="stub" aria-hidden="true">→</span>
+        </button>
+        <p class="field-hint">Sin registro. Tu opinión se envía por WhatsApp y la lee el equipo de Helardy.</p>
+
+        <div class="booking-done" id="feedback-done" hidden tabindex="-1">
+          <p class="done-head">Opinión lista en WhatsApp</p>
+          <p>Se ha abierto WhatsApp con tu opinión escrita. Pulsa enviar en el chat y nos llega directa. Si no se ha abierto, <a id="done-link" href="https://wa.me/34650629771">ábrelo aquí</a>.</p>
+        </div>
+      </form>
+
+      <aside class="booking-side">
+        <!-- Live receipt summary: Brewora receipt card -->
+        <div class="bw-receipt booking-receipt" aria-label="Resumen de tu opinión">
+          <span class="r-stamp">4,8 ★ Google</span>
+          <p class="r-head">Helardy · Maison Brunch</p>
+          <p class="r-head r-head--sub">Tu opinión</p>
+          <div class="r-row"><span>Valoración</span><span class="dots"></span><span class="val" id="s-stars">—</span></div>
+          <div class="r-row"><span>Comida</span><span class="dots"></span><span class="val" id="s-comida">—</span></div>
+          <div class="r-row"><span>Servicio</span><span class="dots"></span><span class="val" id="s-servicio">—</span></div>
+          <div class="r-row"><span>Ambiente</span><span class="dots"></span><span class="val" id="s-ambiente">—</span></div>
+          <div class="r-total"><span class="t-label">Envío</span><span class="t-val">WhatsApp</span></div>
+        </div>
+        <div class="hours-note booking-note">
+          <p>¿Algo urgente? <a href="https://wa.me/34650629771">Escríbenos por WhatsApp</a> o llámanos al <a href="tel:+34650629771">+34 650 62 97 71</a>.</p>
+        </div>
+      </aside>
+    </div>
+    </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER — real logo artwork large + Ganache Stamp.tsx badge -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="gn-stamp footer-stamp" href="visitanos.html" aria-label="Helardy, maison brunch, Salamanca">
+      <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="gn-st-foot" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
+        <text><textPath href="#gn-st-foot" textLength="236" lengthAdjust="spacing">Maison Brunch · Salamanca · Maison Brunch · Salamanca · </textPath></text>
+      </svg>
+      <svg class="centre" viewBox="0 0 100 100" aria-hidden="true">
+        <text x="50" y="50" text-anchor="middle" dominant-baseline="central">h</text>
+      </svg>
+    </a>
+    <img class="footer-logo" src="https://cartahelardy.shop/assets/logo-helardy-DZAiepRK.svg" alt="Helardy Maison Brunch" loading="lazy" decoding="async">
+    <div class="footer-grid">
+      <nav class="footer-nav" aria-label="Pie de página">
+        <a href="carta.html">Carta</a>
+        <a href="tartas.html">Tartas</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="hosteleria.html">Hostelería</a>
+        <a href="visitanos.html">Visítanos</a>
+        <a href="reservar.html">Reservar</a>
+        <a href="blog.html">Blog</a>
+        <a href="feedback.html">Tu opinión</a>
+        <a href="legal.html">Legal</a>
+      </nav>
+      <p>Calle del Conde de Peñalver 29 · 28006 Madrid<br>
+      <a href="tel:+34650629771">+34 650 62 97 71</a> ·
+      <a href="https://instagram.com/helardy_maisonbrunch">@helardy_maisonbrunch</a></p>
+    </div>
+    <p class="footer-meta">Helardy Maison Brunch · Obrador propio · Brunch 7 días</p>
+  </div>
+</footer>
+
+<a class="sticky-book" href="reservar.html">Reservar mesa</a>
+
+<script src="components.js"></script>
+<script src="feedback.js"></script>
+<script src="i18n-blog.js" defer></script>
+<script src="i18n.js" defer></script>
+<script src="menu.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* Hostelería identity: invoice / receipt B2B.
+   Ganache CountUp.tsx stats (components.js), Brewora receipt card +
+   hard offset shadows, Ganache Occasion Row supply list turned into
+   tilted catalogue cards. Mono meta everywhere (Ganache type system).
+   Lilac panels against Helardy purple. Page CSS only. */
+
+/* invoice hero: awning stripes stay but read as invoice paper edge */
+.inv-hero .page-hero-stripes{opacity:.35}
+.inv-meta{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-bottom:1.4rem;
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--lilac);
+  border-bottom:2px dashed rgba(212,179,232,.55);padding-bottom:1rem}
+.inv-meta b{color:var(--white);font-weight:500}
+.inv-hero .page-hero-arch{border-radius:24px;transform:rotate(1.6deg)}
+
+/* CountUp stats band — ported from Ganache CountUp.tsx via components */
+.inv-stats{background:var(--lilac);color:var(--purple);
+  border-bottom:3px solid var(--purple)}
+.inv-stats-grid{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.4rem;padding:2.4rem 0;text-align:left}
+.inv-stat{border-left:2px dashed var(--violet);padding-left:1.2rem}
+.inv-stat .gn-countup{font-size:clamp(2.4rem,5vw,3.8rem);color:var(--purple)}
+.inv-stat .gn-countup .suffix{color:var(--violet)}
+.inv-stat .t-label{font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--violet);
+  margin-top:.35rem}
+
+/* supply rows as tilted invoice line cards, hard Brewora shadows */
+.page-hosteleria .rows{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.6rem;border-bottom:0;margin-top:3rem}
+.page-hosteleria .rows .gn-occasion-row{display:flex;flex-direction:column;
+  align-items:flex-start;gap:.8rem;background:var(--white);
+  border:2px solid var(--purple);border-radius:20px;padding:1.6rem;
+  box-shadow:8px 8px 0 rgba(45,10,63,.9)}
+.page-hosteleria .rows .gn-occasion-row:nth-child(1){transform:rotate(-1.2deg)}
+.page-hosteleria .rows .gn-occasion-row:nth-child(2){transform:rotate(1deg);
+  background:#f3e8fb}
+.page-hosteleria .rows .gn-occasion-row:nth-child(3){transform:rotate(-.6deg)}
+.page-hosteleria .rows .num{font-size:.78rem;letter-spacing:.18em;
+  border-bottom:2px dashed var(--lilac);padding-bottom:.5rem;width:100%}
+.page-hosteleria .rows .arrow{margin-top:auto}
+.page-hosteleria .rows .peek{right:1rem;top:5.5rem}
+
+/* terms: lilac panel, receipt card bigger */
+.inv-terms{background:var(--lilac);color:var(--purple)}
+.inv-terms h2{color:var(--purple)}
+.inv-terms .eyebrow{color:var(--violet)}
+.inv-terms .lede{color:var(--purple)}
+.inv-terms .terms-card{transform:rotate(-2deg);padding:2.4rem;
+  font-size:1.08rem}
+.inv-terms .terms-card .r-total .t-val{font-size:2.6rem}
+.inv-terms .bw-ticket-btn .label{background:var(--purple);
+  color:var(--offwhite)}
+.inv-terms .bw-ticket-btn .stub{background:var(--violet);
+  color:var(--offwhite);border-left-color:var(--offwhite)}
+
+/* catalogues: tilted download cards */
+.page-hosteleria .catalogues{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1.6rem;border-bottom:0}
+.page-hosteleria .catalogues .gn-occasion-row{display:flex;
+  flex-direction:column;align-items:flex-start;gap:.8rem;
+  background:var(--offwhite);border:2px dashed var(--violet);
+  border-radius:20px;padding:1.6rem;box-shadow:8px 8px 0 var(--lilac)}
+.page-hosteleria .catalogues .gn-occasion-row:nth-child(1){transform:rotate(1deg)}
+.page-hosteleria .catalogues .gn-occasion-row:nth-child(2){transform:rotate(-1.1deg)}
+.page-hosteleria .catalogues .gn-occasion-row:nth-child(3){transform:rotate(.7deg)}
+.page-hosteleria .catalogues .arrow{margin-top:auto}
+.page-hosteleria .catalogues .peek{right:1rem;top:5.5rem}
+.page-hosteleria .from{overflow-wrap:anywhere}
+
+@media (max-width:1020px){
+  .page-hosteleria .rows,.page-hosteleria .catalogues{grid-template-columns:1fr}
+  .page-hosteleria .rows .gn-occasion-row,
+  .page-hosteleria .catalogues .gn-occasion-row{transform:none}
+}
+@media (max-width:640px){
+  .inv-stats-grid{grid-template-columns:1fr;gap:1.2rem}
+  .inv-terms .terms-card{padding:1.6rem;transform:rotate(-1deg)}
+}
+
+/* Mobile pass lane 2: 360/390px. Desktop rules above untouched. */
+@media (max-width:640px){
+  .page-hosteleria .inv-meta{gap:.5rem .9rem;font-size:.75rem;
+    line-height:1.5}
+  .page-hosteleria .inv-hero .page-hero-arch{transform:rotate(1deg)}
+  .page-hosteleria .inv-stats-grid{padding:2rem 0;gap:1.5rem}
+  .page-hosteleria .inv-stat{padding-left:1rem}
+  .page-hosteleria .inv-stat .gn-countup{font-size:2.6rem}
+  .page-hosteleria .inv-stat .t-label{font-size:.78rem;line-height:1.5}
+  /* supply + catalogue cards stack full width, tilt off */
+  .page-hosteleria .rows,.page-hosteleria .catalogues{
+    gap:1rem;margin-top:2rem}
+  .page-hosteleria .rows .gn-occasion-row,
+  .page-hosteleria .catalogues .gn-occasion-row{
+    padding:1.25rem;gap:.65rem;box-shadow:6px 6px 0 rgba(45,10,63,.9)}
+  .page-hosteleria .catalogues .gn-occasion-row{
+    box-shadow:6px 6px 0 var(--lilac)}
+  .page-hosteleria .rows h3,.page-hosteleria .catalogues h3{
+    font-size:1.7rem}
+  .page-hosteleria .rows p,.page-hosteleria .catalogues p{font-size:1rem}
+  .page-hosteleria .from{font-size:.8rem;line-height:1.6;
+    overflow-wrap:anywhere}
+  .page-hosteleria .rows .peek,.page-hosteleria .catalogues .peek{
+    display:none}
+  .page-hosteleria .inv-terms .terms-card{padding:1.25rem;
+    transform:rotate(-.6deg);font-size:1rem}
+  .page-hosteleria .inv-terms .terms-card .r-total .t-val{
+    font-size:2rem}
+}

@@ -1,0 +1,141 @@
+/* Feedback identity: review ticket.
+   Whole form as a cream order ticket with clip (Brewora Review
+   Ticket canvas component), stars as a stamp row, live receipt
+   stub at the side. Form field base values from reservar.css
+   (unscoped classes reused via .page-feedback overrides below).
+   feedback.js logic and ids untouched. */
+
+.page-feedback .fb-hero .page-hero-arch{border-radius:24px;
+  transform:rotate(-2deg);border-color:var(--lilac)}
+.fb-stars-hero{font-size:1.6rem;letter-spacing:.3em;color:var(--lilac);
+  margin-top:1.6rem}
+.fb-stars-hero span{font-family:var(--font-mono);font-size:.78rem;
+  letter-spacing:.14em;text-transform:uppercase;vertical-align:middle}
+
+/* cream order ticket with clip */
+.fb-band{background:var(--purple)}
+.fb-ticket{position:relative;background:#fff8ec;color:var(--ink);
+  border-radius:20px;padding:clamp(2.2rem,4vw,3.2rem);
+  box-shadow:12px 12px 0 rgba(212,179,232,.9);transform:rotate(-.5deg)}
+.fb-ticket::before{content:"";position:absolute;top:-14px;left:50%;
+  width:64px;height:28px;margin-left:-32px;border-radius:14px;
+  background:var(--lilac);border:3px solid var(--purple);z-index:2}
+.fb-ticket .booking-grid{display:grid;grid-template-columns:1.45fr 1fr;
+  gap:48px;align-items:start}
+.fb-ticket .booking-side{position:sticky;top:112px}
+.fb-ticket .booking-receipt{transform:rotate(1.6deg)}
+.fb-ticket .booking-receipt .r-head--sub{margin-top:.2rem;
+  color:var(--violet)}
+.fb-ticket .booking-note{margin-top:2rem;transform:rotate(-1deg)}
+.fb-ticket .booking-form h2{margin-bottom:2rem;color:var(--purple)}
+.fb-ticket .field{margin-bottom:1.6rem;max-width:32rem}
+.fb-ticket .field label,.fb-ticket .field-label{display:block;
+  font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;
+  letter-spacing:.18em;color:var(--violet);margin-bottom:.55rem}
+.fb-ticket .field .optional{text-transform:none;letter-spacing:0;
+  color:var(--ink);opacity:.6}
+.fb-ticket .field input,.fb-ticket .field textarea{
+  font-family:var(--font-body);font-size:16px;color:var(--purple);
+  background:var(--white);border:1px solid var(--lilac);
+  border-radius:12px;padding:.85rem 1rem;width:100%;box-sizing:border-box}
+.fb-ticket .field textarea{resize:vertical}
+.fb-ticket .field input:focus-visible,
+.fb-ticket .field textarea:focus-visible{
+  outline:2px solid var(--violet);outline-offset:3px}
+.fb-ticket .field-hint{font-size:.9rem;margin-top:.55rem;opacity:.85}
+.fb-ticket .field-error{font-size:.9rem;margin-top:.55rem;
+  color:#a11c4d;font-weight:600}
+.fb-ticket .booking-submit{border:0;background:none;padding:0;
+  cursor:pointer;font-family:var(--font-body);margin-top:.4rem}
+.fb-ticket .booking-done{margin-top:1.8rem;max-width:32rem;
+  background:var(--white);border:2px dashed var(--violet);
+  border-radius:16px;padding:1.2rem 1.4rem}
+.fb-ticket .booking-done .done-head{font-family:var(--font-head);
+  font-weight:600;font-size:1.25rem;color:var(--purple);
+  margin-bottom:.4rem}
+.fb-ticket .booking-done a{font-weight:600;color:var(--violet)}
+
+/* stars as stamp row: circular stamps, filled + tilted when on */
+.fb-stars{display:flex;gap:.6rem;flex-wrap:wrap}
+.fb-star{width:56px;height:56px;border-radius:50%;cursor:pointer;
+  background:var(--offwhite);border:2px dashed var(--lilac);
+  color:var(--lilac);font-size:1.5rem;line-height:1;
+  transition:transform .3s cubic-bezier(.22,1,.36,1),background .3s,
+  color .3s}
+.fb-star:hover{color:var(--violet);border-color:var(--violet)}
+.fb-star:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.fb-star.is-on{background:var(--violet);border:2px solid var(--violet);
+  color:var(--offwhite);transform:rotate(-8deg) scale(1.06)}
+@media (prefers-reduced-motion:reduce){.fb-star{transition:none}}
+
+/* aspect chips, Ganache CakeBuilder.tsx chip pattern values */
+.fb-chips{display:flex;flex-wrap:wrap;gap:10px}
+.fb-chip{border:1px solid var(--lilac);background:var(--offwhite);
+  color:var(--purple);border-radius:999px;padding:11px 18px;
+  font-family:var(--font-body);font-size:.92rem;font-weight:600;
+  cursor:pointer}
+.fb-chip:hover{border-color:var(--purple)}
+.fb-chip:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.fb-chip[aria-pressed="true"]{background:var(--purple);
+  border-color:var(--purple);color:var(--offwhite)}
+
+@media (max-width:860px){
+  .fb-ticket{transform:none}
+  .fb-ticket .booking-grid{grid-template-columns:1fr;gap:2.5rem}
+  .fb-ticket .booking-side{position:static}
+  .fb-star{width:48px;height:48px;font-size:1.3rem}
+}
+
+/* ===== MOBILE PASS lane 3 (Kai, 21 Dec 2026) 360/390px ===== */
+/* menu.css loads after feedback.css, reclaim 8.5rem; body-scoped
+   rule wins and keeps that net value. Header ~110px at 360/390,
+   8.5rem=136px clears ~26px (old 11.25rem was overridden dead code). */
+@media (max-width:860px){
+  body.page-feedback .page-hero-inner{padding-top:8.5rem}
+}
+@media (max-width:640px){
+  /* hero: stars line wraps clean, arch stops towering, stamp inside */
+  body.page-feedback .page-hero-inner{padding-top:8.5rem}
+  .fb-stars-hero{font-size:1.25rem;letter-spacing:.18em;margin-top:1.2rem}
+  .fb-stars-hero span{display:block;margin-top:.35rem}
+  .page-feedback .fb-hero .page-hero-arch{transform:rotate(-1deg);
+    box-shadow:8px 8px 0 rgba(45,10,63,.9)}
+  .page-feedback .fb-hero .page-hero-arch img{aspect-ratio:4/3}
+  .page-feedback .page-hero-stamp{right:.25rem;top:-1rem;
+    width:104px;height:104px}
+
+  /* ticket: padding was eating 70px of a 328px column and the
+     submit button overflowed the ticket at 360px */
+  .fb-ticket{padding:1.6rem 1.25rem;border-radius:16px;
+    box-shadow:7px 7px 0 rgba(212,179,232,.9)}
+  .fb-ticket .booking-grid{gap:2rem}
+  .fb-ticket .booking-form h2{margin-bottom:1.5rem}
+  .fb-ticket .field{margin-bottom:1.35rem}
+  .fb-ticket .field input,.fb-ticket .field textarea{min-height:52px}
+  .fb-ticket .field textarea{min-height:7rem}
+
+  /* stars: five 50px stamps fit one row inside the ticket */
+  .fb-stars{flex-wrap:nowrap;gap:.5rem;max-width:20rem}
+  .fb-star{width:50px;height:50px;flex:0 0 auto;font-size:1.35rem}
+
+  /* chips wrap, every tap target clears 44px */
+  .fb-chip{min-height:44px;padding:10px 16px}
+
+  /* submit: full ticket width, label shrinks, stub stays */
+  .fb-ticket .booking-submit{display:flex;width:100%;margin-top:.6rem}
+  .fb-ticket .booking-submit .label{flex:1;justify-content:center;
+    padding:1.05rem .8rem;font-size:.76rem;letter-spacing:.08em;
+    text-align:center}
+  .fb-ticket .booking-submit .stub{padding:0 .9rem}
+  .fb-ticket .booking-done a{display:inline-flex;align-items:center;
+    min-height:44px}
+
+  /* receipt + note: gentler tilt inside the narrow ticket */
+  .fb-ticket .booking-receipt{transform:rotate(.8deg)}
+  .fb-ticket .booking-note{transform:none;margin-top:1.4rem}
+
+  /* sticky Reservar never covers submit scroll-clear or footer end */
+  .fb-band{padding-bottom:6.5rem}
+  .page-feedback .site-footer{
+    padding-bottom:calc(7rem + env(safe-area-inset-bottom,0px))}
+}

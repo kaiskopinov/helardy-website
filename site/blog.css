@@ -1,0 +1,181 @@
+/* Blog identity: journal editorial.
+   No hero stripes. Off-white editorial header, ghost word DIARIO
+   (Brewora ghost big type), giant serif index numbers, ruled lines,
+   category colour chips, featured first card wide.
+   Filter chips: Ganache CakeBuilder.tsx chip pattern values.
+   blog.js logic untouched. Tokens from components.css :root. */
+
+/* dark header over off-white editorial top */
+.page-blog .site-header{color:var(--purple)}
+.page-blog .site-header .logo-img{filter:none}
+.page-blog .site-header.is-solid{color:var(--purple)}
+
+.blog-head{position:relative;overflow:hidden;background:var(--offwhite);
+  padding:clamp(9.5rem,15vw,12rem) 0 clamp(2.5rem,5vw,4rem);
+  border-bottom:3px solid var(--purple)}
+.blog-ghost{position:absolute;right:-.05em;top:.55em;line-height:.8;
+  font-family:var(--font-head);font-weight:600;
+  font-size:clamp(5rem,17vw,15rem);letter-spacing:.01em;color:transparent;
+  -webkit-text-stroke:2px rgba(74,26,107,.28);pointer-events:none;
+  white-space:nowrap}
+.blog-head .wrap{position:relative;z-index:2}
+.blog-head h1{font-size:clamp(3rem,8vw,6.5rem);color:var(--purple)}
+.blog-head .lede{color:var(--ink)}
+.blog-dateline{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:2rem;
+  padding-top:1rem;border-top:2px solid var(--purple);
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--violet)}
+
+.blog-tools{margin-top:2.5rem;max-width:52rem}
+.blog-search{max-width:32rem;margin-bottom:1.2rem}
+.blog-search label{display:block;font-family:var(--font-mono);
+  font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;
+  color:var(--violet);margin-bottom:.55rem}
+.blog-search input{font-family:var(--font-body);font-size:16px;
+  color:var(--purple);background:var(--white);border:1px solid var(--lilac);
+  border-radius:12px;padding:.85rem 1rem;width:100%;box-sizing:border-box}
+.blog-search input:focus-visible{outline:2px solid var(--violet);
+  outline-offset:3px}
+
+/* category colour chips */
+.blog-chips{display:flex;flex-wrap:wrap;gap:10px}
+.blog-chip{border:2px solid var(--purple);background:var(--offwhite);
+  color:var(--purple);border-radius:999px;padding:11px 18px;
+  font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;
+  text-transform:uppercase;font-weight:500;cursor:pointer}
+.blog-chip[data-filter="brunch"]{background:#f3e8fb}
+.blog-chip[data-filter="tartas"]{background:var(--lilac)}
+.blog-chip[data-filter="clases"]{background:#e8d5f7}
+.blog-chip[data-filter="gelato"]{background:#dcc2f2}
+.blog-chip[data-filter="b2b"]{background:#cdb0ec}
+.blog-chip[data-filter="temporada"]{background:#bfa0e6}
+.blog-chip:hover{border-color:var(--violet)}
+.blog-chip:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.blog-chip[aria-pressed="true"]{background:var(--purple);
+  border-color:var(--purple);color:var(--offwhite)}
+.blog-count{font-family:var(--font-mono);font-size:.78rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--violet);
+  margin-top:1.2rem}
+
+/* journal groups: ruled editorial sections */
+.blog-group{margin-top:3.5rem}
+.blog-group[hidden],.blog-card[hidden]{display:none!important}
+.blog-group-head{display:flex;gap:1.6rem;align-items:center;
+  margin-bottom:0;padding-bottom:1.4rem;
+  border-bottom:3px solid var(--purple)}
+.blog-group-head img{width:96px;height:96px;object-fit:cover;
+  border-radius:50%;border:4px solid var(--lilac)}
+.blog-group-head .eyebrow{margin-bottom:.4rem;font-size:.95rem;
+  font-family:var(--font-head);font-weight:600;letter-spacing:0;
+  text-transform:none;color:var(--purple)}
+.blog-group-desc{opacity:.85;max-width:34rem}
+
+/* index rows with giant serif numbers and ruled lines */
+.blog-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}
+.blog-card{position:relative;display:grid;
+  grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;
+  padding:1.6rem 0;border-bottom:1px solid var(--lilac)}
+.blog-num{font-family:var(--font-head);font-weight:600;font-style:italic;
+  font-size:clamp(2.2rem,4vw,3.4rem);line-height:.9;color:var(--lilac);
+  min-width:2.2ch}
+.blog-card-meta{display:inline-block;font-family:var(--font-mono);
+  font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--purple);background:#f3e8fb;border-radius:999px;
+  padding:.3rem .7rem;margin-bottom:.6rem}
+.blog-card[data-group="tartas"] .blog-card-meta{background:var(--lilac)}
+.blog-card[data-group="clases"] .blog-card-meta{background:#e8d5f7}
+.blog-card[data-group="gelato"] .blog-card-meta{background:#dcc2f2}
+.blog-card[data-group="b2b"] .blog-card-meta{background:#cdb0ec}
+.blog-card[data-group="temporada"] .blog-card-meta{background:#bfa0e6}
+.blog-card h3{font-size:1.45rem;line-height:1.15;color:var(--purple)}
+.blog-card-link{display:inline-block;margin-top:.7rem;font-weight:700;
+  color:var(--violet);text-decoration:none}
+.blog-card-link:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* featured first card wide */
+.blog-card--featured{grid-column:1/-1;grid-template-columns:auto 1.1fr .9fr;
+  align-items:center;background:var(--purple);color:var(--offwhite);
+  border-radius:24px;padding:2rem;margin-top:1.6rem;
+  box-shadow:10px 10px 0 var(--lilac)}
+.blog-card--featured .blog-num{color:var(--lilac)}
+.blog-card--featured h3{color:var(--white);
+  font-size:clamp(1.8rem,3.6vw,2.8rem)}
+.blog-card--featured .blog-card-link{color:var(--lilac)}
+.blog-card--featured img{width:100%;height:100%;min-height:220px;
+  object-fit:cover;border-radius:999px 999px 20px 20px;
+  border:5px solid var(--lilac)}
+.blog-empty{margin-top:3rem;font-size:1.05rem}
+.blog-empty a{font-weight:600;color:var(--violet)}
+
+@media (max-width:860px){
+  .blog-grid{grid-template-columns:1fr}
+  .blog-card--featured{grid-template-columns:auto 1fr}
+  .blog-card--featured img{grid-column:1/-1;min-height:180px}
+  .blog-group-head img{width:72px;height:72px}
+}
+
+/* ===== MOBILE PASS lane 3 (Kai, 21 Dec 2026) 360/390px ===== */
+/* menu.css loads after blog.css and reclaims top space for the
+   one-row header (7.5rem); body-scoped rules below win cascade.
+   Fixed header math 360/390: announce 2 lines ~49px + header row
+   44px + padding ~18px = ~110px. 8.25rem=132px clears it ~22px. */
+@media (max-width:860px){
+  body.page-blog .blog-head{padding-top:8.25rem}
+  body.page-blog .blog-ghost{top:7rem}
+  /* flip guard (synced from Space mirror): mobile header carries
+     solid purple bar until is-solid (style.css), so blog/article
+     dark header text/logo must flip light on it. is-solid keeps
+     purple on off-white; desktop untouched. */
+  .page-blog .site-header:not(.is-solid),
+  .page-article .site-header:not(.is-solid){color:var(--white)}
+  .page-blog .site-header:not(.is-solid) .logo-img,
+  .page-article .site-header:not(.is-solid) .logo-img{
+    filter:brightness(0) invert(1)}
+  .page-blog .site-header:not(.is-solid) .lang-switch,
+  .page-article .site-header:not(.is-solid) .lang-switch,
+  .page-blog .site-header:not(.is-solid) .menu-btn,
+  .page-article .site-header:not(.is-solid) .menu-btn{color:var(--white)}
+}
+@media (max-width:640px){
+  /* head: ghost shrinks clear of the h1, less dead top space */
+  body.page-blog .blog-head{padding:8.25rem 0 2.25rem}
+  body.page-blog .blog-ghost{font-size:4.1rem;top:8.4rem;right:-.02em;
+    -webkit-text-stroke-width:1.5px}
+  .blog-head h1{font-size:2.6rem}
+  .blog-dateline{gap:.2rem 1.4rem;margin-top:1.5rem}
+  .blog-dateline a{display:inline-flex;align-items:center;min-height:44px}
+
+  /* tools: search stays 16px (no iOS zoom), chips one swipe row */
+  .blog-tools{margin-top:1.75rem}
+  .blog-search input{min-height:52px;-webkit-appearance:none;
+    appearance:none}
+  .blog-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+    margin-inline:calc(-1*clamp(1rem,4vw,3rem));
+    padding-inline:clamp(1rem,4vw,3rem);padding-bottom:.4rem}
+  .blog-chips::-webkit-scrollbar{display:none}
+  .blog-chip{flex:0 0 auto;min-height:44px;padding:10px 16px}
+
+  /* groups + index rows: number stops eating the title column */
+  .blog-group{margin-top:2.5rem}
+  .blog-group-head{gap:1rem;padding-bottom:1.1rem}
+  .blog-group-head img{width:64px;height:64px;flex:0 0 auto}
+  .blog-card{gap:.9rem;padding:1.25rem 0}
+  .blog-num{font-size:1.9rem;min-width:1.9ch}
+  .blog-card h3{font-size:1.3rem;overflow-wrap:break-word}
+  .blog-card-link{display:inline-flex;align-items:center;min-height:44px;
+    margin-top:.3rem;padding:.4rem 0}
+
+  /* featured card: tighter padding, smaller shadow, wide photo */
+  .blog-card--featured{padding:1.25rem;border-radius:20px;
+    box-shadow:6px 6px 0 var(--lilac);margin-top:1.25rem}
+  .blog-card--featured h3{font-size:1.6rem}
+  .blog-card--featured img{min-height:0;aspect-ratio:16/10;height:auto}
+
+  /* sticky Reservar (~70px + 1rem) never covers footer end */
+  .page-blog .site-footer{
+    padding-bottom:calc(7rem + env(safe-area-inset-bottom,0px))}
+}
+
+/* Bilingual article blocks: switch shows matching language */
+html[lang="es"] [data-article-lang="en"],html[lang="en"] [data-article-lang="es"]{display:none!important}

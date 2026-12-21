@@ -1,0 +1,171 @@
+/* Helardy domicilio landing. Page-specific layout only.
+   Shared components stay in components.css (ported Ganache/Brewora
+   code, source-cited there). Page hero, occasion rows, receipt card
+   and FAQ reuse pages.css + components.css. Tokens from
+   components.css :root. */
+
+/* same-day note under the terms CTAs (Brewora ticket-stub CTA row
+   above it, in components.css) */
+.dom-note{margin-top:1.2rem;max-width:26rem;font-size:.95rem;opacity:.9}
+
+/* ============================================================
+   VARIETY LANE 2 — DOMICILIO identity: delivery journey.
+   RollingLine route, stacking step cards (Brewora canvas
+   recreation), route-stop doors, route-ticket terms, ghost
+   type. Distinct from tartas theatre and eventos editorial.
+   ============================================================ */
+.page-domicilio{overflow-x:clip}
+.ghost-word{position:absolute;z-index:1;bottom:2.2rem;right:-.03em;margin:0;
+  font-family:var(--font-head);font-style:italic;font-weight:600;
+  font-size:clamp(5rem,17vw,15rem);line-height:.8;color:transparent;
+  -webkit-text-stroke:2px rgba(212,179,232,.36);pointer-events:none;
+  user-select:none;white-space:nowrap}
+.domicilio-hero .page-hero-inner{z-index:2}
+.domicilio-hero h1{font-size:clamp(2.8rem,6.8vw,5.6rem)}
+.domicilio-hero .page-hero-arch{transform:rotate(-2deg)}
+.route-line{position:absolute;inset:-3rem -2rem auto auto;width:110%;height:115%;
+  z-index:0;pointer-events:none}
+.domicilio-hero .page-hero-arch{position:relative;z-index:1}
+.route-pin{position:absolute;z-index:2;font-family:var(--font-mono);font-size:.68rem;
+  letter-spacing:.12em;text-transform:uppercase;background:var(--offwhite);
+  color:var(--purple);padding:.45rem .8rem;border-radius:999px;
+  box-shadow:5px 5px 0 rgba(45,10,63,.9)}
+.route-pin--from{left:-1.4rem;bottom:1.2rem;transform:rotate(-3deg)}
+.route-pin--to{right:-.6rem;top:-1.6rem;transform:rotate(3deg);background:var(--lilac)}
+
+/* RollingLine route band */
+.route-band{background:#f6eefc;padding-bottom:clamp(3rem,6vw,5rem)}
+.route-band h2{font-size:clamp(2.4rem,5.5vw,4.2rem)}
+.route-band .rolling-wrap{margin-top:3.4rem}
+.route-band .gn-rollingline .ob{width:96px;height:96px;border:5px solid var(--offwhite)}
+.route-band .gn-rollingline{padding-top:96px}
+.route-band .gn-rollingline .ln{height:4px;background:repeating-linear-gradient(90deg,var(--violet) 0 16px,transparent 16px 30px);border-radius:0}
+.route-band .gn-rollingline .lb{font-size:.8rem;color:var(--purple);font-weight:500}
+
+/* stacking step cards — Brewora stacking craft cards recreation:
+   sticky cards pile with rotation and hard shadows */
+.stack-band{background:var(--offwhite)}
+.stack-cards{margin-top:3rem;display:flex;flex-direction:column;gap:2rem}
+.stack-card{position:sticky;top:8.5rem;border-radius:28px;
+  padding:clamp(2rem,5vw,3.6rem);min-height:56vh;display:flex;
+  flex-direction:column;justify-content:center;gap:1.1rem;
+  box-shadow:12px 12px 0 rgba(45,10,63,.9)}
+.stack-card h3{font-size:clamp(2.2rem,5.5vw,4rem);max-width:16ch}
+.stack-card p{max-width:38rem;font-size:1.05rem}
+.stack-card .sc-num{font-family:var(--font-mono);font-size:.78rem;
+  letter-spacing:.16em;text-transform:uppercase}
+.stack-card .bw-ticket-btn{align-self:flex-start}
+.stack-card--1{background:var(--purple);color:var(--offwhite);transform:rotate(-1deg)}
+.stack-card--1 .sc-num{color:var(--lilac)}
+.stack-card--2{background:var(--lilac);color:var(--purple);transform:rotate(1.1deg)}
+.stack-card--2 img{width:min(560px,100%);aspect-ratio:16/9;object-fit:cover;
+  border-radius:18px;border:5px solid var(--offwhite);box-shadow:8px 8px 0 rgba(45,10,63,.85)}
+.stack-card--3{background:var(--violet);color:var(--offwhite);transform:rotate(-.7deg)}
+.stack-card--3 .sc-num{color:var(--lilac)}
+@media (prefers-reduced-motion:reduce){.stack-card{position:relative;top:0}}
+
+/* doors as route stops on a dashed vertical line */
+.stops-band{background:#f6eefc}
+.stops-band .rows{position:relative;border-bottom:0;margin-left:1.6rem;padding-left:2.6rem}
+.stops-band .rows::before{content:"";position:absolute;left:0;top:1rem;bottom:1rem;
+  width:4px;background:repeating-linear-gradient(180deg,var(--violet) 0 14px,transparent 14px 28px)}
+.stops-band .gn-occasion-row{border-top:0;background:var(--offwhite);
+  border-radius:24px;padding:2rem;margin-top:1.4rem;
+  box-shadow:8px 8px 0 rgba(74,26,107,.2)}
+.stops-band .gn-occasion-row::before{content:"";position:absolute;left:-3.35rem;top:50%;
+  width:20px;height:20px;margin-top:-10px;border-radius:50%;
+  background:var(--violet);border:4px solid var(--offwhite);
+  box-shadow:0 0 0 2px var(--violet)}
+.stops-band .gn-occasion-row:nth-child(2){transform:rotate(.6deg)}
+.stops-band .gn-occasion-row:nth-child(3){transform:rotate(-.6deg)}
+
+/* terms: off-white band, tilted route ticket with perforated stub */
+.terms-band{background:var(--offwhite)}
+.terms-band .terms-card{transform:rotate(-2.4deg)}
+.route-ticket{padding-right:7.2rem}
+.route-stub{position:absolute;top:0;right:0;bottom:0;width:5.6rem;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  background:var(--lilac);color:var(--purple);border-left:3px dashed var(--purple);
+  border-radius:0 16px 16px 0;font-family:var(--font-mono);font-size:.72rem;
+  letter-spacing:.1em;text-transform:uppercase;line-height:1.7}
+.terms-band .dom-note{color:var(--ink)}
+
+.manifesto-band .manifesto{color:var(--offwhite)}
+.manifesto-band .manifesto em{color:var(--lilac)}
+.faq-band{background:#f6eefc}
+
+@media (max-width:620px){
+  .ghost-word{font-size:4.4rem;bottom:1rem}
+  .route-pin--from{left:0}
+  .stack-card{top:7rem;min-height:0}
+  .stops-band .rows{margin-left:.4rem;padding-left:1.8rem}
+  .stops-band .gn-occasion-row::before{left:-2.55rem}
+  .route-ticket{padding-right:5.6rem}
+  .route-stub{width:4.4rem}
+}
+
+/* Mobile pass lane 2: 360/390px. Desktop rules above untouched. */
+@media (max-width:640px){
+  .page-domicilio .ghost-word{font-size:4rem;right:0;bottom:1rem;
+    max-width:100%}
+  .page-domicilio .route-line{inset:-1rem -1rem auto auto;
+    width:105%;height:110%}
+  .page-domicilio .domicilio-hero .page-hero-arch{transform:rotate(-1deg)}
+  .page-domicilio .route-pin{font-size:.68rem;padding:.5rem .75rem;
+    max-width:calc(100% - 1rem)}
+  .page-domicilio .route-pin--from{left:0;bottom:.75rem}
+  .page-domicilio .route-pin--to{right:0;top:-1rem}
+  .page-domicilio .route-band{padding-bottom:3.5rem}
+  .page-domicilio .route-band .rolling-wrap{margin-top:2.5rem}
+  /* components.js RollingLine math assumes size 76; 96px photos
+     ran 20px past the line end on phones */
+  .page-domicilio .route-band .gn-rollingline{padding-top:76px}
+  .page-domicilio .route-band .gn-rollingline .ob{width:76px;height:76px;
+    border-width:4px}
+  .page-domicilio .route-band .gn-rollingline .lb{gap:1rem;
+    font-size:.75rem;line-height:1.5}
+  .page-domicilio .route-band .gn-rollingline .lb span{max-width:48%}
+  .page-domicilio .route-band .gn-rollingline .lb span:last-child{
+    text-align:right}
+  /* stacking cards: gentler tilt, full-width CTA */
+  .page-domicilio .stack-cards{gap:1.25rem;margin-top:2rem}
+  .page-domicilio .stack-card{top:7rem;padding:1.5rem;border-radius:24px;
+    box-shadow:7px 7px 0 rgba(45,10,63,.9)}
+  .page-domicilio .stack-card h3{font-size:2rem;max-width:none}
+  .page-domicilio .stack-card p{font-size:1rem}
+  .page-domicilio .stack-card .bw-ticket-btn{align-self:stretch}
+  .page-domicilio .stack-card--1{transform:rotate(-.5deg)}
+  .page-domicilio .stack-card--2{transform:rotate(.5deg)}
+  .page-domicilio .stack-card--2 img{border-width:3px;
+    box-shadow:5px 5px 0 rgba(45,10,63,.85)}
+  .page-domicilio .stack-card--3{transform:rotate(-.4deg)}
+  /* route stops stack like eventos rows, dot stays on the line */
+  .page-domicilio .stops-band .rows{margin-left:0;padding-left:2.2rem}
+  .page-domicilio .stops-band .gn-occasion-row{
+    grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;
+    padding:1.25rem;border-radius:20px;margin-top:1rem}
+  .page-domicilio .stops-band .gn-occasion-row .num{grid-column:1/-1}
+  .page-domicilio .stops-band .gn-occasion-row h3{font-size:1.7rem}
+  .page-domicilio .stops-band .gn-occasion-row .arrow{align-self:end}
+  .page-domicilio .stops-band .gn-occasion-row::before{left:-2.83rem}
+  .page-domicilio .stops-band .gn-occasion-row:nth-child(2),
+  .page-domicilio .stops-band .gn-occasion-row:nth-child(3){
+    transform:none}
+  .page-domicilio .stops-band .peek{display:none}
+  /* terms route ticket: narrower stub, stamp clears it */
+  .page-domicilio .terms-band .terms-card{transform:rotate(-.8deg)}
+  body.page-domicilio .terms-band .route-ticket{padding:1.25rem 5rem 1.25rem 1.1rem}
+  .page-domicilio .route-stub{width:3.9rem;font-size:.68rem}
+  .page-domicilio .terms-band .r-stamp{right:4.6rem}
+  .page-domicilio .terms-band .r-row{font-size:.95rem}
+  .page-domicilio .terms-band .r-total .t-val{font-size:1.35rem}
+  .page-domicilio .dom-note{font-size:1rem}
+}
+
+/* Mobile overlap audit: stacking cards stuck at top:7rem (112px),
+   2px under the ~110px fixed topbar, rotated corners poked under
+   it. 7.75rem (124px) gives a clean gap. Route pins inset from
+   arch edges already; ghost bottom contained by hero overflow. */
+@media (max-width:640px){
+  .page-domicilio .stack-card{top:7.75rem}
+}

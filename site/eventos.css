@@ -1,0 +1,149 @@
+/* Helardy eventos — VARIETY LANE 2 identity: occasion-index
+   editorial. Giant numbered rows, PeekPhoto at full size, crossed
+   marquee ribbons (Brewora canvas recreation), rotated review
+   tickets (Brewora canvas recreation), stamp badge per occasion
+   (Ganache Stamp.tsx port in components.css). Purple/off-white
+   rhythm deliberately unlike tartas/domicilio. Page CSS only;
+   pages.css untouched. */
+.page-eventos{overflow-x:clip}
+.ghost-word{position:absolute;z-index:1;top:5rem;left:50%;transform:translateX(-50%);
+  margin:0;font-family:var(--font-head);font-style:italic;font-weight:600;
+  font-size:clamp(5rem,17vw,15rem);line-height:.8;color:transparent;
+  -webkit-text-stroke:2px rgba(212,179,232,.38);pointer-events:none;
+  user-select:none;white-space:nowrap}
+.eventos-hero .page-hero-inner{grid-template-columns:1fr;text-align:center;
+  justify-items:center;padding-bottom:2rem;z-index:2}
+.eventos-hero h1{font-size:clamp(3.4rem,9vw,7.5rem)}
+.eventos-hero .lede{margin-left:auto;margin-right:auto}
+.eventos-hero .cta-row{justify-content:center}
+.eventos-hero .page-hero-visual{justify-self:center;max-width:760px}
+.eventos-hero .page-hero-arch{transform:rotate(-1.6deg)}
+.eventos-hero .page-hero-arch img{aspect-ratio:16/9}
+.hero-strip{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1rem;max-width:var(--wrap);margin:2.5rem auto 0;
+  padding:0 clamp(1rem,4vw,3rem) clamp(2.5rem,5vw,4rem)}
+.hero-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;
+  border:5px solid var(--offwhite);box-shadow:10px 10px 0 rgba(45,10,63,.9)}
+.hero-strip img:nth-child(1){transform:rotate(-2.4deg)}
+.hero-strip img:nth-child(2){transform:rotate(1.4deg) translateY(1rem)}
+.hero-strip img:nth-child(3){transform:rotate(-1deg)}
+
+/* crossed marquee ribbons — Brewora canvas recreation */
+.ribbon-cross{position:relative;height:9.5rem;margin:-2.2rem 0 -1rem;z-index:5;
+  pointer-events:none}
+.ribbon{position:absolute;left:-4%;width:108%;overflow:hidden;white-space:nowrap;
+  padding:.85rem 0;font-family:var(--font-mono);font-size:.85rem;
+  letter-spacing:.14em;text-transform:uppercase;box-shadow:0 18px 34px -18px rgba(45,10,63,.6)}
+.ribbon--a{top:2.6rem;transform:rotate(-2.2deg);background:var(--violet);color:var(--offwhite)}
+.ribbon--b{top:4.4rem;transform:rotate(1.6deg);background:var(--lilac);color:var(--purple)}
+.ribbon-track{display:inline-flex;animation:ev-ribbon 28s linear infinite;will-change:transform}
+.ribbon-track--rev{animation-direction:reverse}
+.ribbon:hover .ribbon-track{animation-play-state:paused}
+@keyframes ev-ribbon{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ribbon-track{animation:none}}
+
+/* giant occasion index: editorial rows, full-size PeekPhoto */
+.occasion-index{padding-top:clamp(5rem,9vw,8rem)}
+.occasion-index h2{font-size:clamp(2.6rem,6vw,4.8rem)}
+.occasion-index .rows{border-bottom:0}
+.occasion-index .gn-occasion-row{grid-template-columns:auto 1fr auto auto;
+  gap:clamp(1rem,3vw,2.6rem);padding:clamp(2.2rem,5vw,3.6rem) clamp(1rem,3vw,2.4rem);
+  border-top:0;border-radius:28px;margin-top:1.4rem;overflow:visible}
+.occasion-index .gn-occasion-row:nth-child(1){background:var(--offwhite);
+  box-shadow:inset 0 0 0 2px var(--purple)}
+.occasion-index .gn-occasion-row:nth-child(2){background:#f6eefc}
+.occasion-index .gn-occasion-row:nth-child(3){background:var(--purple);color:var(--offwhite)}
+.occasion-index .gn-occasion-row:nth-child(4){background:var(--lilac);color:var(--purple)}
+.occasion-index .num{font-family:var(--font-head);font-style:italic;font-weight:600;
+  font-size:clamp(3rem,8vw,6rem);line-height:.85;color:transparent;
+  -webkit-text-stroke:2px var(--violet)}
+.occasion-index .gn-occasion-row:nth-child(3) .num{-webkit-text-stroke:2px var(--lilac)}
+.occasion-index h3{font-size:clamp(2.2rem,5.4vw,4.2rem)}
+.occasion-index .gn-occasion-row p{font-size:1.05rem;max-width:36rem}
+.occasion-index .gn-occasion-row:nth-child(3) .from{color:var(--lilac)}
+.occasion-index .gn-occasion-row:nth-child(3) .arrow{border-color:var(--offwhite)}
+.occ-stamp{width:92px;height:92px;flex:none}
+.occasion-index .gn-occasion-row:nth-child(odd) .occ-stamp{background:var(--violet)}
+.occasion-index .gn-occasion-row:nth-child(even) .occ-stamp{background:var(--purple)}
+.occasion-index .gn-occasion-row:nth-child(3) .occ-stamp{background:var(--lilac);color:var(--purple)}
+.occasion-index .gn-occasion-row .peek{right:12rem;width:260px;height:260px;margin-top:-130px}
+
+/* rotated review tickets */
+.reviews-band{background:var(--purple);color:var(--offwhite);overflow:hidden}
+.reviews-band .eyebrow{color:var(--lilac)}
+.reviews-band h2{color:var(--white);font-size:clamp(2.6rem,6vw,4.6rem)}
+.ev-review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3.4rem}
+.ev-review-grid .bw-review-ticket:nth-child(1){transform:rotate(-2.6deg)}
+.ev-review-grid .bw-review-ticket:nth-child(2){transform:rotate(1.8deg) translateY(1.4rem)}
+.ev-review-grid .bw-review-ticket:nth-child(3){transform:rotate(-1.2deg)}
+.ev-review-grid .big-score{font-family:var(--font-head);font-weight:600;
+  font-size:3rem;color:var(--purple);line-height:1;margin:.5rem 0}
+
+.manifesto-band{background:#f6eefc}
+.manifesto-band .manifesto{font-size:clamp(2rem,4.6vw,3.6rem)}
+.faq-band{background:var(--offwhite)}
+
+@media (max-width:1020px){
+  .ev-review-grid{grid-template-columns:1fr;max-width:560px}
+  .occ-stamp{display:none}
+  .occasion-index .gn-occasion-row{grid-template-columns:auto 1fr auto}
+}
+@media (max-width:620px){
+  .ghost-word{font-size:4.6rem;top:7rem}
+  .hero-strip{gap:.6rem}
+  .hero-strip img{border-width:3px}
+  .ribbon-cross{height:8rem}
+  .occasion-index .num{font-size:2.6rem}
+}
+
+/* Mobile pass lane 2: 360/390px. Desktop rules above untouched. */
+@media (max-width:640px){
+  .page-eventos .ghost-word{font-size:clamp(3.6rem,18vw,4.6rem);
+    top:6.5rem;max-width:100%}
+  body.page-eventos .eventos-hero h1{font-size:3rem}
+  .page-eventos .eventos-hero .page-hero-arch{transform:rotate(-1deg)}
+  .page-eventos .eventos-hero .page-hero-arch img{aspect-ratio:16/10}
+  .page-eventos .hero-strip{gap:.5rem;margin-top:1.75rem;
+    padding:0 1rem 2.5rem}
+  .page-eventos .hero-strip img{aspect-ratio:3/4;border-width:3px;
+    border-radius:14px;box-shadow:5px 5px 0 rgba(45,10,63,.9)}
+  .page-eventos .hero-strip img:nth-child(1){transform:rotate(-1.4deg)}
+  .page-eventos .hero-strip img:nth-child(2){transform:rotate(1deg)}
+  .page-eventos .hero-strip img:nth-child(3){transform:rotate(-.6deg)}
+  .page-eventos .ribbon-cross{height:7.5rem;margin:-1.6rem 0 -.5rem;
+    overflow:hidden}
+  .page-eventos .ribbon{left:-6%;width:112%;padding:.75rem 0;
+    font-size:.8rem}
+  .page-eventos .occasion-index{padding-top:4rem}
+  .page-eventos .occasion-index h2{font-size:2.35rem}
+  /* rows stack: outline numeral on its own line, copy + arrow below */
+  .page-eventos .occasion-index .gn-occasion-row{
+    grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;
+    padding:1.5rem 1.25rem;border-radius:24px;margin-top:1rem}
+  .page-eventos .occasion-index .num{grid-column:1/-1;font-size:2.2rem}
+  .page-eventos .occasion-index h3{font-size:1.85rem}
+  .page-eventos .occasion-index .gn-occasion-row p{font-size:1rem}
+  .page-eventos .occasion-index .gn-occasion-row .arrow{align-self:end}
+  .page-eventos .occasion-index .gn-occasion-row .peek{display:none}
+  .page-eventos .reviews-band h2{font-size:2.35rem}
+  .page-eventos .ev-review-grid{gap:1.25rem;margin-top:2.25rem}
+  .page-eventos .ev-review-grid .bw-review-ticket{
+    padding:1.5rem 1.25rem 1.25rem;
+    box-shadow:6px 6px 0 rgba(45,10,63,.9)}
+  .page-eventos .ev-review-grid .bw-review-ticket:nth-child(1){
+    transform:rotate(-.7deg)}
+  .page-eventos .ev-review-grid .bw-review-ticket:nth-child(2){
+    transform:rotate(.7deg)}
+  .page-eventos .ev-review-grid .bw-review-ticket:nth-child(3){
+    transform:rotate(-.5deg)}
+  .page-eventos .ev-review-grid blockquote{font-size:1rem}
+  .page-eventos .manifesto-band .manifesto{font-size:1.85rem}
+}
+
+/* Mobile overlap audit: ghost top 6.5rem (104px) sat under the
+   ~110px fixed topbar; drop to 7.75rem (124px) so it reads
+   behind the h1, clear of announce+header. Ribbon cross keeps
+   clear of hero strip via existing negative margin + overflow. */
+@media (max-width:640px){
+  .page-eventos .ghost-word{top:7.75rem}
+}
