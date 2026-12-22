@@ -115,6 +115,7 @@
   .menu-overlay.is-open .menu-item:nth-child(5) .menu-link{transition-delay:.55s}
   .menu-overlay.is-open .menu-item:nth-child(6) .menu-link{transition-delay:.60s}
   .menu-overlay.is-open .menu-item:nth-child(7) .menu-link{transition-delay:.65s}
+  .menu-overlay.is-open .menu-item:nth-child(8) .menu-link{transition-delay:.70s}
 
   /* Reservar ticket CTA (Brewora ticket-stub pattern, components.css kin) */
   .menu-book{position:relative;z-index:2;display:flex;align-items:center;

@@ -219,6 +219,7 @@ HEADER = '''<div class="topbar">
       <a href="../carta.html">Carta</a>
       <a href="../tartas.html">Tartas</a>
       <a href="../eventos.html">Eventos</a>
+      <a href="../clases.html">Clases</a>
       <a href="../hosteleria.html">Hostelería</a>
     </nav>
     <a class="logo-slot" href="../index.html" aria-label="Helardy Maison Brunch">
@@ -237,7 +238,7 @@ FOOTER = '''<footer class="site-footer">
     <div class="footer-grid">
       <nav class="footer-nav" aria-label="Pie de página">
         <a href="../carta.html">Carta</a><a href="../tartas.html">Tartas</a>
-        <a href="../eventos.html">Eventos</a><a href="../hosteleria.html">Hostelería</a>
+        <a href="../eventos.html">Eventos</a><a href="../clases.html">Clases</a><a href="../hosteleria.html">Hostelería</a>
         <a href="../visitanos.html">Visítanos</a><a href="../reservar.html">Reservar</a>
         <a href="../blog.html">Blog</a><a href="../feedback.html">Tu opinión</a>
         <a href="../legal.html">Legal</a>

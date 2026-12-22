@@ -3,7 +3,7 @@
    useState isMenuOpen -> open/close state here; GSAP timelines ->
    CSS transitions in menu.css (same ease/durations/staggers);
    shape hover handlers -> touchstart/focus/mouseenter below;
-   Escape handler kept. Markup injected so every page (11 main +
+   Escape handler kept. Markup injected so every page (12 main +
    56 blog articles) gets the menu from this one file.
    Labels carry es/en pairs and follow the EN/ES switch through
    the helardy:lang event (i18n.js); overlay is data-no-i18n so
@@ -23,6 +23,7 @@
     { href: "carta.html",       es: "Carta",       en: "Menu" },
     { href: "tartas.html",      es: "Tartas",      en: "Cakes" },
     { href: "eventos.html",     es: "Eventos",     en: "Events" },
+    { href: "clases.html",      es: "Clases",      en: "Classes" },
     { href: "hosteleria.html",  es: "Hostelería",  en: "Trade" },
     { href: "blog.html",        es: "Blog",        en: "Blog" },
     { href: "visitanos.html",   es: "Visítanos",   en: "Visit us" },
@@ -38,7 +39,8 @@
     '<path class="shape-element" d="M100 100 Q150 50, 200 100 Q250 150, 200 200 Q150 250, 100 200 Q50 150, 100 100" fill="rgba(212,179,232,.16)"/><path class="shape-element" d="M250 200 Q300 150, 350 200 Q400 250, 350 300 Q400 250, 350 300 Q300 350, 250 300 Q200 250, 250 200" fill="rgba(212,80,150,.14)"/>',
     '<line class="shape-element" x1="0" y1="100" x2="300" y2="400" stroke="rgba(212,179,232,.18)" stroke-width="30"/><line class="shape-element" x1="100" y1="0" x2="400" y2="300" stroke="rgba(150,90,200,.16)" stroke-width="25"/><line class="shape-element" x1="200" y1="0" x2="400" y2="200" stroke="rgba(212,80,150,.14)" stroke-width="20"/>',
     '<circle class="shape-element" cx="200" cy="200" r="150" fill="none" stroke="rgba(212,179,232,.20)" stroke-width="34"/><circle class="shape-element" cx="200" cy="200" r="92" fill="none" stroke="rgba(212,80,150,.16)" stroke-width="26"/><circle class="shape-element" cx="200" cy="200" r="40" fill="rgba(212,179,232,.22)"/>',
-    '<path class="shape-element" d="M60 340 Q200 60, 340 340" stroke="rgba(212,179,232,.22)" stroke-width="42" fill="none"/><path class="shape-element" d="M120 340 Q200 150, 280 340" stroke="rgba(150,90,200,.20)" stroke-width="30" fill="none"/><circle class="shape-element" cx="200" cy="120" r="26" fill="rgba(212,80,150,.30)"/>'
+    '<path class="shape-element" d="M60 340 Q200 60, 340 340" stroke="rgba(212,179,232,.22)" stroke-width="42" fill="none"/><path class="shape-element" d="M120 340 Q200 150, 280 340" stroke="rgba(150,90,200,.20)" stroke-width="30" fill="none"/><circle class="shape-element" cx="200" cy="120" r="26" fill="rgba(212,80,150,.30)"/>',
+    '<path class="shape-element" d="M200 60 L340 320 L60 320 Z" fill="none" stroke="rgba(212,179,232,.18)" stroke-width="30"/><circle class="shape-element" cx="200" cy="240" r="46" fill="rgba(212,80,150,.16)"/>'
   ];
 
   var lang = "es";

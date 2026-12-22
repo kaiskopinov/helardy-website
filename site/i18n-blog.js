@@ -12,6 +12,7 @@
   "Carta": "Menu",
   "Tartas": "Cakes",
   "Eventos": "Events",
+  "Clases": "Classes",
   "Hostelería": "Trade / B2B",
   "Reservar mesa": "Book a table",
   "Reservar": "Book",

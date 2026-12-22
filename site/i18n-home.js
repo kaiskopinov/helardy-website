@@ -12,6 +12,7 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Carta": "Menu",
   "Tartas": "Cakes",
   "Eventos": "Events",
+  "Clases": "Classes",
   "Hostelería": "Trade",
   "Reservar mesa": "Book a table",
   "Reservar mesa →": "Book a table →",
@@ -635,4 +636,115 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Menú": "Menu",
   "Cerrar": "Close",
   "4,8 ★ · 808 reseñas": "4.8 ★ · 808 reviews"
+});
+
+/* tartas B2C VSL sections (22 Dec 2026) */
+Object.assign(window.HELARDY_I18N, {
+  "Una tarta": "A cake that is",
+  "preciosa y riquísima": "beautiful and delicious",
+  "para tus invitados": "for your guests",
+  "Hecha a mano en Salamanca. Enteras de 35 a 60 €. Lista en 2–3 días.":
+    "Handmade in Salamanca. Whole cakes €35 to €60. Ready in 2–3 days.",
+  "35–60 €": "€35–60",
+  "6,90 €": "€6.90",
+  "El problema": "The problem",
+  "La tarta se corta": "The cake gets cut",
+  "delante de todos": "in front of everyone",
+  "Un fallo se ve en la mesa. Por eso da miedo encargar.":
+    "One mistake shows at the table. That is why ordering feels scary.",
+  "¿Para cuántas personas alcanza?": "How many people does it feed?",
+  "Las tiendas hablan de raciones. Tú cuentas invitados. Nadie quiere quedarse corto.":
+    "Shops talk about servings. You count guests. Nobody wants to run short.",
+  "Preciosa pero seca": "Beautiful but dry",
+  "La foto sale perfecta. El primer bocado decepciona. Los invitados dejan su trozo.":
+    "The photo looks perfect. The first bite lets you down. Guests leave their slice.",
+  "Llega tarde o dañada": "It arrives late or damaged",
+  "La fiesta empieza sin tarta. O la tarta llega movida. Ya no hay arreglo.":
+    "The party starts with no cake. Or the cake arrives shifted. There is no fix then.",
+  "Nombre o logo mal": "Wrong name or logo",
+  "Una letra mal se ve en cada foto. Un logo mal se ve en toda la oficina.":
+    "One wrong letter shows in every photo. A wrong logo shows across the office.",
+  "Un niño con alergia": "A child with an allergy",
+  "Ningún niño quiere mirar. Cada familia necesita una respuesta clara. Sin promesas falsas.":
+    "No child wants to just watch. Every family needs a clear answer. No false promises.",
+  "Pregunta por personas y alergias en WhatsApp. Te lo confirmamos por escrito.":
+    "Ask about guests and allergies on WhatsApp. We confirm it in writing.",
+  "El resultado": "The result",
+  "Preciosa y riquísima.": "Beautiful and delicious.",
+  "Jugosa por dentro.": "Moist inside.",
+  "Quieres invitados contentos. Quieres que repitan. Quieres cero miedo al cortar.":
+    "You want happy guests. You want them to have seconds. You want zero fear at the cut.",
+  "Cómo funciona": "How it works",
+  "Tú cuentas personas.": "You count people.",
+  "Nosotros hacemos la tarta.": "We make the cake.",
+  "Dinos la fecha y tus invitados. Confirmamos tamaño y precio por WhatsApp. La hacemos a mano en Salamanca.":
+    "Tell us the date and your guests. We confirm size and price on WhatsApp. We make it by hand in Salamanca.",
+  "La prueba": "The proof",
+  "La gente ya": "People already",
+  "nos conoce": "know us",
+  "4,8": "4.8",
+  "estrellas en Google": "stars on Google",
+  "reseñas en Google": "Google reviews",
+  "menciones a las tartas en reseñas": "cake mentions in reviews",
+  "La casa está en Conde de Peñalver 29.":
+    "The house is at Conde de Peñalver 29.",
+  "Qué incluye": "What you get",
+  "Todo claro": "All clear",
+  "antes de encargar": "before you order",
+  "Tarta entera de 35 a 60 €": "Whole cake from €35 to €60",
+  "El precio final se confirma por WhatsApp.":
+    "The final price is confirmed on WhatsApp.",
+  "Hecha a mano en Salamanca": "Handmade in Salamanca",
+  "Obrador propio en Conde de Peñalver 29.":
+    "Our own bakery at Conde de Peñalver 29.",
+  "Lista en 2–3 días": "Ready in 2–3 days",
+  "Bodas y comuniones piden más tiempo.":
+    "Weddings and communions need more time.",
+  "Tu mensaje en la tarta": "Your message on the cake",
+  "Escríbelo en el constructor.": "Write it in the builder.",
+  "Recogida gratis en tienda": "Free pickup in store",
+  "Recoge en Conde de Peñalver 29.": "Pick up at Conde de Peñalver 29.",
+  "Entrega en Madrid por 6,90 €": "Madrid delivery for €6.90",
+  "Gratis desde 60 € de pedido.": "Free on orders from €60.",
+  "Personas y alergias por escrito": "Guests and allergies in writing",
+  "Pregunta en WhatsApp antes de encargar. Confirmamos tu caso por escrito.":
+    "Ask on WhatsApp before you order. We confirm your case in writing.",
+  "Logo de empresa por WhatsApp": "Company logo via WhatsApp",
+  "Pregunta precio y tamaño en WhatsApp. Confirmamos todo por escrito.":
+    "Ask price and size on WhatsApp. We confirm everything in writing.",
+  "Los pasos": "The steps",
+  "Encarga en": "Order in",
+  "cinco pasos": "five steps",
+  "Cuenta tus invitados": "Count your guests",
+  "Dinos cuántas personas vienen.": "Tell us how many people are coming.",
+  "Elige tu tarta": "Choose your cake",
+  "Usa el constructor de abajo.": "Use the builder below.",
+  "Envía la consulta": "Send the enquiry",
+  "Tu tarta viaja escrita en WhatsApp.":
+    "Your cake travels written in WhatsApp.",
+  "Confirma por escrito": "Confirm in writing",
+  "Precio final y hora quedan claros.":
+    "Final price and time stay clear.",
+  "Recoge o recibe": "Pick up or receive",
+  "Recogida gratis o entrega en Madrid.":
+    "Free pickup or delivery in Madrid.",
+  "¿Para cuántas personas alcanza cada tarta?":
+    "How many people does each cake feed?",
+  "Dinos cuántos invitados tienes. Te confirmamos el tamaño por WhatsApp. Queda por escrito antes de encargar.":
+    "Tell us how many guests you have. We confirm the size on WhatsApp. It stays in writing before you order.",
+  "¿Hacéis tartas para alergias?": "Do you make cakes for allergies?",
+  "Pregunta por tu caso en WhatsApp. Te respondemos con claridad y por escrito. No prometemos lo que no podemos cumplir.":
+    "Ask about your case on WhatsApp. We answer clearly and in writing. We do not promise what we cannot do.",
+  "¿Podéis poner el logo de mi empresa?":
+    "Can you put my company logo on it?",
+  "Cuéntanos tu idea en WhatsApp. Confirmamos tamaño y precio por escrito.":
+    "Tell us your idea on WhatsApp. We confirm size and price in writing.",
+  "Tu turno": "Your turn",
+  "¿Cuántos invitados tienes?": "How many guests do you have?",
+  "Escríbenos la fecha y las personas. Te confirmamos tamaño y precio por escrito.":
+    "Write us the date and the people. We confirm size and price in writing.",
+  "Encargar por WhatsApp": "Order on WhatsApp",
+  "Construir mi tarta": "Build my cake",
+  "Tartas enteras 35–60 € · Lista en 2–3 días":
+    "Whole cakes €35–60 · Ready in 2–3 days"
 });

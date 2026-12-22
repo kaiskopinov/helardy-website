@@ -14,6 +14,7 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Carta": "Menu",
   "Tartas": "Cakes",
   "Eventos": "Events",
+  "Clases": "Classes",
   "Hostelería": "Trade",
   "Reservar mesa": "Book a table",
   "Helardy, maison brunch, Salamanca": "Helardy, maison brunch, Salamanca",
@@ -591,4 +592,128 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Menú": "Menu",
   "Cerrar": "Close",
   "4,8 ★ · 808 reseñas": "4.8 ★ · 808 reviews"
+});
+
+/* ---- eventos B2C VSL upgrade (22 Dec 2026, appended only) ---- */
+window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
+  "Cumpleaños, eventos de empresa, baby showers, comuniones y celebraciones privadas en Helardy Maison Brunch, Conde de Peñalver 29, Salamanca, Madrid. Dinos fecha y personas por WhatsApp y pide precio por persona y mínimo por escrito.":
+    "Birthdays, corporate events, baby showers, communions and private celebrations at Helardy Maison Brunch, Conde de Peñalver 29, Salamanca, Madrid. Tell us your date and guest count on WhatsApp and ask for the price per person and minimum in writing.",
+  "Cumpleaños · Empresa · Baby shower": "Birthdays · Corporate · Baby shower",
+  "Celebra con tu grupo": "Celebrate with your group",
+  "en Salamanca": "in Salamanca",
+  "Tu grupo es pequeño. Tu plan es claro. Dinos fecha y personas por WhatsApp. Pide precio por persona y mínimo por escrito. Decide con el total delante.":
+    "Your group is small. Your plan is clear. Tell us your date and guest count on WhatsApp. Ask for the price per person and the minimum in writing. Decide with the total in front of you.",
+  "Rellenar el formulario": "Fill in the form",
+  "Precio y mínimo no están en esta página. Pregúntalos en tu primer mensaje.":
+    "Price and minimum are not on this page. Ask for both in your first message.",
+  "El problema": "The problem",
+  "Celebrar no pide": "Celebrating should not mean",
+  "rogar precios": "begging for prices",
+  "Esto pasa antes de comer. Pasa en casi cada sitio. Por eso tu primer mensaje pide respuestas claras.":
+    "This happens before anyone eats. It happens at almost every place. That is why your first message asks for clear answers.",
+  "Rogar el precio": "Begging for the price",
+  "Pides precio y te dan una llamada. Pides otra vez y te da vergüenza. Sin precio no hay presupuesto.":
+    "You ask for a price and get a call. You ask again and feel embarrassed. With no price there is no budget.",
+  "El mínimo te descarta": "The minimum discards you",
+  "Tu grupo es pequeño. El mínimo llega tarde. El sitio queda descartado.":
+    "Your group is small. The minimum shows up late. The place gets crossed off.",
+  "Extras después": "Extras after",
+  "El precio parece cerrado. Luego llega el IVA. Luego llega el camarero. Luego llega el montaje.":
+    "The price looks closed. Then VAT arrives. Then the waiter arrives. Then setup arrives.",
+  "Pagar sillas vacías": "Paying for empty chairs",
+  "Confirmas personas antes de tiempo. Alguien falla el último día. Pagas menús de gente ausente.":
+    "You confirm guest numbers early. Someone drops out on the last day. You pay for menus for people who never came.",
+  "Postre triste": "Sad dessert",
+  "Tu invitado con alergia mira la mesa. Su plato llega distinto. Su postre no es postre.":
+    "Your guest with an allergy watches the table. Their plate looks different. Their dessert is not dessert.",
+  "Empezar sin mapa": "Starting with no map",
+  "Escribes a cinco sitios. Cada uno pide otra cosa. Nadie te da el total.":
+    "You write to five places. Each one asks for something else. Nobody gives you the total.",
+  "Tú celebras.": "You celebrate.",
+  "Tu grupo come.": "Your group eats.",
+  "El resultado que buscas es simple. Lo lees en cuatro líneas.":
+    "The result you want is simple. Read it in four lines.",
+  "Sabes el total antes de decidir.": "You know the total before you decide.",
+  "Tu grupo pequeño tiene plan propio.": "Your small group gets its own plan.",
+  "Cada invitado tiene postre de verdad.": "Every guest gets a proper dessert.",
+  "Tú disfrutas tu propia fiesta.": "You enjoy your own party.",
+  "En Conde de Peñalver 29 o en tu casa. Cocina propia. Gelato propio. Sala propia. Elige tu forma y cuéntanos fecha y personas.":
+    "At Conde de Peñalver 29 or at your home. Our own kitchen. Our own gelato. Our own room. Pick your way and tell us your date and guest count.",
+  "Qué pides": "What you ask for",
+  "Ocho respuestas": "Eight answers",
+  "por escrito": "in writing",
+  "Nada de esto se promete en esta página. Pide cada respuesta por escrito en tu chat.":
+    "None of this is promised on this page. Ask for each answer in writing in your chat.",
+  "Precio por persona": "Price per person",
+  "Pídelo cerrado. Pídelo por escrito.":
+    "Ask for it closed. Ask for it in writing.",
+  "IVA claro": "VAT made clear",
+  "Pregunta si el IVA va dentro. Pide la respuesta en el mismo mensaje.":
+    "Ask if VAT sits inside the price. Ask for the answer in the same message.",
+  "Mínimo claro": "Minimum made clear",
+  "Pregunta el mínimo de personas. Pregúntalo antes de elegir menú.":
+    "Ask for the minimum guest count. Ask before you pick a menu.",
+  "Extras con precio": "Extras with prices",
+  "Montaje y camarero pueden costar aparte. Pide cada extra con su precio.":
+    "Setup and waiter can cost extra. Ask for each extra with its price.",
+  "Personas de fallo": "No-show margin",
+  "Pregunta cuántas personas de fallo perdonan. Pide ese número por escrito.":
+    "Ask how many no-shows get forgiven. Ask for that number in writing.",
+  "Postre para alergias": "Dessert for allergies",
+  "Cuenta la alergia al reservar. Pide un postre en condiciones para ese invitado.":
+    "Share the allergy when you book. Ask for a proper dessert for that guest.",
+  "Tarta y gelato": "Cake and gelato",
+  "Tarta de obrador y carrito de helados. Más de 20 sabores de gelato artesano.":
+    "Bakery cake and a gelato cart. More than 20 artisan gelato flavours.",
+  "Factura de empresa": "Company invoice",
+  "¿Es plan de empresa? Pide factura a nombre de la empresa.":
+    "Is it a company plan? Ask for an invoice in the company name.",
+  "Cinco pasos,": "Five steps,",
+  "un chat": "one chat",
+  "Elige tu forma": "Pick your way",
+  "Cumpleaños, empresa, clases o plan privado.":
+    "Birthday, corporate, classes or a private plan.",
+  "Dinos fecha y personas": "Tell us date and guests",
+  "Por el formulario o por WhatsApp directo.":
+    "Through the form or straight on WhatsApp.",
+  "Haz las preguntas": "Ask the questions",
+  "Precio, IVA, mínimo y extras. Personas de fallo y alergias también.":
+    "Price, VAT, minimum and extras. No-show margin and allergies too.",
+  "Mira el total": "Look at the total",
+  "Decide con los números delante. Sin sorpresas después.":
+    "Decide with the numbers in front of you. No surprises after.",
+  "Guarda tu fecha": "Save your date",
+  "Confirma disponibilidad en el mismo chat.":
+    "Confirm availability in the same chat.",
+  "¿Cuánto cuesta?": "How much does it cost?",
+  "El precio no está publicado aquí. Dinos fecha y personas por WhatsApp. Pide precio por persona cerrado y por escrito.":
+    "The price is not published here. Tell us your date and guest count on WhatsApp. Ask for a closed price per person in writing.",
+  "¿Hay mínimo de personas?": "Is there a minimum guest count?",
+  "Pregúntalo en tu primer mensaje. Pide el mínimo por escrito antes de decidir.":
+    "Ask in your first message. Ask for the minimum in writing before you decide.",
+  "¿El IVA va dentro?": "Is VAT included?",
+  "Pregunta si el precio lleva IVA incluido. Pide extras con precio en el mismo mensaje.":
+    "Ask if the price includes VAT. Ask for extras with prices in the same message.",
+  "¿Y si falla gente?": "What if people drop out?",
+  "Pregunta por las personas de fallo. Pide cuántas perdonan y déjalo por escrito.":
+    "Ask about the no-show margin. Ask how many get forgiven and get it in writing.",
+  "¿Y un invitado con alergia?": "What about a guest with an allergy?",
+  "Cuéntanos la alergia al reservar. Pide un postre en condiciones para ese invitado.":
+    "Tell us the allergy when you book. Ask for a proper dessert for that guest.",
+  "Tu primer mensaje": "Your first message",
+  "Fecha y personas.": "Date and guests.",
+  "Nada más.": "Nothing else.",
+  "Rellena el formulario. El mensaje se abre en WhatsApp. Tú pulsas enviar.":
+    "Fill in the form. The message opens in WhatsApp. You press send.",
+  "Tipo de celebración": "Type of celebration",
+  "Elige tu celebración": "Pick your celebration",
+  "Baby shower": "Baby shower",
+  "Comuniones": "Communions",
+  "Fecha": "Date",
+  "Cuántos venís": "How many are coming",
+  "Alergias, tarta, carrito de helados, dudas…":
+    "Allergies, cake, gelato cart, questions…",
+  "Preguntar por WhatsApp": "Ask on WhatsApp",
+  "Se ha abierto WhatsApp con tu mensaje escrito. Pulsa enviar en el chat y seguimos allí. Si no se ha abierto,":
+    "WhatsApp has opened with your message written out. Press send in the chat and we will continue there. If it did not open,"
 });

@@ -475,3 +475,60 @@
     width:min(320px,92%);margin-top:-2.6rem;transform:rotate(2deg)}
   .cakes-hero .hero-inner{padding-bottom:3.2rem}
 }
+
+/* ===== B2C VSL sections (22 Dec 2026) — Ganache theatre kept:
+   purple/cream, receipt-dashed cards, mono ranks, arch radii. */
+.hero-proof{font-family:var(--font-mono);font-size:.8rem;letter-spacing:.08em;
+  color:var(--lilac);margin-top:1.1rem}
+.vsl-result,.vsl-how{padding-bottom:0}
+.vsl-grid{display:grid;gap:1.1rem;margin-top:2.6rem}
+.vsl-grid--pains{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vsl-grid--get{grid-template-columns:repeat(4,minmax(0,1fr))}
+.vsl-card{background:var(--white);border:1px dashed var(--lilac);
+  border-radius:24px 24px 24px 6px;padding:1.4rem 1.3rem;
+  box-shadow:6px 6px 0 rgba(74,26,107,.12);min-width:0}
+.vsl-card:nth-child(even){transform:rotate(.6deg)}
+.vsl-card h3{font-size:1.3rem;color:var(--purple);margin:.3rem 0 .55rem}
+.vsl-card p{font-size:.96rem;opacity:.88;overflow-wrap:break-word}
+.vsl-rank{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.16em;
+  color:var(--violet)}
+.vsl-gate{font-family:var(--font-mono);font-size:.85rem;color:var(--violet);
+  margin-top:1.8rem;border-top:1px dashed var(--lilac);padding-top:1.1rem}
+.vsl-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:1.1rem;margin-top:2.6rem}
+.vsl-stat{border:1px dashed rgba(212,179,232,.55);
+  border-radius:999px 999px 24px 24px;padding:2rem 1rem 1.6rem;
+  text-align:center;min-width:0}
+.vsl-num{font-family:var(--font-head);font-weight:600;
+  font-size:clamp(2.4rem,6vw,4rem);line-height:1;color:var(--white)}
+.vsl-lab{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--lilac);margin-top:.7rem}
+.vsl-proof-note{font-family:var(--font-mono);font-size:.85rem;
+  color:var(--lilac);margin-top:1.8rem}
+.vsl-steplist{list-style:none;padding:0;display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));gap:1.1rem;margin-top:2.6rem}
+.vsl-steplist li{background:var(--white);border:1px dashed var(--lilac);
+  border-radius:6px 24px 24px 24px;padding:1.3rem 1.15rem;min-width:0}
+.vsl-steplist h3{font-size:1.18rem;color:var(--purple);margin:.3rem 0 .5rem}
+.vsl-steplist p{font-size:.94rem;opacity:.88;overflow-wrap:break-word}
+.vsl-closing-inner{text-align:center}
+.vsl-closing .lede{margin-left:auto;margin-right:auto}
+.vsl-closing-cta{justify-content:center}
+.vsl-closing-cta .bw-ticket-btn{min-height:52px}
+.vsl-closing-note{font-family:var(--font-mono);font-size:.85rem;
+  color:var(--lilac);margin-top:1.6rem}
+@media (max-width:980px){
+  .vsl-grid--get{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vsl-steplist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vsl-steplist li:last-child{grid-column:1/-1}
+}
+@media (max-width:720px){
+  .vsl-grid--pains{grid-template-columns:minmax(0,1fr)}
+  .vsl-card:nth-child(even){transform:none}
+  .vsl-stats{grid-template-columns:minmax(0,1fr)}
+  .vsl-stat{border-radius:24px;padding:1.5rem 1rem}
+}
+@media (max-width:430px){
+  .vsl-grid--get,.vsl-steplist{grid-template-columns:minmax(0,1fr)}
+  .vsl-closing-cta .bw-ticket-btn{width:100%;justify-content:center}
+}
