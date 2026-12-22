@@ -729,6 +729,6 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Dulces para llevar a casa": "Sweets to take home",
   "Salón de Helardy con mesas para un grupo": "The Helardy dining room with tables for a group",
   "El salón listo para tu grupo": "The dining room ready for your group",
-  "Invitados en una mesa junto a la pared con el logo de Helardy": "Guests at a table by the wall with the Helardy logo",
-  "Invitados junto a la pared de Helardy": "Guests by the Helardy wall",
+  "Banco rosa y mesas de Helardy junto a la entrada": "Pink banquette and Helardy tables by the entrance",
+  "El banco rosa para tu grupo": "The pink banquette for your group",
 });
