@@ -729,6 +729,13 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Dulces para llevar a casa": "Sweets to take home",
   "Salón de Helardy con mesas para un grupo": "The Helardy dining room with tables for a group",
   "El salón listo para tu grupo": "The dining room ready for your group",
+  "Mostrador y vitrina de Helardy con mesas al fondo": "The Helardy counter and pastry case with tables behind",
+  "La vitrina lista para tu grupo": "The pastry case ready for your group",
+  "Entrada de Helardy en Salamanca con su cartel en la calle": "The Helardy entrance in Salamanca with its sign on the street",
+  "La entrada en pleno Salamanca": "The entrance right in Salamanca",
+  "Manos del equipo con una bebida de Helardy": "Team hands holding a Helardy drink",
+  "Vitrina de croissants y dulces de Helardy": "The Helardy case of croissants and sweets",
+  "Dulces de la vitrina para compartir": "Sweets from the case to share",
   "Banco rosa y mesas de Helardy junto a la entrada": "Pink banquette and Helardy tables by the entrance",
   "El banco rosa para tu grupo": "The pink banquette for your group",
 });

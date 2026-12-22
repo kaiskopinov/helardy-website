@@ -282,6 +282,8 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
   "Croissants recién hechos en la tabla": "Fresh croissants on the board",
   "Manos con un tarro de gelato y una cuchara": "Hands with a jar of gelato and a spoon",
   "Gelato a cucharadas": "Gelato by the spoonful",
+  "Vitrina de croissants y dulces de Helardy": "The Helardy case of croissants and sweets",
+  "La vitrina del obrador": "The bakery case",
   "Croissant de chocolate sobre una tabla": "Chocolate croissant on a board",
   "Croissant de chocolate al salir del horno": "Chocolate croissant fresh from the oven",
   "Croissant de caramelo sobre una tabla": "Caramel croissant on a board",
