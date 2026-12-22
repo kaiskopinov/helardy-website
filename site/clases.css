@@ -166,3 +166,20 @@
   .gate-ticket dl div{flex-direction:column;gap:.15rem}
   .gate-ticket dd{text-align:left}
 }
+
+/* gallery: hands and cooking — 3 cols desktop, 2 cols phone */
+.page-clases .cl-gallery-band{background:var(--offwhite);overflow-x:clip}
+.page-clases .cl-gallery-band h2{font-size:clamp(2.4rem,5.5vw,4.2rem)}
+.page-clases .cl-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:1.4rem;margin-top:2.8rem;max-width:100%}
+.page-clases .cl-gallery-item{margin:0;min-width:0;max-width:100%}
+.page-clases .cl-gallery-item img{display:block;width:100%;max-width:100%;
+  aspect-ratio:4/5;object-fit:cover;border:2px solid var(--purple);
+  border-radius:999px 999px 20px 20px;box-shadow:7px 7px 0 var(--lilac)}
+.page-clases .cl-gallery-item figcaption{padding:.75rem .4rem 0;text-align:center;
+  font-weight:600;line-height:1.45;color:var(--purple);overflow-wrap:break-word}
+@media (max-width:640px){
+  .page-clases .cl-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .8rem;margin-top:2rem}
+  .page-clases .cl-gallery-item img{box-shadow:4px 4px 0 var(--lilac)}
+  .page-clases .cl-gallery-item figcaption{font-size:.92rem;padding-top:.6rem}
+}

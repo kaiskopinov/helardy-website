@@ -715,5 +715,20 @@ window.HELARDY_I18N = Object.assign(window.HELARDY_I18N || {}, {
     "Allergies, cake, gelato cart, questions…",
   "Preguntar por WhatsApp": "Ask on WhatsApp",
   "Se ha abierto WhatsApp con tu mensaje escrito. Pulsa enviar en el chat y seguimos allí. Si no se ha abierto,":
-    "WhatsApp has opened with your message written out. Press send in the chat and we will continue there. If it did not open,"
+    "WhatsApp has opened with your message written out. Press send in the chat and we will continue there. If it did not open,",
+  "Galería": "Gallery",
+  "Así se celebra aquí": "This is how we celebrate here",
+  "Mesas con gente. Dulces en la mano. Así se ve un plan en Helardy.": "Tables full of people. Sweets in hand. This is what a plan at Helardy looks like.",
+  "Manos sobre una mesa de brunch en Helardy": "Hands over a brunch table at Helardy",
+  "La mesa puesta y las manos al brunch": "The table is set and hands reach for brunch",
+  "Invitada comiendo en una mesa de Helardy": "A guest eating at a table at Helardy",
+  "Comer sin prisa con tu grupo": "Eat with your group, with no rush",
+  "Mano con una bebida en Helardy": "A hand holding a drink at Helardy",
+  "El primer brindis de la mesa": "The first toast at the table",
+  "Invitada con una caja de dulces de Helardy": "A guest with a box of sweets from Helardy",
+  "Dulces para llevar a casa": "Sweets to take home",
+  "Salón de Helardy con mesas para un grupo": "The Helardy dining room with tables for a group",
+  "El salón listo para tu grupo": "The dining room ready for your group",
+  "Invitados en una mesa junto a la pared con el logo de Helardy": "Guests at a table by the wall with the Helardy logo",
+  "Invitados junto a la pared de Helardy": "Guests by the Helardy wall",
 });
