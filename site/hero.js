@@ -86,20 +86,42 @@
   }
 
   if (video && !reduced) {
-    video.addEventListener("loadedmetadata", function () {
+    /* Race fix (Kai, 22 Dec 2026): video sits high in the page with
+       preload="auto" while this script runs at end of body, so
+       loadedmetadata often fired BEFORE the listener attached and
+       the photo slideshow ran forever. Check readyState now, listen
+       to every readiness event, and force the load with a muted
+       play/pause (iOS ignores preload without it). */
+    var activate = function () {
       duration = video.duration || 0;
-      if (duration > 0) {
+      if (duration > 0 && !videoReady) {
         videoReady = true;
         track.classList.add("has-video");
         video.pause();
         onScroll();
       }
-    });
+    };
+    video.addEventListener("loadedmetadata", activate);
+    video.addEventListener("loadeddata", activate);
+    video.addEventListener("canplay", activate);
     video.addEventListener("error", function () {
       videoReady = false;
       track.classList.remove("has-video");
       onScroll();
     }, true);
+    if (video.readyState >= 1) activate();
+    else {
+      try { video.load(); } catch (e) { /* no-op */ }
+      var kick = function () {
+        if (videoReady) return;
+        var p = video.play();
+        if (p && p.then) p.then(function () { activate(); video.pause(); })
+          .catch(function () { /* autoplay refused; metadata path stays */ });
+      };
+      kick();
+      window.addEventListener("touchstart", kick, { once: true, passive: true });
+      window.addEventListener("scroll", kick, { once: true, passive: true });
+    }
   }
 
   window.addEventListener("scroll", onScroll, { passive: true });
