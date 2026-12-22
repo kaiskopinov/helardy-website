@@ -250,7 +250,7 @@ Object.assign(window.HELARDY_I18N, {
   "Gelato": "Gelato",
   "135 menciones en reseñas · lo más amado": "135 review mentions · the most loved",
   "Pistacho 26 · croissant 25 · tartas 17 menciones": "Pistachio 26 · croissant 25 · tarts 17 mentions",
-  "Huevos Benedict · 15 menciones en reseñas": "Eggs Benedict · 15 review mentions",
+  "Brunch todo el día · sin prisas": "All-day brunch · no rush",
   "Los Benedict abren · 15 menciones en reseñas": "Benedict leads · 15 review mentions",
   "Café de especialidad · para acompañar": "Specialty coffee · to go with it",
   "Famoso": "Famous",

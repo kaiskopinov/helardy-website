@@ -24,7 +24,7 @@
 {"@context":"https://schema.org","@type":"Menu","name":"Carta Helardy Maison Brunch",
 "inLanguage":"es","hasMenuSection":[
 {"@type":"MenuSection","name":"Gelato"},{"@type":"MenuSection","name":"Dulce"},
-{"@type":"MenuSection","name":"Brunch"},{"@type":"MenuSection","name":"Croasts y huevos"},
+{"@type":"MenuSection","name":"Croasts y huevos"},{"@type":"MenuSection","name":"Brunch"},
 {"@type":"MenuSection","name":"Café y bebidas"}]}
 </script>
 <link rel="stylesheet" href="menu.css">
@@ -100,7 +100,7 @@
 
   <!-- Brewora menu system: sticky category pill bar -->
   <nav class="cat-bar" aria-label="Categorías de la carta">
-    <div class="wrap cat-pills"><a href="#gelato">Gelato</a><a href="#dulce">Dulce</a><a href="#brunch">Brunch</a><a href="#croasts">Croasts y huevos</a><a href="#cafe">Café y bebidas</a></div>
+    <div class="wrap cat-pills"><a href="#gelato">Gelato</a><a href="#dulce">Dulce</a><a href="#croasts">Croasts y huevos</a><a href="#brunch">Brunch</a><a href="#cafe">Café y bebidas</a></div>
   </nav>
 
   <section class="menu-panel panel--gelato" id="gelato">
@@ -157,14 +157,44 @@
     </div>
       <div class="wrap panel-book"><a class="bw-ticket-btn bw-ticket-btn--dark panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
   </section>
+  <section class="menu-panel menu-panel--purple panel--flip panel--croasts" id="croasts">
+    <span class="ghost-word ghost-word--light" aria-hidden="true">HUEVOS</span>
+    <div class="wrap menu-grid">
+      <div class="menu-side">
+        <p class="eyebrow eyebrow--light">03 · Carta</p>
+        <h2>Croasts y huevos</h2>
+        <p class="lede">Huevos Benedict primero. Las reseñas mandan.</p>
+        <p class="fame-note">Los Benedict abren · 15 menciones en reseñas</p>
+        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=1000" alt="Croissant de aguacate con huevo poché" loading="lazy"></div>
+      </div>
+      <div class="menu-list">
+        <div class="menu-row"><span class="item">Huevos Benedict Trufados con Jamón Ibérico<span class="tag">Famoso</span></span><span class="dots"></span><span class="val">15,50 €</span></div>
+        <div class="menu-row"><span class="item">Avocado Croast<span class="note">Extra salmón +3 € · jamón ibérico +4 €</span></span><span class="dots"></span><span class="val">9,50 €</span></div>
+        <div class="menu-row"><span class="item">Salmón Croast</span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Croissant Benedict de Salmón</span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Croissant Benedict de Jamón Ibérico</span><span class="dots"></span><span class="val">12,90 €</span></div>
+        <div class="menu-row"><span class="item">Huevos Florentine</span><span class="dots"></span><span class="val">11,60 €</span></div>
+        <div class="menu-row"><span class="item">Huevos Turcos</span><span class="dots"></span><span class="val">11,50 €</span></div>
+        <div class="menu-row"><span class="item">Shakshuka</span><span class="dots"></span><span class="val">13,50 €</span></div>
+        <div class="menu-row"><span class="item">Croissant César de Pollo</span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Croissant de Setas Portobello y Trufa</span><span class="dots"></span><span class="val">14,90 €</span></div>
+        <div class="menu-row"><span class="item">Sándwich de Pastrami en pan croissant</span><span class="dots"></span><span class="val">13,90 €</span></div>
+        <div class="menu-row"><span class="item">Sándwich de Pollo al Pesto en pan croissant</span><span class="dots"></span><span class="val">12,90 €</span></div>
+        <div class="menu-row"><span class="item">Sándwich de Jamón, Brie y Miel en pan croissant<span class="note">Extra patatas +3 €</span></span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Helardy Burger</span><span class="dots"></span><span class="val">13,50 €</span></div>
+        <div class="menu-row"><span class="item">Milanesa de Ternera</span><span class="dots"></span><span class="val">12,90 €</span></div>
+      </div>
+    </div>
+      <div class="wrap panel-book"><a class="bw-ticket-btn panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
+  </section>
   <section class="menu-panel panel--brunch" id="brunch">
     <span class="ghost-word" aria-hidden="true">BRUNCH</span>
     <div class="wrap menu-grid">
       <div class="menu-side">
-        <p class="eyebrow">03 · Carta</p>
+        <p class="eyebrow">04 · Carta</p>
         <h2>Brunch</h2>
         <p class="lede">El ritual completo, sin prisas.</p>
-        <p class="fame-note">Huevos Benedict · 15 menciones en reseñas</p>
+        <p class="fame-note">Brunch todo el día · sin prisas</p>
         <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-61_Large_64aa098e-4f8a-4410-95f9-cbb40926310d.jpg?width=1000" alt="Pancakes XL con frutos rojos" loading="lazy"></div>
         <!-- Brewora canvas: Route Ticket. Two stops, dashed route
              line, perforated stub. Canvas recreation. -->
@@ -191,36 +221,6 @@
       </div>
     </div>
       <div class="wrap panel-book"><a class="bw-ticket-btn bw-ticket-btn--dark panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
-  </section>
-  <section class="menu-panel menu-panel--purple panel--flip panel--croasts" id="croasts">
-    <span class="ghost-word ghost-word--light" aria-hidden="true">HUEVOS</span>
-    <div class="wrap menu-grid">
-      <div class="menu-side">
-        <p class="eyebrow eyebrow--light">04 · Carta</p>
-        <h2>Croasts y huevos</h2>
-        <p class="lede">Huevos Benedict primero. Las reseñas mandan.</p>
-        <p class="fame-note">Los Benedict abren · 15 menciones en reseñas</p>
-        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=1000" alt="Croissant de aguacate con huevo poché" loading="lazy"></div>
-      </div>
-      <div class="menu-list">
-        <div class="menu-row"><span class="item">Huevos Benedict Trufados con Jamón Ibérico<span class="tag">Famoso</span></span><span class="dots"></span><span class="val">15,50 €</span></div>
-        <div class="menu-row"><span class="item">Avocado Croast<span class="note">Extra salmón +3 € · jamón ibérico +4 €</span></span><span class="dots"></span><span class="val">9,50 €</span></div>
-        <div class="menu-row"><span class="item">Salmón Croast</span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Croissant Benedict de Salmón</span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Croissant Benedict de Jamón Ibérico</span><span class="dots"></span><span class="val">12,90 €</span></div>
-        <div class="menu-row"><span class="item">Huevos Florentine</span><span class="dots"></span><span class="val">11,60 €</span></div>
-        <div class="menu-row"><span class="item">Huevos Turcos</span><span class="dots"></span><span class="val">11,50 €</span></div>
-        <div class="menu-row"><span class="item">Shakshuka</span><span class="dots"></span><span class="val">13,50 €</span></div>
-        <div class="menu-row"><span class="item">Croissant César de Pollo</span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Croissant de Setas Portobello y Trufa</span><span class="dots"></span><span class="val">14,90 €</span></div>
-        <div class="menu-row"><span class="item">Sándwich de Pastrami en pan croissant</span><span class="dots"></span><span class="val">13,90 €</span></div>
-        <div class="menu-row"><span class="item">Sándwich de Pollo al Pesto en pan croissant</span><span class="dots"></span><span class="val">12,90 €</span></div>
-        <div class="menu-row"><span class="item">Sándwich de Jamón, Brie y Miel en pan croissant<span class="note">Extra patatas +3 €</span></span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Helardy Burger</span><span class="dots"></span><span class="val">13,50 €</span></div>
-        <div class="menu-row"><span class="item">Milanesa de Ternera</span><span class="dots"></span><span class="val">12,90 €</span></div>
-      </div>
-    </div>
-      <div class="wrap panel-book"><a class="bw-ticket-btn panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
   </section>
   <section class="menu-panel menu-panel--violet panel--flip panel--cafe" id="cafe">
     <span class="ghost-word ghost-word--light" aria-hidden="true">CAFÉ</span>
