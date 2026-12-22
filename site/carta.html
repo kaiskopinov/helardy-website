@@ -23,9 +23,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Menu","name":"Carta Helardy Maison Brunch",
 "inLanguage":"es","hasMenuSection":[
+{"@type":"MenuSection","name":"Gelato"},{"@type":"MenuSection","name":"Dulce"},
 {"@type":"MenuSection","name":"Brunch"},{"@type":"MenuSection","name":"Croasts y huevos"},
-{"@type":"MenuSection","name":"Dulce"},{"@type":"MenuSection","name":"Café y bebidas"},
-{"@type":"MenuSection","name":"Gelato"}]}
+{"@type":"MenuSection","name":"Café y bebidas"}]}
 </script>
 <link rel="stylesheet" href="menu.css">
 </head>
@@ -71,7 +71,7 @@
         <span class="hero-sticker" aria-hidden="true">61 platos · por fama</span>
         <span class="ghost-word ghost-word--hero" aria-hidden="true">CARTA</span>
         <!-- ported from Ganache Stamp.tsx -->
-        <a class="gn-stamp hero-stamp" href="#brunch" aria-label="Helardy, maison brunch, Salamanca">
+        <a class="gn-stamp hero-stamp" href="#gelato" aria-label="Helardy, maison brunch, Salamanca">
           <svg class="rt" viewBox="0 0 100 100" aria-hidden="true">
             <defs><path id="gn-st-carta" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
             <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(253,250,246,.4)" stroke-width=".7" stroke-dasharray="1.6 2.2"/>
@@ -100,79 +100,36 @@
 
   <!-- Brewora menu system: sticky category pill bar -->
   <nav class="cat-bar" aria-label="Categorías de la carta">
-    <div class="wrap cat-pills"><a href="#brunch">Brunch</a><a href="#croasts">Croasts y huevos</a><a href="#dulce">Dulce</a><a href="#cafe">Café y bebidas</a><a href="#gelato">Gelato</a></div>
+    <div class="wrap cat-pills"><a href="#gelato">Gelato</a><a href="#dulce">Dulce</a><a href="#brunch">Brunch</a><a href="#croasts">Croasts y huevos</a><a href="#cafe">Café y bebidas</a></div>
   </nav>
 
-  <section class="menu-panel panel--brunch" id="brunch">
-    <span class="ghost-word" aria-hidden="true">BRUNCH</span>
+  <section class="menu-panel panel--gelato" id="gelato">
+    <div class="gn-scallop gn-scallop--purple panel-scallop" aria-hidden="true"></div>
+    <span class="ghost-word" aria-hidden="true">GELATO</span>
     <div class="wrap menu-grid">
       <div class="menu-side">
         <p class="eyebrow">01 · Carta</p>
-        <h2>Brunch</h2>
-        <p class="lede">El ritual completo, sin prisas.</p>
-        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-61_Large_64aa098e-4f8a-4410-95f9-cbb40926310d.jpg?width=1000" alt="Pancakes XL con frutos rojos" loading="lazy"></div>
-        <!-- Brewora canvas: Route Ticket. Two stops, dashed route
-             line, perforated stub. Canvas recreation. -->
-        <div class="route-ticket" aria-label="Formules de brunch">
-          <p class="rt-head">Ruta del ritual</p>
-          <div class="rt-stop"><span class="rt-dot" aria-hidden="true"></span>
-            <span class="rt-name">Classic</span><span class="rt-price">19,90 €</span></div>
-          <div class="rt-line" aria-hidden="true"></div>
-          <div class="rt-stop"><span class="rt-dot rt-dot--end" aria-hidden="true"></span>
-            <span class="rt-name">Signature</span><span class="rt-price">27,90 €</span></div>
-          <a class="rt-stub" href="reservar.html">Reservar mesa →</a>
-        </div>
+        <h2>Gelato</h2>
+        <p class="lede">El más nombrado en las reseñas. Más de 20 sabores.</p>
+        <p class="fame-note">135 menciones en reseñas · lo más amado</p>
+        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/FOTOS_HELARDY_IG_MARZO_26-19_1_Large_f7ebdf36-d8e4-405a-8fcb-18a1104a06c5.jpg?width=1000" alt="Gelato artesanal Helardy" loading="lazy"></div>
       </div>
       <div class="menu-list">
-        <div class="menu-row"><span class="item">Brunch Classic<span class="tag">El ritual</span><span class="note">Bollería recién horneada y gelato artesano</span></span><span class="dots"></span><span class="val">19,90 €</span></div>
-        <div class="menu-row"><span class="item">Brunch Signature<span class="tag">Signature</span><span class="note">Trufa y jamón ibérico</span></span><span class="dots"></span><span class="val">27,90 €</span></div>
-        <div class="menu-row"><span class="item">Pancakes XL Clásico</span><span class="dots"></span><span class="val">8,50 €</span></div>
-        <div class="menu-row"><span class="item">Pancakes XL Frutos Rojos y Helado de Vainilla</span><span class="dots"></span><span class="val">12,50 €</span></div>
-        <div class="menu-row"><span class="item">Pancakes XL Nutella y Banana Caramelizada</span><span class="dots"></span><span class="val">12,50 €</span></div>
-        <div class="menu-row"><span class="item">Pancakes XL Dulce de Leche y Palomitas de Caramelo</span><span class="dots"></span><span class="val">13,50 €</span></div>
-        <div class="menu-row"><span class="item">Syrniki de Frutos Rojos</span><span class="dots"></span><span class="val">12,90 €</span></div>
-        <div class="menu-row"><span class="item">Syrniki de Dulce de Leche</span><span class="dots"></span><span class="val">12,90 €</span></div>
-        <div class="menu-row"><span class="item">Syrniki de Salmón y Aguacate</span><span class="dots"></span><span class="val">15,90 €</span></div>
+        <div class="menu-row"><span class="item">Gelato multicapa<span class="tag">El más nombrado</span><span class="note">Dubái, Pavlova, Pistacho-Frambuesa, Jamón Ibérico, Chocolate-Cereza Morello, Café-Baileys, Tarta de Limón, Cereza-Chocolate-Whiskey, Dulce de Leche, Tiramisú, Maní-Caramelo Salado, Tarta de Frutos Rojos</span></span><span class="dots"></span><span class="val">6,00 €</span></div>
+        <div class="menu-row"><span class="item">Gelato sin azúcar y vegano<span class="note">Mojito, Mango-Maracuyá, Chocolate-Coco, Fior di Latte, Pistacho sin azúcar añadido</span></span><span class="dots"></span><span class="val">5,00 €</span></div>
+        <div class="menu-row"><span class="item">Affogato</span><span class="dots"></span><span class="val">5,00 €</span></div>
       </div>
     </div>
+      <div class="wrap panel-book"><a class="bw-ticket-btn bw-ticket-btn--dark panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
   </section>
-
-  <section class="menu-panel menu-panel--purple panel--flip panel--croasts" id="croasts">
-    <span class="ghost-word ghost-word--light" aria-hidden="true">HUEVOS</span>
-    <div class="wrap menu-grid">
-      <div class="menu-side">
-        <p class="eyebrow eyebrow--light">02 · Carta</p>
-        <h2>Croasts y huevos</h2>
-        <p class="lede">Huevos Benedict primero. Las reseñas mandan.</p>
-        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=1000" alt="Croissant de aguacate con huevo poché" loading="lazy"></div>
-      </div>
-      <div class="menu-list">
-        <div class="menu-row"><span class="item">Huevos Benedict Trufados con Jamón Ibérico<span class="tag">Famoso</span></span><span class="dots"></span><span class="val">15,50 €</span></div>
-        <div class="menu-row"><span class="item">Avocado Croast<span class="note">Extra salmón +3 € · jamón ibérico +4 €</span></span><span class="dots"></span><span class="val">9,50 €</span></div>
-        <div class="menu-row"><span class="item">Salmón Croast</span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Croissant Benedict de Salmón</span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Croissant Benedict de Jamón Ibérico</span><span class="dots"></span><span class="val">12,90 €</span></div>
-        <div class="menu-row"><span class="item">Huevos Florentine</span><span class="dots"></span><span class="val">11,60 €</span></div>
-        <div class="menu-row"><span class="item">Huevos Turcos</span><span class="dots"></span><span class="val">11,50 €</span></div>
-        <div class="menu-row"><span class="item">Shakshuka</span><span class="dots"></span><span class="val">13,50 €</span></div>
-        <div class="menu-row"><span class="item">Croissant César de Pollo</span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Croissant de Setas Portobello y Trufa</span><span class="dots"></span><span class="val">14,90 €</span></div>
-        <div class="menu-row"><span class="item">Sándwich de Pastrami en pan croissant</span><span class="dots"></span><span class="val">13,90 €</span></div>
-        <div class="menu-row"><span class="item">Sándwich de Pollo al Pesto en pan croissant</span><span class="dots"></span><span class="val">12,90 €</span></div>
-        <div class="menu-row"><span class="item">Sándwich de Jamón, Brie y Miel en pan croissant<span class="note">Extra patatas +3 €</span></span><span class="dots"></span><span class="val">11,90 €</span></div>
-        <div class="menu-row"><span class="item">Helardy Burger</span><span class="dots"></span><span class="val">13,50 €</span></div>
-        <div class="menu-row"><span class="item">Milanesa de Ternera</span><span class="dots"></span><span class="val">12,90 €</span></div>
-      </div>
-    </div>
-  </section>
-
   <section class="menu-panel panel--lilac panel--dulce" id="dulce">
     <span class="ghost-word" aria-hidden="true">DULCE</span>
     <div class="wrap menu-grid">
       <div class="menu-side">
-        <p class="eyebrow">03 · Carta</p>
+        <p class="eyebrow">02 · Carta</p>
         <h2>Dulce</h2>
         <p class="lede">Croissant de pistacho primero. Tarta después.</p>
+        <p class="fame-note">Pistacho 26 · croissant 25 · tartas 17 menciones</p>
         <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-14_copy_Large_a6f832ab-fed9-46e1-ab9c-e4de318afb98.jpg?width=1000" alt="Tartaletas de limón Helardy" loading="lazy"></div>
       </div>
       <div class="menu-list">
@@ -198,15 +155,81 @@
         <div class="menu-row"><span class="item">Financiers sin Azúcar</span><span class="dots"></span><span class="val">2,50 €</span></div>
       </div>
     </div>
+      <div class="wrap panel-book"><a class="bw-ticket-btn bw-ticket-btn--dark panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
   </section>
-
+  <section class="menu-panel panel--brunch" id="brunch">
+    <span class="ghost-word" aria-hidden="true">BRUNCH</span>
+    <div class="wrap menu-grid">
+      <div class="menu-side">
+        <p class="eyebrow">03 · Carta</p>
+        <h2>Brunch</h2>
+        <p class="lede">El ritual completo, sin prisas.</p>
+        <p class="fame-note">Huevos Benedict · 15 menciones en reseñas</p>
+        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_FEBRERO_26-61_Large_64aa098e-4f8a-4410-95f9-cbb40926310d.jpg?width=1000" alt="Pancakes XL con frutos rojos" loading="lazy"></div>
+        <!-- Brewora canvas: Route Ticket. Two stops, dashed route
+             line, perforated stub. Canvas recreation. -->
+        <div class="route-ticket" aria-label="Formules de brunch">
+          <p class="rt-head">Ruta del ritual</p>
+          <div class="rt-stop"><span class="rt-dot" aria-hidden="true"></span>
+            <span class="rt-name">Classic</span><span class="rt-price">19,90 €</span></div>
+          <div class="rt-line" aria-hidden="true"></div>
+          <div class="rt-stop"><span class="rt-dot rt-dot--end" aria-hidden="true"></span>
+            <span class="rt-name">Signature</span><span class="rt-price">27,90 €</span></div>
+          <a class="rt-stub" href="reservar.html">Reservar mesa →</a>
+        </div>
+      </div>
+      <div class="menu-list">
+        <div class="menu-row"><span class="item">Brunch Classic<span class="tag">El ritual</span><span class="note">Bollería recién horneada y gelato artesano</span></span><span class="dots"></span><span class="val">19,90 €</span></div>
+        <div class="menu-row"><span class="item">Brunch Signature<span class="tag">Signature</span><span class="note">Trufa y jamón ibérico</span></span><span class="dots"></span><span class="val">27,90 €</span></div>
+        <div class="menu-row"><span class="item">Pancakes XL Clásico</span><span class="dots"></span><span class="val">8,50 €</span></div>
+        <div class="menu-row"><span class="item">Pancakes XL Frutos Rojos y Helado de Vainilla</span><span class="dots"></span><span class="val">12,50 €</span></div>
+        <div class="menu-row"><span class="item">Pancakes XL Nutella y Banana Caramelizada</span><span class="dots"></span><span class="val">12,50 €</span></div>
+        <div class="menu-row"><span class="item">Pancakes XL Dulce de Leche y Palomitas de Caramelo</span><span class="dots"></span><span class="val">13,50 €</span></div>
+        <div class="menu-row"><span class="item">Syrniki de Frutos Rojos</span><span class="dots"></span><span class="val">12,90 €</span></div>
+        <div class="menu-row"><span class="item">Syrniki de Dulce de Leche</span><span class="dots"></span><span class="val">12,90 €</span></div>
+        <div class="menu-row"><span class="item">Syrniki de Salmón y Aguacate</span><span class="dots"></span><span class="val">15,90 €</span></div>
+      </div>
+    </div>
+      <div class="wrap panel-book"><a class="bw-ticket-btn bw-ticket-btn--dark panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
+  </section>
+  <section class="menu-panel menu-panel--purple panel--flip panel--croasts" id="croasts">
+    <span class="ghost-word ghost-word--light" aria-hidden="true">HUEVOS</span>
+    <div class="wrap menu-grid">
+      <div class="menu-side">
+        <p class="eyebrow eyebrow--light">04 · Carta</p>
+        <h2>Croasts y huevos</h2>
+        <p class="lede">Huevos Benedict primero. Las reseñas mandan.</p>
+        <p class="fame-note">Los Benedict abren · 15 menciones en reseñas</p>
+        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_IG_ABRIL_-8.jpg?width=1000" alt="Croissant de aguacate con huevo poché" loading="lazy"></div>
+      </div>
+      <div class="menu-list">
+        <div class="menu-row"><span class="item">Huevos Benedict Trufados con Jamón Ibérico<span class="tag">Famoso</span></span><span class="dots"></span><span class="val">15,50 €</span></div>
+        <div class="menu-row"><span class="item">Avocado Croast<span class="note">Extra salmón +3 € · jamón ibérico +4 €</span></span><span class="dots"></span><span class="val">9,50 €</span></div>
+        <div class="menu-row"><span class="item">Salmón Croast</span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Croissant Benedict de Salmón</span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Croissant Benedict de Jamón Ibérico</span><span class="dots"></span><span class="val">12,90 €</span></div>
+        <div class="menu-row"><span class="item">Huevos Florentine</span><span class="dots"></span><span class="val">11,60 €</span></div>
+        <div class="menu-row"><span class="item">Huevos Turcos</span><span class="dots"></span><span class="val">11,50 €</span></div>
+        <div class="menu-row"><span class="item">Shakshuka</span><span class="dots"></span><span class="val">13,50 €</span></div>
+        <div class="menu-row"><span class="item">Croissant César de Pollo</span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Croissant de Setas Portobello y Trufa</span><span class="dots"></span><span class="val">14,90 €</span></div>
+        <div class="menu-row"><span class="item">Sándwich de Pastrami en pan croissant</span><span class="dots"></span><span class="val">13,90 €</span></div>
+        <div class="menu-row"><span class="item">Sándwich de Pollo al Pesto en pan croissant</span><span class="dots"></span><span class="val">12,90 €</span></div>
+        <div class="menu-row"><span class="item">Sándwich de Jamón, Brie y Miel en pan croissant<span class="note">Extra patatas +3 €</span></span><span class="dots"></span><span class="val">11,90 €</span></div>
+        <div class="menu-row"><span class="item">Helardy Burger</span><span class="dots"></span><span class="val">13,50 €</span></div>
+        <div class="menu-row"><span class="item">Milanesa de Ternera</span><span class="dots"></span><span class="val">12,90 €</span></div>
+      </div>
+    </div>
+      <div class="wrap panel-book"><a class="bw-ticket-btn panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
+  </section>
   <section class="menu-panel menu-panel--violet panel--flip panel--cafe" id="cafe">
     <span class="ghost-word ghost-word--light" aria-hidden="true">CAFÉ</span>
     <div class="wrap menu-grid">
       <div class="menu-side">
-        <p class="eyebrow eyebrow--light">04 · Carta</p>
+        <p class="eyebrow eyebrow--light">05 · Carta</p>
         <h2>Café y bebidas</h2>
         <p class="lede">Para acompañar el ritual.</p>
+        <p class="fame-note">Café de especialidad · para acompañar</p>
         <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/HELARDY_ORIGINAL-2_Large_03bf7a17-2ee8-47ce-85dc-5ada5a77ea4e.jpg?width=1000" alt="Croissant bañado en chocolate" loading="lazy"></div>
       </div>
       <div class="menu-list">
@@ -226,24 +249,7 @@
         <div class="menu-row"><span class="item">Vinos<span class="note">Rioja, Ribera, Albariño y Godello</span></span><span class="dots"></span><span class="val val--none" aria-hidden="true">·</span></div>
       </div>
     </div>
-  </section>
-
-  <section class="menu-panel panel--gelato" id="gelato">
-    <div class="gn-scallop gn-scallop--purple panel-scallop" aria-hidden="true"></div>
-    <span class="ghost-word" aria-hidden="true">GELATO</span>
-    <div class="wrap menu-grid">
-      <div class="menu-side">
-        <p class="eyebrow">05 · Carta</p>
-        <h2>Gelato</h2>
-        <p class="lede">El más nombrado en las reseñas. Más de 20 sabores.</p>
-        <div class="menu-photo"><img src="https://helardymaisonbrunch.com/cdn/shop/files/FOTOS_HELARDY_IG_MARZO_26-19_1_Large_f7ebdf36-d8e4-405a-8fcb-18a1104a06c5.jpg?width=1000" alt="Gelato artesanal Helardy" loading="lazy"></div>
-      </div>
-      <div class="menu-list">
-        <div class="menu-row"><span class="item">Gelato multicapa<span class="tag">El más nombrado</span><span class="note">Dubái, Pavlova, Pistacho-Frambuesa, Jamón Ibérico, Chocolate-Cereza Morello, Café-Baileys, Tarta de Limón, Cereza-Chocolate-Whiskey, Dulce de Leche, Tiramisú, Maní-Caramelo Salado, Tarta de Frutos Rojos</span></span><span class="dots"></span><span class="val">6,00 €</span></div>
-        <div class="menu-row"><span class="item">Gelato sin azúcar y vegano<span class="note">Mojito, Mango-Maracuyá, Chocolate-Coco, Fior di Latte, Pistacho sin azúcar añadido</span></span><span class="dots"></span><span class="val">5,00 €</span></div>
-        <div class="menu-row"><span class="item">Affogato</span><span class="dots"></span><span class="val">5,00 €</span></div>
-      </div>
-    </div>
+      <div class="wrap panel-book"><a class="bw-ticket-btn panel-book-btn" href="reservar.html"><span class="label">Reservar mesa</span><span class="stub" aria-hidden="true">→</span></a></div>
   </section>
 
   <!-- CLOSING — receipt card + ticket CTA -->
